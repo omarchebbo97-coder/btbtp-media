@@ -1,0 +1,205 @@
+{
+"out": "S1_AI35_cystoscopy",
+"end": "حدا عمل منظار للمثانة؟ خبّرونا شو حسّيتو.",
+"endsub": "Anyone had a bladder scope? Tell us how it felt.",
+"tempo": 1.12,
+"gap": 0.2,
+"tail": 2.4,
+"lines": [
+{
+"who": "Souad",
+"ar": "تذكّري يا وداد، قبل الزراعة… جابولو كاميرا. من تحت.",
+"en": "Remember, Wadad, before the transplant… they brought him a camera. From below.",
+"img": "/home/claude/btbtp-media/refs/aunties_master.png",
+"z": [
+1.0,
+1.12,
+0.5,
+0.55
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l01_t.wav"
+},
+{
+"who": "Wadad",
+"ar": "من تحت؟! من وين يعني من تحت؟!",
+"en": "From below?! From below where?!",
+"img": "/home/claude/btbtp-media/refs/aunties_master.png",
+"z": [
+1.45,
+1.6,
+0.36,
+0.5
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l02_t.wav"
+},
+{
+"who": "Souad",
+"ar": "بالهبّورة!",
+"en": "Through the Haboura!",
+"img": "/home/claude/btbtp-media/refs/haboura_master.png",
+"z": [
+1.0,
+1.15,
+0.62,
+0.52
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l03_t.wav"
+},
+{
+"who": "Wadad",
+"ar": "يعني الدكاترة شافوا الهبّورة… وعمّورة بعد ما تزوّج!",
+"en": "So the doctors saw the Haboura… and Ammoura isn't even married yet!",
+"img": "/home/claude/btbtp-media/refs/aunties_master.png",
+"z": [
+1.3,
+1.4,
+0.45,
+0.5
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l04_t.wav"
+},
+{
+"who": "Souad",
+"ar": "هههههههه",
+"en": "[both burst out laughing]",
+"img": "/home/claude/btbtp-media/refs/aunties_master.png",
+"z": [
+1.0,
+1.06,
+0.5,
+0.55
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l05_t.wav"
+},
+{
+"who": "New kidney",
+"ar": "خلصونا بقى! ركّزوا عالموضوع!",
+"en": "Enough! Focus on the topic!",
+"img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+"z": [
+1.0,
+1.1,
+0.5,
+0.55
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l06_t.wav"
+},
+{
+"who": "Camera",
+"ar": "أنا الكاميرا. بفوت من مجرى البول لعند المثانة، تا يشوفوا قدّيش كبيرة وكيف صحّتها.",
+"en": "I'm the camera. I go in through the urinary tract to the bladder, to see its size and health.",
+"img": "/home/claude/btbtp-media/scenes/cysto_camera.jpg",
+"z": [
+1.0,
+1.12,
+0.35,
+0.58
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l07_A_medicine_t.wav"
+},
+{
+"who": "Bladder",
+"ar": "بلا بنج؟! ولا نقطة؟!",
+"en": "No anaesthetic?! Not a drop?!",
+"img": "/home/claude/btbtp-media/scenes/cysto_camera.jpg",
+"z": [
+1.6,
+1.75,
+0.7,
+0.52
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l08_t.wav"
+},
+{
+"who": "Wadad",
+"ar": "أوّل دكتور ما قدر يفوّتها. إجا دكتور تاني… وفاتت.",
+"en": "The first doctor couldn't get it in. A second doctor came… and in it went.",
+"img": "/home/claude/btbtp-media/refs/aunties_master.png",
+"z": [
+1.05,
+1.15,
+0.45,
+0.55
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l09_t.wav"
+},
+{
+"who": "New kidney",
+"ar": "حسّيت حالي كوسى عالمنقرة.",
+"en": "I felt like a zucchini getting cored.",
+"img": "/home/claude/btbtp-media/refs/haboura_master.png",
+"z": [
+1.1,
+1.25,
+0.66,
+0.5
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l10_t.wav"
+},
+{
+"who": "Souad",
+"ar": "يا عيب الشوم!",
+"en": "Shame on you!",
+"img": "/home/claude/btbtp-media/refs/aunties_master.png",
+"z": [
+1.45,
+1.6,
+0.64,
+0.5
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l11_t.wav"
+},
+{
+"who": "Wadad",
+"ar": "وبعد ما طلّعها، قلّو الدكتور: «هلّق روح فضّي.»",
+"en": "After he took it out, the doctor said: \"Now go empty it.\"",
+"img": "/home/claude/btbtp-media/refs/aunties_master.png",
+"z": [
+1.0,
+1.12,
+0.5,
+0.55
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l12_t.wav"
+},
+{
+"who": "Bladder",
+"ar": "فضّي؟ صرلي سنين ما فضّيت! نسيت كيف!",
+"en": "Empty? I haven't emptied in years! I forgot how!",
+"img": "/home/claude/btbtp-media/scenes/e8_empty.png",
+"z": [
+1.0,
+1.12,
+0.5,
+0.55
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l13_t.wav"
+},
+{
+"who": "Souad",
+"ar": "فرجّعوا فوّتوا الكاميرا تا يسحبوا المي… الكاميرا شافت المثانة أكتر من الحمّام.",
+"en": "So they put the camera back in to drain it… the camera saw the bladder more than the bathroom did.",
+"img": "/home/claude/btbtp-media/scenes/cysto_camera.jpg",
+"z": [
+1.0,
+1.1,
+0.5,
+0.55
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l14_t.wav"
+},
+{
+"who": "Wadad",
+"ar": "مش مرّة، مش مرّتين… أربع مرّات بالهبّورة!",
+"en": "Not once, not twice… four times through the Haboura!",
+"img": "/home/claude/btbtp-media/refs/haboura_master.png",
+"z": [
+1.0,
+1.15,
+0.62,
+0.52
+],
+"audio": "/home/claude/btbtp-media/work/audio/ai35_l15_t.wav"
+}
+]
+}
