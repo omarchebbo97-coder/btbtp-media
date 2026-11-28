@@ -64,3 +64,4 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | e3_tube_low.jpg | e3_tube shifted down (headroom for story text): aunties with blood tube and rising chart (silent kidney damage, tests) |
 | ai20_pigeon.png | Clay pigeon on an open hospital windowsill, Beirut rooftops behind, wings spread (AI20 'the pigeon wants freedom', 23 Nov) |
 | ai16_pigkidney.png | Pink clay kidney with pig ears and a curly tail on a steel hospital tray, operating lamp above (AI16 pig kidneys, 23 Nov) |
+| cysto_camera.jpg | Camera character (stiff grey rod, big nervous eye, headlamp) in a dark tunnel deep inside the body, scared bladder at the far end (Omar, Nano Banana, 28 Nov) | cystoscopy, bladder, urology |
