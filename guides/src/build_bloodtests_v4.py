@@ -152,10 +152,13 @@ def hero(num, img, title, sub, cards, strip_=None, quote_=None, legend=False, po
 def tiles(num, title, sub, items, strip_=None, ph=112, red=False, after=""):
     ts = ""
     for key, emo, b, name, det in items:
-        NEEDED.append((key, name))
         bd = badge(b) if b else ""
-        ts += (f'<div class="tile"><div class="ph{" red" if red else ""}" style="--ph:{ph}px"><span class="k">صورة: {key}</span>{bd}{emo}</div>'
-               f'<div class="tx"><b>{name}</b><p>{det}</p></div></div>')
+        if os.path.exists(os.path.join(D, IMG, "tiles", key + ".jpg")):   # real photo in place: no stripes, label or emoji
+            ts += f'<div class="tile"><div class="ph" style="--ph:{ph}px;background:url({IMG}/tiles/{key}.jpg) center/cover">{bd}</div>'
+        else:
+            NEEDED.append((key, name))
+            ts += f'<div class="tile"><div class="ph{" red" if red else ""}" style="--ph:{ph}px"><span class="k">صورة: {key}</span>{bd}{emo}</div>'
+        ts += f'<div class="tx"><b>{name}</b><p>{det}</p></div></div>'
     return page(f'<div class="in" style="padding-top:22px">{head(num, title, sub)}<div class="tiles">{ts}</div>{after}{strip(*strip_) if strip_ else ""}</div>')
 
 def bignum(num, img, title, sub, big, label, cmp, strip_=None, after="", small=False, pos="center 45%"):
