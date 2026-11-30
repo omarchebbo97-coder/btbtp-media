@@ -101,7 +101,7 @@ table.nb td{background:#fff;border-radius:7px;height:33px}
 table.nb td:first-child{font-weight:600;padding:0 8px;width:30%;font-size:11.8px}
 .fill{padding:12px 16px;margin-top:8px;height:58px;font-size:14px;font-weight:600}
 /* sources */
-.src{padding:9px 14px;margin-top:7px}
+.src{padding:7px 14px;margin-top:6px}
 .src .a{direction:ltr;text-align:right;font-size:11px;font-weight:600;line-height:1.45}
 .src .t{direction:ltr;text-align:right;font-size:10.4px;color:#5a5f6b;line-height:1.45}
 .src .r{font-size:11.6px;color:NAVY;line-height:1.5;margin-top:1px}
@@ -293,10 +293,11 @@ P.append(profiles(10, "cbc", "تعداد الدم الكامل", "أدوية م�
 P.append(hero(11, "liver", "الكبد: سطر في كل تحليل شهري", None, [
     ("🧪", f"{L('ALT')} و {L('AST')}", "إنزيمات تظهر في الدم أكثر حين يتأذّى الكبد.", L("ALT 4–36 · AST 8–33 U/L")),
     ("🟡", "البيليروبين", "صبغة صفراء. ارتفاعها الكبير قد يصفّر العينين.", L("0.1 – 1.2 mg/dL")),
-    ("💊", "الأدوية", "في الأسابيع الأولى قد ترفع الإنزيمات."),
+    ("💊", "الأدوية", "أدوية كثيرة تُعطى بجرعات عالية بعد الزراعة وتمرّ بالكبد، فقد ترفع الإنزيمات."),
     ("📈", "الاتجاه", "فريقك يراقب الاتجاه، لا رقماً واحداً."),
-], ("لماذا؟", "جزء من المتابعة الروتينية مع الأدوية اليومية."),
-    quote_="قبل الكلية، عملت زراعتين كبد: الأولى من بيّي سنة ٢٠٠٦، والتانية من متبرّع.", pos="center 45%"))
+], ("لاحظ", "قد ترتفع الإنزيمات عندك أيضاً. غالباً يكون الارتفاع خفيفاً ويزول وحده، وفريقك يقرّر إن كان يحتاج علاجاً أو مراقبة."),
+    quote_="قبل الكلية، عملت زراعتين كبد: الأولى من بيّي سنة ٢٠٠٦، والتانية من متبرّع.", pos="center 45%",
+    tail=quote("بعد الزراعة، ارتفعت إنزيمات الكبد عندي وضلّت عالية أشهر. وبعدين رجعت لطبيعتها لحالها، بلا أي علاج.")))
 
 P.append(hero(12, "bone", "العظام: كالسيوم وفوسفور وفيتامين د", "الفشل الكلوي الطويل وجرعات الكورتيزون العالية قد يرقّقان العظام. هذا لا يحدث عند الجميع.", [
     ("🦴", "الكالسيوم", "للعظام والأعصاب والقلب.", f"معدّل شائع {L('8.5 – 10.2 mg/dL')}"),
@@ -384,6 +385,7 @@ P.append(sources(21, "المصادر", "كل معلومة هنا من أحد ه�
     ("Kotton et al., Transplantation 2024 · National Kidney Federation (UK)", "Second International Consensus on BK polyomavirus · BK virus", "فيروس BK وجدول فحصه"),
     ("Hochleitner et al., Transpl Int 2001 · Lemahieu et al., Am J Transplant 2005", "Tacrolimus levels during diarrhoea", "الإسهال ومستوى البروغراف"),
     ("Johns Hopkins Diabetes Guide", "Kidney transplantation: post-transplant diabetes", "السكر بعد الزراعة ومن هم الأكثر عرضة"),
+    ("LiverTox (NIDDK, U.S. National Institutes of Health)", "Tacrolimus · Transplant agents", "أدوية الزراعة وارتفاع إنزيمات الكبد"),
     ("أوراق مختبري · تجربتي أنا", "", "اللائحة السنوية، جدولي، والاقتباسات"),
 ]))
 
