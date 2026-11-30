@@ -120,7 +120,9 @@ table.nb td:first-child{font-weight:600;padding:0 8px;width:30%;font-size:11.8px
 FOOT = '<div class="foot"><span>للتوعية فقط. فريقك الطبي هو من يقرّر.</span><span class="h">@omar_organtransplants</span></div>'
 NEEDED = []   # tiles still waiting for a real photo
 
-def band(img, pos="center 45%"): return f'<div class="band" style="background-image:url({IMG}/{img}.jpg);background-position:{pos}"></div>' if img else ""
+def band(img, pos="center 45%", minh=None):
+    mh = f";min-height:{minh}" if minh else ""
+    return f'<div class="band" style="background-image:url({IMG}/{img}.jpg);background-position:{pos}{mh}"></div>' if img else ""
 def head(num, title, sub=None):
     s = f'<div class="sub">{sub}</div>' if sub else ""
     return f'<div class="num">{n2(num)}</div><h1>{title}</h1>{s}'
@@ -172,11 +174,11 @@ def profiles(num, img, title, sub, items, quote_=None, pos="center 45%"):
                  f'<p><i>ليش؟ </i>{why}</p><p><i>قد يطلب فريقك: </i>{ask}</p></div></div>' for e, tint, t, v, why, ask in items)
     return page(band(img, pos) + f'<div class="in">{head(num, title, sub)}{ps}{quote(quote_) if quote_ else ""}</div>')
 
-def dictionary(num, img, title, sub, rows, strip_=None, pos="center 45%"):
+def dictionary(num, img, title, sub, rows, strip_=None, pos="center 45%", minh=None, tail=""):
     rs = "".join(f'<div class="card"><div class="la">{la}</div><div class="ar">{ar}</div></div>' for la, ar in rows)
-    top = band(img, pos) if img else ""
+    top = band(img, pos, minh) if img else ""
     pad = "" if img else ' style="padding-top:22px"'
-    return page(top + f'<div class="in"{pad}>{head(num, title, sub)}<div class="dict">{rs}</div>{strip(*strip_) if strip_ else ""}</div>')
+    return page(top + f'<div class="in"{pad}>{head(num, title, sub)}<div class="dict">{rs}</div>{strip(*strip_) if strip_ else ""}{tail}</div>')
 
 def checklist(num, img, title, sub, items, pos="center 45%"):
     cs = "".join(f'<div class="card chk"><div class="box"></div><div>{t}</div></div>' for t in items)
@@ -347,7 +349,7 @@ P.append(bignum(17, "sched", "كم مرّة؟ جدولي أنا", "بعد الز
 ], ("لاحظ", "بعض المرضى تستقرّ نتائجهم أبطأ، وهذا لا يعني بالضرورة مشكلة. جدولك قد يختلف."), small=True,
     after='<div class="card fact"><div class="e">🩺</div><p><b>وضغط الدم؟</b> قِسه كما يطلب فريقك، لا أكثر. لا تجعل الجهاز مصدر قلق جديد.</p></div>', pos="center 45%"))
 
-P.append(dictionary(18, None, "التحاليل الشاملة: لائحتي أنا", "ما يطلبه فريقي مرّة في السنة، كما يُطبع على الورقة. لائحتك قد تختلف.", [
+P.append(dictionary(18, "baydat", "التحاليل الشاملة: لائحتي أنا", "ما يطلبه فريقي مرّة في السنة، كما يُطبع على الورقة. لائحتك قد تختلف.", [
     ("PCR BK virus", "فيروس BK"), ("Tacrolimus", "مستوى البروغراف"),
     ("Créatinine", "الكرياتينين"), ("Formule numération + plaquettes (NFS)", "تعداد الدم الكامل"),
     ("Sodium · Potassium · Chlorure", "الصوديوم · البوتاسيوم · الكلور"), ("Magnésium · Calcium · Phosphore", "المغنيسيوم · الكالسيوم · الفوسفور"),
@@ -355,7 +357,9 @@ P.append(dictionary(18, None, "التحاليل الشاملة: لائحتي أ�
     ("Transaminase pyruvique (ALT) · GGT · Bilirubine totale", "الكبد"), ("Acide urique", "حمض البوليك"),
     ("Ferritine", "الفيريتين (مخزون الحديد)"), ("Vitamine D", "فيتامين د"),
     ("Urines: analyse biochimique", "تحليل البول"), ("Spermogramme", "تحليل السائل المنوي"),
-], ("والخصوبة؟", "بعد سنوات مع الفشل الكلوي، قد يطلب فريقك تحليلاً للخصوبة. وللنساء: اسألي فريقك وطبيبة النساء.")))
+], ("والخصوبة؟", "بعد سنوات مع الفشل الكلوي، قد يطلب فريقك تحليلاً للخصوبة. وللنساء: اسألي فريقك وطبيبة النساء."),
+    pos="center 88%", minh="1.3in",
+    tail=strip("للرجال", "قد يظهر عدد الحيوانات المنوية صفراً أو قريباً منه بعد الزراعة. الجسم يحتاج وقتاً ليتعافى من العملية والأدوية وتعود الهرمونات، وغالباً يتحسّن. اسأل فريقك متى تعيد التحليل.")))
 
 P.append(checklist(19, "questions", "خذ هذه الأسئلة إلى موعدك", "صوّر الصفحة، واسأل فريقك.", [
     "ما «رقمي الأساسي» للكرياتينين؟ وأي تغيّر تريدون أن تسمعوا به منّي؟",
@@ -377,15 +381,15 @@ P.append(notebook(20, "دفتر نتائجي", "اكتب نتيجتك كل مر�
 
 P.append(sources(21, "المصادر", "كل معلومة هنا من أحد هذه المصادر، أو من أوراق مختبري. تم التحقّق في ٣٠ تشرين الثاني ٢٠٢٦.", [
     ("MedlinePlus (U.S. National Library of Medicine)", "Creatinine · Potassium · Magnesium · CBC · Liver function · Urine albumin", "المعدّلات الشائعة للبالغين"),
-    ("Lab Tests Online UK", "Tacrolimus", "مستوى البروغراف وتوقيت سحب الدم"),
+    ("Lab Tests Online UK · Michigan Medicine", "Tacrolimus · Kidney transplant patient education", "مستوى البروغراف، والدواء بعد سحب الدم"),
     ("UCLA Health · CORE Kidney", "Tacrolimus drug and food interactions", "الجريب فروت، الأعشاب، الأدوية الأخرى"),
-    ("Michigan Medicine", "Kidney transplant patient education", "الدواء بعد سحب الدم"),
     ("My Health Alberta · The Ottawa Hospital", "Medicines after kidney transplant · Post-transplant clinic", "الأدوية، السكر، جدول التحاليل"),
     ("Massachusetts General Hospital (2024)", "Transplant after care: who to call and when", "متى تتصل بفريقك اليوم"),
     ("Kotton et al., Transplantation 2024 · National Kidney Federation (UK)", "Second International Consensus on BK polyomavirus · BK virus", "فيروس BK وجدول فحصه"),
     ("Hochleitner et al., Transpl Int 2001 · Lemahieu et al., Am J Transplant 2005", "Tacrolimus levels during diarrhoea", "الإسهال ومستوى البروغراف"),
     ("Johns Hopkins Diabetes Guide", "Kidney transplantation: post-transplant diabetes", "السكر بعد الزراعة ومن هم الأكثر عرضة"),
     ("LiverTox (NIDDK, U.S. National Institutes of Health)", "Tacrolimus · Transplant agents", "أدوية الزراعة وارتفاع إنزيمات الكبد"),
+    ("Hazir et al., systematic review · PMC8066254 (review)", "Kidney transplantation, sex hormones and sperm parameters in males", "الحيوانات المنوية والهرمونات بعد الزراعة"),
     ("أوراق مختبري · تجربتي أنا", "", "اللائحة السنوية، جدولي، والاقتباسات"),
 ]))
 
