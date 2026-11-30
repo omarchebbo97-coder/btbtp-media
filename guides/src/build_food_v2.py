@@ -1,0 +1,411 @@
+# Food After Transplant guide v2 (Arabic) - template build.
+# One design system, six layouts: cover, intro, tiles, big-number, myth, profiles, checklist, sources.
+# Food tiles look for a real photo at img/food/<key>.jpg. Until one exists they show a placeholder.
+# To swap a photo: drop the jpg in img/food/ with the key name and rebuild. No HTML editing needed.
+import os
+D = os.path.dirname(os.path.abspath(__file__))
+FONT = "../../tools/node_modules/@fontsource/readex-pro/files/readex-pro-"
+AR = "٠١٢٣٤٥٦٧٨٩"
+def n2(i): return "".join(AR[int(c)] for c in f"{i:02d}")
+
+CSS = f"""
+@font-face{{font-family:R;src:url({FONT}arabic-400-normal.woff2);font-weight:400}}
+@font-face{{font-family:R;src:url({FONT}arabic-600-normal.woff2);font-weight:600}}
+@font-face{{font-family:R;src:url({FONT}latin-400-normal.woff2);font-weight:400;unicode-range:U+0000-00FF,U+2000-206F}}
+@font-face{{font-family:R;src:url({FONT}latin-600-normal.woff2);font-weight:600;unicode-range:U+0000-00FF,U+2000-206F}}
+@page{{size:5.625in 10in;margin:0}}
+*{{box-sizing:border-box;margin:0;padding:0}}
+:root{{--navy:#1f2a44;--gold:#b08a3c;--cream:#f6f1ea;--red:#c62828;--green:#2e7d4f;--amber:#c7791a;--ink:#2b2a33;--mute:#6b6878}}
+body{{font-family:R,sans-serif;color:var(--ink);background:var(--cream)}}
+.page{{width:5.625in;height:10in;position:relative;overflow:hidden;page-break-after:always;padding:30px 22px 44px;background:var(--cream)}}
+.num{{font-size:11px;color:var(--gold);font-weight:600;letter-spacing:.5px}}
+h1{{font-size:26px;font-weight:600;line-height:1.3;color:var(--navy);margin:2px 0 4px}}
+.sub{{font-size:14px;line-height:1.65;color:#4a4858;margin-bottom:12px}}
+p{{font-size:13.6px;line-height:1.75}}
+.foot{{position:absolute;bottom:14px;left:22px;right:22px;display:flex;justify-content:space-between;font-size:9.5px;color:#8b8796}}
+.foot .h{{direction:ltr}}
+.lat{{direction:ltr;unicode-bidi:isolate}}
+
+/* verdict badges: the whole guide speaks in four words */
+.b{{display:inline-block;font-size:12.5px;font-weight:600;color:#fff;border-radius:999px;padding:3px 11px;line-height:1.5}}
+.b.yes{{background:var(--green)}} .b.no{{background:var(--red)}} .b.less{{background:var(--amber)}} .b.ask{{background:var(--navy)}}
+
+/* tiles */
+.tiles{{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
+.tile{{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.07);position:relative}}
+.tile .ph{{height:1.42in;background:#efe6d6 center/cover no-repeat;display:flex;align-items:center;justify-content:center;font-size:64px}}
+.tile .ph.empty{{background:repeating-linear-gradient(135deg,#efe6d6 0 10px,#f4ecdf 10px 20px)}}
+.tile .ph .need{{position:absolute;top:8px;left:8px;font-size:9px;background:rgba(31,42,68,.75);color:#fff;border-radius:6px;padding:1px 6px}}
+.tile .b{{position:absolute;top:8px;right:8px;box-shadow:0 1px 4px rgba(0,0,0,.25)}}
+.tile .t{{padding:7px 10px 2px;font-size:14.5px;font-weight:600;color:var(--navy);line-height:1.35}}
+.tile .s{{padding:0 10px 9px;font-size:11.2px;color:var(--mute);line-height:1.5}}
+.why{{display:flex;gap:10px;align-items:flex-start;background:var(--navy);color:#fff;border-radius:14px;padding:11px 14px;margin-top:11px}}
+.why .k{{color:#e8c269;font-weight:600;font-size:12px;white-space:nowrap;padding-top:2px}}
+.why p{{font-size:13px;line-height:1.65;color:#fff}}
+
+/* hero image band */
+.hero{{height:2.5in;margin:-30px -22px 14px;background:center/cover no-repeat;border-radius:0 0 28px 28px}}
+
+/* big number */
+.big{{text-align:center;margin:18px 0 6px}}
+.big .v{{font-size:62px;font-weight:600;color:var(--navy);line-height:1.35}}
+.big .l{{font-size:16px;color:var(--mute);margin-top:10px}}
+.vs{{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}}
+.vs div{{background:#fff;border-radius:14px;padding:12px;text-align:center}}
+.vs .v{{font-size:30px;font-weight:600;color:var(--gold)}}
+.vs .l{{font-size:12px;color:var(--mute);line-height:1.5}}
+
+/* myth */
+.heard{{background:#fff;border-radius:18px;padding:14px 16px;position:relative;margin-bottom:12px}}
+.heard .k{{font-size:11.5px;color:var(--gold);font-weight:600}}
+.heard .q{{font-size:21px;font-weight:600;color:var(--navy);line-height:1.45;margin:2px 0 8px}}
+.facts{{list-style:none}}
+.facts li{{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:14px;padding:10px 12px;margin:7px 0;font-size:13.4px;line-height:1.65}}
+.facts li .i{{font-size:22px;line-height:1.2}}
+.if{{border:1.5px dashed var(--amber);background:#fff8ec;border-radius:14px;padding:10px 13px;margin-top:8px}}
+.if b{{color:var(--amber)}}
+
+/* omar */
+.omar{{background:#3d4f66;color:#fff;border-radius:14px;padding:11px 14px;margin:10px 0}}
+.omar p{{font-size:14px;color:#fff}}
+.omar .who{{font-size:10.5px;color:#e8c269;margin-top:3px}}
+
+/* profiles */
+.prof{{display:flex;gap:12px;background:#fff;border-radius:16px;padding:12px;margin:9px 0;align-items:flex-start}}
+.prof .ic{{flex:0 0 62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px}}
+.prof h2{{font-size:16.5px;color:var(--navy);font-weight:600;margin-bottom:2px}}
+.prof .row{{font-size:12.6px;line-height:1.6}}
+.prof .row b{{color:var(--gold);font-weight:600}}
+
+/* cards / grid of 4 */
+.g4{{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
+.g4 div{{background:#fff;border-radius:16px;padding:11px 10px;text-align:center}}
+.g4 .e{{font-size:34px;line-height:1.2}}
+.g4 .v{{font-size:24px;font-weight:600;color:var(--navy);direction:ltr}}
+.g4 .t{{font-size:14px;font-weight:600;color:var(--navy);margin-top:2px}}
+.g4 .s{{font-size:11.5px;color:var(--mute);line-height:1.5;margin-top:3px}}
+
+/* three columns verdict */
+.cols{{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:6px}}
+.cols div{{background:#fff;border-radius:14px;padding:12px 8px;text-align:center}}
+.cols .e{{font-size:34px}}
+.cols .t{{font-size:13px;font-weight:600;color:var(--navy);margin:4px 0 6px}}
+.cols .s{{font-size:11.2px;color:var(--mute);line-height:1.55;margin-top:6px}}
+
+/* checklist */
+.chk p{{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:12px;padding:9px 12px;margin:6px 0;font-size:13.6px}}
+.chk .box{{flex:0 0 16px;height:16px;border:2px solid var(--gold);border-radius:4px;margin-top:4px}}
+
+.src p{{font-size:11px;line-height:1.55;background:#fff;border-radius:10px;padding:7px 10px;margin:5px 0}}
+.src b{{color:var(--navy)}}
+
+.cover{{padding:0;background:var(--navy)}}
+.cover .img{{height:5.9in;background:center 45%/cover}}
+.cover .txt{{padding:20px 26px;color:#fff}}
+.cover .k{{color:#e8c269;font-size:12px;font-weight:600}}
+.cover h1{{color:#fff;font-size:33px;margin:6px 0 8px}}
+.cover p{{color:#dfe3ea;font-size:14px}}
+.cover .by{{margin-top:14px;font-size:12px;color:#e8c269}}
+.legend{{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}}
+"""
+
+FOOT = '<div class="foot"><span>للتوعية فقط. فريقك الطبي هو من يقرّر.</span><span class="h">@omar_organtransplants</span></div>'
+BADGE = {"yes": "نعم", "no": "لا", "less": "قلّل", "ask": "اسأل فريقك"}
+def badge(v): return f'<span class="b {v}">{BADGE[v]}</span>'
+
+MISSING = []
+def tile(key, emoji, verdict, title, sub=""):
+    img = f"img/food/{key}.jpg"
+    if os.path.exists(os.path.join(D, img)):
+        ph = f'<div class="ph" style="background-image:url({img})"></div>'
+    else:
+        MISSING.append((key, title))
+        ph = f'<div class="ph empty">{emoji}<span class="need">صورة: {key}</span></div>'
+    s = f'<div class="s">{sub}</div>' if sub else '<div class="s"></div>'
+    return f'<div class="tile">{ph}{badge(verdict)}<div class="t">{title}</div>{s}</div>'
+
+def why(text, k="لماذا؟"): return f'<div class="why"><span class="k">{k}</span><p>{text}</p></div>'
+def omar(t): return f'<div class="omar"><p>«{t}»</p><div class="who">عمر</div></div>'
+
+P = []
+num = [0]
+def page(title, body, sub="", hero=None, pos="center 50%"):
+    num[0] += 1
+    h = f'<div class="hero" style="background-image:url(img/{hero});background-position:{pos}"></div>' if hero else ""
+    s = f'<p class="sub">{sub}</p>' if sub else ""
+    P.append(f'<section class="page">{h}<div class="num">{n2(num[0])}</div><h1>{title}</h1>{s}{body}{FOOT}</section>\n')
+
+def tiles_page(title, sub, items, why_text, why_k="لماذا؟"):
+    page(title, '<div class="tiles">' + "".join(tile(*i) for i in items) + "</div>" + why(why_text, why_k), sub)
+
+def myth(title, heard, verdict_html, facts, if_text, hero=None, pos="center 50%", quote=None):
+    f = "".join(f'<li><span class="i">{i}</span><span>{t}</span></li>' for i, t in facts)
+    body = f'<div class="heard"><div class="k">سمعت إنّو…</div><div class="q">{heard}</div>{verdict_html}</div><ul class="facts">{f}</ul>'
+    if quote: body += omar(quote)
+    body += f'<div class="if"><p><b>ينطبق عليك أكثر إذا:</b> {if_text}</p></div>'
+    page(title, body, hero=hero, pos=pos)
+
+def profile(emoji, color, title, cause, food):
+    return (f'<div class="prof"><div class="ic" style="background:{color}">{emoji}</div><div>'
+            f'<h2>{title}</h2><div class="row"><b>ليش؟</b> {cause}</div><div class="row"><b>قد يطلب فريقك:</b> {food}</div></div></div>')
+
+# ---------- 1 cover ----------
+P.append('''<section class="page cover">
+ <div class="img" style="background-image:url(img/food_e7_hug.jpg)"></div>
+ <div class="txt">
+  <div class="k">دليل توعية مجاني · بعد زراعة الكلية أو الكبد</div>
+  <h1>ماذا آكل بعد الزراعة؟</h1>
+  <p>لماذا يسمع كل مريض جواباً مختلفاً، وما الذي تسأل عنه فريقك الطبي.</p>
+  <div class="by" style="color:#9aa3b5;font-size:11px;margin-bottom:-8px">آخر تحديث: كانون الأول ٢٠٢٦</div>
+  <div class="by">من عمر · كبد من أبي في ٢٠٠٦، وكلية من أخي أمين في ٢٠٢٤<br><bdi dir="ltr">@omar_organtransplants</bdi></div>
+ </div>
+</section>
+''')
+
+# ---------- 2 read first ----------
+page("اقرأ هذا أولاً",
+ '<div class="g4">'
+ '<div><div class="e">🧭</div><div class="t">للتوعية</div><div class="s">ليس نظاماً غذائياً لك. يساعدك تعرف ماذا تسأل.</div></div>'
+ '<div><div class="e">🩸</div><div class="t">فحوصاتك تقرّر</div><div class="s">ما يناسب غيرك قد لا يناسبك.</div></div>'
+ '<div><div class="e">👩‍⚕️</div><div class="t">مَن تسأل؟</div><div class="s">طبيب الزراعة وأخصائي التغذية في مركزك.</div></div>'
+ '<div><div class="e">💊</div><div class="t">والصيدلي</div><div class="s">قبل أي عشبة أو مكمّل أو دواء جديد.</div></div>'
+ '</div>'
+ '<div class="legend" style="margin-top:16px"><span class="sub" style="margin:0 0 0 4px">كيف تقرأ الدليل:</span>'
+ + badge("yes") + badge("no") + badge("less") + badge("ask") + '</div>'
+ + why("لا تغيّر أكلك أو دواءك وحدك بسبب هذا الدليل. خذه معك إلى موعدك القادم.", "مهم"),
+ sub="كتبت هذا الدليل كمريض، لا كطبيب. جمعت فيه ما تعلّمته وما تقوله مراكز زراعة معروفة.",
+ hero="food_newkidney_master.jpg", pos="center 45%")
+
+# ---------- 3 why different answers ----------
+page("لماذا سمعت أجوبة مختلفة؟",
+ omar("ناس قالولي اللحمة الحمرا ممنوعة، وناس قالوا الفاصوليا. واحد منعولو الرمان، وواحد قلّو الدكتور بس الجريب فروت.")
+ + '<div class="g4">'
+ '<div><div class="e">💊</div><div class="t">دواؤك</div><div class="s">تاكروليموس؟ سيكلوسبورين؟ كورتيزون؟ كل دواء له أطعمة تزعجه.</div></div>'
+ '<div><div class="e">📅</div><div class="t">متى زرعت</div><div class="s">الأسابيع الأولى غير السنة الأولى، وغير بعد سنوات.</div></div>'
+ '<div><div class="e">🩸</div><div class="t">فحوصات دمك</div><div class="s">سكر، بوتاسيوم، مغنيزيوم، فوسفور، صوديوم.</div></div>'
+ '<div><div class="e">🫘</div><div class="t">كلية أو كبد</div><div class="s">كل عضو وكل مركز له قواعده.</div></div>'
+ '</div>'
+ + why("لهذا قد يكون كل واحد منهم على حق، بالنسبة لمريضه هو.", "الخلاصة"),
+ hero="food_aunties_master.jpg", pos="center 55%")
+
+# ---------- 4 big number: no raw ----------
+page("أوّل فترة: بلا أكل نيّ",
+ '<div class="big"><div class="v">٦ أسابيع</div><div class="l">على ورقتي من مستشفاي في بيروت</div></div>'
+ '<div class="vs"><div><div class="v">٦ أسابيع</div><div class="l">مستشفاي: بعدها خضار وفاكهة نيّة بعد التعقيم</div></div>'
+ '<div><div class="v">٦ أشهر</div><div class="l">مستشفى في غلاسكو (NHS): لبعض الأطعمة الأكثر جراثيم</div></div></div>'
+ + why("نفس العملية، ومدّتان مختلفتان. اسأل فريقك: متى أعود إلى الخضار والفاكهة النيّة؟", "لاحظ"),
+ sub="بعد الزراعة مباشرة، الخضار والفاكهة مطبوخة أو معلّبة في عبوات فردية فقط.", hero="food_ai20_bed.jpg", pos="center 60%")
+
+# ---------- 5 tiles: germs ----------
+tiles_page("خطر الجراثيم", "هذه الأطعمة على لوائح كل المراكز تقريباً.", [
+ ("raw_meat", "🥩", "no", "كبّة نيّة ولحم نيّ", "ونصف مستوي"),
+ ("sushi", "🍣", "no", "سوشي وسمك نيّ", "ومحار"),
+ ("raw_egg", "🥚", "no", "بيض نيّ أو برشت", "والمايونيز (على ورقتي)"),
+ ("raw_milk", "🥛", "no", "حليب غير مبستر", "ومنه حليب النوق الطازج"),
+ ("soft_cheese", "🧀", "no", "أجبان غير مبسترة", "وأجبان العفن: بري، روكفور"),
+ ("sprouts", "🌱", "no", "براعم نيّة", "وسلطات البوفيه"),
+], "أدوية منع الرفض تُضعف المناعة. جرثومة يتحمّلها غيرك قد تدخلك المستشفى.")
+
+# ---------- 6 tiles: processed ----------
+tiles_page("اللحوم المصنّعة", "من أوضح الممنوعات على ورقتي.", [
+ ("mortadella", "🥪", "no", "مرتديلا وجامبون", "ولانشون"),
+ ("basterma", "🥩", "no", "بسطرما", "مجفّفة ومملّحة"),
+ ("sujuk", "🌭", "no", "سجق ومقانق", "ونقانق"),
+ ("smoked", "🥓", "no", "لحوم مدخّنة", "وسمك مدخّن"),
+ ("street_food", "🌯", "ask", "أكل الشارع", "شاورما، بوفيه مفتوح"),
+ ("cooked_meat", "🍖", "yes", "لحمة مطبوخة منيح", "مشوية أو مسلوقة"),
+], "ملح عالٍ يرفع الضغط، واللحوم الباردة الجاهزة قد تحمل جرثومة الليستيريا.")
+
+# ---------- 7 tiles: safer swaps ----------
+tiles_page("بدل منها", "أطعمة تسمح بها معظم المراكز إذا طُبخت وحُفظت جيداً.", [
+ ("chicken", "🍗", "yes", "دجاج مطبوخ كاملاً", "لا وردي في الوسط"),
+ ("fish", "🐟", "yes", "سمك مطبوخ", "أو تونة وسردين معلّب"),
+ ("boiled_egg", "🍳", "yes", "بيض مستوي كاملاً", "صفار قاسٍ"),
+ ("labneh", "🥣", "yes", "لبن ولبنة مبسترة", "وحليب مبستر أو بودرة"),
+ ("cooked_veg", "🥦", "yes", "خضار مطبوخة", "أو نيّة بعد التعقيم"),
+ ("bread", "🍞", "yes", "خبز طازج مغلّف", "ومناقيش سخنة"),
+], "المهم الطبخ الكامل والحفظ النظيف، وليس نوع الطعام وحده.", "القاعدة")
+
+# ---------- 8 kitchen numbers ----------
+page("المطبخ بأربعة أرقام",
+ '<div class="g4">'
+ '<div><div class="e">🔥</div><div class="v">74°C</div><div class="t">سخّن البقايا</div><div class="s">حتى تصير سخنة كلّها، ٥ دقائق بالفرن.</div></div>'
+ '<div><div class="e">⏱️</div><div class="v">1h</div><div class="t">إلى البرّاد</div><div class="s">خلال ساعة من الطبخ.</div></div>'
+ '<div><div class="e">🧊</div><div class="v">4–5°C</div><div class="t">البرّاد</div><div class="s">اشترِ ميزان حرارة صغير.</div></div>'
+ '<div><div class="e">❄️</div><div class="v">−18°C</div><div class="t">الفريزر</div><div class="s">لحفظ البقايا مدة أطول.</div></div>'
+ '</div>'
+ + why("اغسل يديك وافصل النيّ عن المطبوخ. عقّم الخضار والفاكهة بالمطهّر نصف ساعة قبل الأكل، حتى الليمون وكل فاكهة بقشرة سميكة. احفظ المطبوخ سخناً والمثلّج بارداً. غطِّ الأكل على الطاولة، وضع المشتريات في البرّاد فور وصولك.", "وكمان")+ why("اشترِ بيضاً يكفي أسبوعاً أو اثنين فقط. لا تغسله قبل البرّاد، واحفظه في علبة مغلقة، ولا تتركه خارج البرّاد أكثر من ساعتين.", "البيض"),
+ sub="من ورقة قسم التغذية في مستشفاي، ومن دليل سلامة الغذاء الأميركي (FDA) لمرضى الزراعة.")
+
+# ---------- from my paper: surprising no ----------
+tiles_page("على ورقتي: ممنوع، وقد تستغرب", "أطعمة عادية جداً في بيوتنا، لكنها على لائحة الممنوع عندي.", [
+ ("zaatar", "🌿", "no", "زعتر", "ومنه منقوشة الزعتر؟ اسأل فريقك"),
+ ("nuts", "🥜", "no", "مكسّرات", "وأي خبز أو حلو فيه مكسّرات"),
+ ("dried_fruit", "🍇", "no", "فاكهة مجفّفة", "وخبز أو كورنفليكس فيه فاكهة مجفّفة"),
+ ("herb_cheese", "🧀", "no", "أجبان فيها أعشاب أو بهارات", "مثل الشنكليش"),
+ ("whipped_cream", "🍰", "no", "كريما مخفوقة", "وحلو بالكريما: إكلير، ميل فوي"),
+ ("loose_icecream", "🍦", "no", "بوظة غير مغلّفة", "المغلّفة من حليب مبستر مسموحة"),
+], "ورقتي لا تشرح السبب، والخميرة غير المطبوخة أيضاً عليها. اسأل فريقك إذا لائحتهم مثلها.", "ملاحظة")
+
+# ---------- from my paper: allowed ----------
+tiles_page("على ورقتي: مسموح", "ما سمحت به ورقة مستشفاي، بشروطها.", [
+ ("single_packs", "🧈", "yes", "عبوات فردية", "زبدة، زيت، بهارات، كاتشب وخردل بكمية قليلة"),
+ ("white_cheese", "🧀", "yes", "جبنة بيضاء مبسترة مغلّفة", "قليلة الملح. لا تأكل منها أكثر من مرة بعد الفتح"),
+ ("jam_honey", "🍯", "yes", "مربّى وعسل مبستر", "وبسكويت مغلّف، كيك ناشف، شوكولا"),
+ ("packed_icecream", "🍨", "yes", "بوظة مغلّفة", "من حليب مبستر"),
+ ("hot_drinks", "☕", "yes", "شاي، قهوة، يانسون، كاكاو", "بماء مغلي. والشوربة الطازجة"),
+ ("boiled_ice", "🧊", "yes", "ثلج من ماء مغلي", "والماء معدني أو مكرّر"),
+], "رز وبطاطا ومعكرونة مطبوخة جيداً وطازجة. والمناقيش السخنة والكرواسان المغلّف بكميات قليلة. وعصير طازج من فاكهة معقّمة.", "وكمان")
+
+# ---------- 9 tiles: fruits vs meds ----------
+tiles_page("فواكه تلعب بمستوى دواك", "خصوصاً مع التاكروليموس (بروغراف) والسيكلوسبورين.", [
+ ("grapefruit", "🍊", "no", "جريب فروت", "وعصيره، وأي مشروب فيه خلاصته"),
+ ("pomelo", "🍈", "no", "بوملي", "قريب الجريب فروت"),
+ ("seville_orange", "🍊", "no", "نارنج (أبو صفير)", "والأكل المتبّل بعصيره"),
+ ("pomegranate", "🔴", "ask", "رمّان وعصيره", "بعض المراكز تمنعه، وبعضها لا"),
+ ("pom_molasses", "🫙", "ask", "دبس الرمّان", "بالفتوش والمحمّرة"),
+ ("orange", "🍊", "yes", "برتقال عادي", "باعتدال"),
+], "هذه الفواكه قد ترفع مستوى الدواء في الدم. مستوى عالٍ قد يؤذي الكلية، ومنخفض قد يسمح بالرفض.")
+
+# ---------- fruits from TikTok comments ----------
+tiles_page("فواكه سألتموني عنها", "من تعليقاتكم على فيديو الجريب فروت.", [
+ ("grapefruit_cut", "🍊", "no", "ما هو الجريب فروت؟", "يشبه برتقالة كبيرة، لبّه وردي أو أحمر وطعمه مرّ قليلاً"),
+ ("citron", "🍋", "ask", "ترنج", "بعض الأطباء يمنعونه مع الجريب فروت"),
+ ("amla", "🟢", "ask", "أملا", "فاكهة هندية تُباع أيضاً كمكمّل"),
+ ("mango", "🥭", "ask", "منجا", "طبيب أحد المتابعين منعها"),
+ ("clementine", "🍊", "less", "يوسفي وكلمنتينا", "حالة مسجّلة: أكثر من كيلو يومياً رفع مستوى الدواء"),
+ ("unknown_fruit", "🔍", "ask", "فاكهة غير متأكد منها", "اسأل فريقك، مش جوجل"),
+], "كل واحد منكم سمع لائحة مختلفة من طبيبه. الأدلّة على هذه الفواكه أقل من الجريب فروت، فالجواب عند فريقك.", "لاحظ")
+
+# ---------- 10 tiles: herbs ----------
+tiles_page("أعشاب وزهورات: «طبيعي» ليس يعني آمن", "", [
+ ("st_johns_wort", "🌼", "no", "عشبة القديس يوحنا", "تخفّض الدواء، وحالات رفض"),
+ ("echinacea", "🌸", "no", "إشنسا", "تنشّط المناعة"),
+ ("ginseng", "🫚", "no", "جنسنغ", ""),
+ ("licorice", "🥤", "ask", "عرق سوس", "يرفع الضغط ويخفض البوتاسيوم"),
+ ("black_seed", "⚫", "ask", "حبّة البركة", "دراسات حيوانية: تغيّر مستوى السيكلوسبورين"),
+ ("herbal_tea", "🫖", "ask", "زهورات وشاي أعشاب", "بابونج، نعنع، شاي أخضر"),
+], "الأعشاب غير مراقبة كالأدوية. اسأل الطبيب أو الصيدلي قبل أي عشبة أو مكمّل، حتى فيتامين C وحبوب الكركم.", "القاعدة")
+
+# ---------- 11 myth: red meat ----------
+myth("اللحمة الحمرا", "اللحمة الحمرا ممنوعة بعد الزراعة.", badge("less") + ' <span class="sub">ليست ممنوعة عادةً، لكن باعتدال</span>', [
+ ("💪", "الجسم يحتاج بروتين أكثر في الأسابيع الأولى ليلتئم الجرح، والكورتيزون يكسر العضل."),
+ ("🍖", "مراكز معروفة تضع اللحمة الحمرا على لائحة البروتين بعد الزراعة."),
+ ("🥩", "اختر قطعاً قليلة الدهن، مشوية أو مسلوقة. المصنّعة قصّة ثانية."),
+], "عندك كوليسترول عالٍ أو وزن زاد بعد الزراعة. فريقك قد يطلب التخفيف.")
+
+# ---------- 12 myth: beans ----------
+myth("الفاصوليا والعدس", "الفاصوليا والحمّص والعدس ممنوعة.", badge("ask") + ' <span class="sub">كانت ممنوعة أيام الغسيل. بعد الزراعة غالباً لا</span>', [
+ ("🩺", "أيام الغسيل كانت تُمنع بسبب البوتاسيوم والفوسفور."),
+ ("🫘", "بعد الزراعة، مراكز كثيرة تعتبرها بروتيناً جيداً بدل اللحم، ومنظمة الصحة العالمية تضعها في الأكل الصحي."),
+ ("🩸", "فحص البوتاسيوم هو اللي بيقرّر، مش العادة القديمة."),
+], "البوتاسيوم عندك مرتفع، أو الكلية الجديدة لم تعمل بالكامل بعد.", hero="k.jpg", pos="center 40%")
+
+# ---------- 13 myth: pomegranate ----------
+myth("الرمّان أم الجريب فروت؟", "الدكتور قال بس الجريب فروت. غيري قالولو الرمّان كمان.", badge("ask") + ' <span class="sub">الاثنان صحيح، حسب مركزك</span>', [
+ ("🍊", "الجريب فروت: ممنوع تقريباً عند كل المراكز."),
+ ("🔴", "الرمّان: مؤسسة الكلى الأميركية (NKF) تضعه على لائحة التجنّب. مراكز أخرى لا تذكره."),
+ ("🧪", "إذا تغيّر مستوى دوائك فجأة، اذكر لطبيبك كل ما أكلته وشربته."),
+], "تأخذ تاكروليموس أو سيكلوسبورين.", quote="العصير الوحيد الممنوع عليّ: الجريب فروت. وبتجنّب الرمّان كمان.")
+
+# ---------- WHO baseline ----------
+page("القاعدة العامة لكل الناس",
+ '<div class="g4">'
+ '<div><div class="e">🧂</div><div class="v">5 g</div><div class="t">ملح في اليوم كحدّ أقصى</div><div class="s">حوالي ملعقة صغيرة واحدة.</div></div>'
+ '<div><div class="e">🍬</div><div class="v">12</div><div class="t">ملعقة سكر مضاف كحدّ أقصى</div><div class="s">والأفضل أقل من ٦. يشمل العسل والعصير.</div></div>'
+ '<div><div class="e">🥗</div><div class="v">400 g</div><div class="t">خضار وفاكهة</div><div class="s">خمس حصص في اليوم.</div></div>'
+ '<div><div class="e">🫘</div><div class="v">✓</div><div class="t">بقوليات وحبوب كاملة</div><div class="s">عدس، حمّص، فاصوليا جزء من الأكل الصحي.</div></div>'
+ '</div>'
+ + why("هذه للأصحاء. بعد الزراعة قد يطلب فريقك ملحاً أقل، أو بوتاسيوماً أقل. «صحي للجميع» ليس دائماً صحياً لك.", "لكن"),
+ sub="من منظمة الصحة العالمية (WHO). نقطة البداية قبل أن يعدّلها فريقك على قياسك.", hero="food_e9_build.jpg", pos="center 45%")
+
+# ---------- 14-15 profiles ----------
+page("فحوصاتك تقرّر طبقك",
+ profile("🍬", "#fde8e8", "سكر مرتفع", "التاكروليموس والكورتيزون قد يرفعان السكر، حتى عند من لم يكن عنده سكري.", "تخفيف العصير والحلو والخبز الأبيض، وثلاث وجبات منتظمة.")
+ + profile("🍌", "#fff3d6", "بوتاسيوم مرتفع", "شائع مع التاكروليموس، خصوصاً أول فترة.", "تخفيف الموز والبطاطا والبندورة والملوخية والفاكهة المجففة. وتجنّب «ملح بديل» لأن فيه بوتاسيوم.")
+ + profile("⚡", "#e6f0fb", "مغنيزيوم منخفض", "أكثر خلل شائع بعد زراعة الكلية. التاكروليموس يسرّبه في البول.", "حبوب مغنيزيوم يصفها الطبيب، لا تشتريها وحدك."),
+ sub="نفس الدليل، ثلاثة مرضى، ثلاثة أطباق مختلفة.")
+page("وكمان…",
+ profile("🦴", "#ece8f7", "فوسفور منخفض", "شائع جداً في الأشهر الأولى. عكس أيام الغسيل.", "أكثر من الحليب واللبن والسمك. نعم، الأطعمة التي كانت ممنوعة.")
+ + profile("💧", "#e3f4f1", "صوديوم منخفض", "الكلية المزروعة أقل قدرة على التخلّص من الماء الزائد. الإفراط بالشرب قد يخفّف الصوديوم.", "كمية ماء محدّدة، لا أكثر ولا أقل.")
+ + profile("❤️", "#fde8e8", "ضغط مرتفع أو تورّم", "الكورتيزون والملح يحبسان الماء.", "ملح أقل: كبيس، زيتون، أجبان مالحة، مكعّبات المرق.")
+ + why("قد تكون في أكثر من خانة، وقد تتغيّر خانتك مع الوقت. لهذا الفحص الدوري.", "انتبه"))
+
+# ---------- 16 tiles: hidden salt and sugar ----------
+tiles_page("ملح وسكر مخبّأ", "على ورقتي: ملح وسكر أقل، وبلا أكل مصنّع.", [
+ ("pickles", "🥒", "no", "كبيس ومخلّلات", "ممنوع على ورقتي"),
+ ("olives", "🫒", "no", "زيتون", "ممنوع على ورقتي"),
+ ("salty_cheese", "🧀", "less", "أجبان مالحة", "عكاوي، نابلسية، حلّوم"),
+ ("stock_cubes", "🧂", "less", "مكعّبات مرق وشيبس", ""),
+ ("ramadan_drinks", "🧃", "no", "عصير معلّب", "على ورقتي: سكر كثير. والجلّاب وقمر الدين كذلك"),
+ ("arabic_sweets", "🍯", "no", "حلويات عربية", "والحلو بالكريما (على ورقتي)"),
+], "الملح يرفع الضغط ويحبس الماء، والسكر يزيد خطر سكري ما بعد الزراعة.")
+
+# ---------- drinks ----------
+tiles_page("المشروبات الغازية والمعلّبة", "على ورقتي: مشروبات غازية مسموحة بعبوة فردية. لكن «مسموح» لا يعني «كل يوم».", [
+ ("cola", "🥤", "less", "كولا (بيبسي، كوكا)", "سكر، وحمض الفوسفوريك"),
+ ("diet_cola", "🥤", "less", "كولا دايت أو زيرو", "بلا سكر، لكنها تبقى كولا"),
+ ("energy_drink", "⚡", "ask", "مشروبات الطاقة", "كافيين وسكر، وبعضها فيه جنسنغ"),
+ ("citrus_soda", "🍹", "ask", "مشروبات بنكهة الحمضيات", "بعضها فيه خلاصة جريب فروت: اقرأ المكوّنات"),
+ ("iced_tea", "🧋", "no", "شاي مثلّج وعصير بعبوة كبيرة", "ممنوع على ورقتي: يُسكب منه أكثر من مرة"),
+ ("water", "💧", "yes", "ماء", "المشروب الأوّل دائماً"),
+], "السكر يزيد خطر سكري ما بعد الزراعة. ودراسة ربطت شرب كولا اثنتين أو أكثر يومياً بأمراض الكلى المزمنة.")
+
+# ---------- 17 alcohol ----------
+page("الكحول: نعم أو لا؟",
+ '<div class="cols">'
+ '<div><div class="e">🫀</div><div class="t">زراعة كبد</div>' + badge("no") + '<div class="s">عادةً لا، خصوصاً إذا كان المرض مرتبطاً بالكحول.</div></div>'
+ '<div><div class="e">🫘</div><div class="t">زراعة كلية</div>' + badge("ask") + '<div class="s">بعض المراكز تسمح بكمية قليلة بعد موافقتها، وغيرها لا.</div></div>'
+ '<div><div class="e">📄</div><div class="t">ورقتي أنا</div>' + badge("no") + '<div class="s">«مشروبات روحية» على لائحة الممنوع.</div></div>'
+ '</div>'
+ + why("الكحول يضيف سعرات ووزناً ويرفع الضغط. لا تقرّر وحدك، ولا تخجل من السؤال.", "لماذا؟"),
+ sub="السؤال الذي يخجل كثيرون من طرحه. الجواب يختلف حسب العضو والمركز.",
+ hero="food_h_in2.jpg", pos="center 55%")
+
+# ---------- 18 water ----------
+page("الماء: كم؟",
+ '<div class="big"><div class="v">٥ ← ٤ ← ٣</div><div class="l">ليتر يومياً، هكذا تغيّرت كميتي مع الوقت</div></div>'
+ + omar("المي عندي: ٥ ليتر باليوم بالأول، بعدين ٤، وهلّق ٣. الكمية بيحدّدها فريقك الطبي.")
+ + '<div class="vs"><div><div class="v">٢٫٥–٣ ل</div><div class="l">كمية شائعة في إرشادات بعض المراكز</div></div>'
+ '<div><div class="v">⚠️</div><div class="l">الكثير جداً قد يخفض الصوديوم</div></div></div>',
+ hero="food_e8_happy.jpg", pos="center 50%")
+
+# ---------- 19 checklist ----------
+qs = ["متى أعود إلى الخضار والفاكهة النيّة؟", "هل الرمّان ودبس الرمّان مسموحان مع دوائي؟", "هل اللحمة الحمرا والبقوليات مسموحة لي الآن؟",
+      "ما نتيجة السكر والبوتاسيوم والمغنيزيوم والفوسفور عندي؟", "كم ملح وسكر مسموح لي في اليوم؟", "كم ماء أشرب؟",
+      "هل أستطيع شرب الزهورات أو حبّة البركة؟", "الكحول: مسموح أو لا؟", "متى أستطيع الأكل في المطعم؟"]
+page("خذ هذه الأسئلة إلى موعدك", '<div class="chk">' + "".join(f'<p><span class="box"></span><span>{q}</span></p>' for q in qs) + "</div>",
+ sub="صوّر هذه الصفحة واسأل طبيبك أو أخصائي التغذية.")
+
+# ---------- my list (fill in) ----------
+rows = ["ممنوع عليّ", "مسموح لي", "فواكه أتجنّبها مع دوائي", "كمية الماء في اليوم", "الملح والسكر", "متى أعود إلى النيّ", "أعشاب أو مكمّلات سألت عنها"]
+page("لائحتي أنا", '<div class="chk">' + "".join(f'<p style="min-height:82px"><b style="color:var(--navy);min-width:40%">{r}</b><span></span></p>' for r in rows) + "</div>",
+ sub="اكتبها مع فريقك الطبي، واحتفظ بها على البرّاد.")
+
+# ---------- 20 sources ----------
+src = [
+ ("National Kidney Foundation (USA)", "Diet After Kidney Transplant · Common Nutrient and Herbal Interactions", "الجريب فروت، الرمّان، النارنج، الأعشاب، الملح، سلامة الغذاء"),
+ ("World Health Organization", "Healthy diet, Fact sheet No. 394", "القاعدة العامة: الملح، السكر، الخضار والفاكهة، البقوليات"),
+ ("FDA / USDA", "Food Safety for Transplant Recipients", "الأطعمة النيّة، اللحوم الباردة، حرارة الطبخ والبرّاد"),
+ ("NHS Glasgow · Guy's and St Thomas' (UK)", "Diet after kidney transplant", "مدة تجنّب الأطعمة الأكثر جراثيم، الفوسفور، الكحول"),
+ ("Kidney Care UK", "Vitamins and supplements with CKD or a kidney transplant", "الأعشاب والمكمّلات"),
+ ("Alberta Health Services · Queensland Health · UHN Toronto", "Eating well after a kidney transplant", "البروتين، البقوليات، الماء، المغنيزيوم"),
+ ("Frontiers in Medicine 2018 · IJMS 2025", "Post-transplant electrolyte disorders · Hypomagnesemia in KTR", "البوتاسيوم، المغنيزيوم، الفوسفور"),
+ ("Epidemiology 2007", "Carbonated beverages and chronic kidney disease", "الكولا والكلى"),
+ ("Pharmaceutics 2022 (PMC9611668) · BioMed Res Int 2013", "Tacrolimus–food interactions · Nigella sativa and cyclosporine", "الفواكه والأعشاب مع الدواء"),
+ ("Hôtel-Dieu de France, Beirut", "ورقة قسم التغذية التي أعطوني إياها بعد الزراعة", "تجربتي أنا"),
+]
+page("المصادر", '<div class="src">' + "".join(f'<p><b class="lat">{a}</b><br><span class="lat">{b}</span><br>{c}</p>' for a, b, c in src) + "</div>",
+ sub="كل معلومة في هذا الدليل من واحد من هذه المصادر أو من ورقة مستشفاي.")
+
+# ---------- 21 back ----------
+P.append('<section class="page cover"><div class="img" style="background-image:url(img/food_h_end1.jpg);height:6.4in"></div><div class="txt">'
+ '<h1 style="font-size:26px">شاركه مع من يحتاجه</h1><p>مريض جديد، أهل مريض، أو صديق سمع «ممنوع» ولم يعرف لماذا.</p>'
+ '<div class="by">قصّتي كاملة في كتابي «Beyond The Body, Beyond The Pain»<br><bdi dir="ltr">@omar_organtransplants</bdi></div></div></section>\n')
+
+html = f'<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(P)}</body></html>'
+open(os.path.join(D, "food_after_transplant_ar_v2.html"), "w", encoding="utf-8").write(html)
+print(len(P), "pages;", len(MISSING), "photos still needed")
+with open(os.path.join(D, "img", "food", "NEEDED.md") if os.path.isdir(os.path.join(D, "img", "food")) else os.path.join(D, "food_photos_needed.md"), "w", encoding="utf-8") as f:
+    f.write("# Food photos needed (save as img/food/<key>.jpg, square-ish, real food, plain light background)\n\n")
+    for k, t in MISSING: f.write(f"- {k}.jpg: {t}\n")
