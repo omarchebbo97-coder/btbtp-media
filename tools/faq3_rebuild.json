@@ -1,0 +1,12 @@
+{"post": "FAQ3", "swipe": true, "slides": [
+{"type": "hook", "photo": "../refs/sushi_master.jpg", "pos": "60%", "eyebrow": "You Asked · FAQ after transplant", "eyebrow_ar": "سألتوني · أسئلة بعد الزراعة", "sig": "Omar", "en": "After my transplant, sushi packed its bags.", "ar": "بعد الزراعة، السوشي ضبّ شنطته وفلّ."},
+{"ground": "slate", "en": "You ask what I can't eat after my kidney transplant. The list is shorter than you'd think.", "ar": "بتسألوني شو ممنوع آكل بعد زراعة الكلى. اللائحة أقصر مما بتتوقّعوا."},
+{"ground": "paper", "label": "Off my list", "label_ar": "شلتها من لائحتي", "en": "Grapefruit and pomegranate.", "ar": "الجريب فروت والرمّان."},
+{"ground": "slate", "en": "Both can change the level of my immune medicine in my blood.", "ar": "الاتنين فيهن يغيّروا مستوى دوا المناعة بالدم."},
+{"ground": "paper", "en": "Raw meat, and anything not cooked through. Yes, that includes kibbeh nayyeh.", "ar": "اللحمة النيّة، وكل شي مش مستوي منيح. إيه، حتى الكبّة النيّة."},
+{"ground": "slate", "label": "What I changed", "label_ar": "شو غيّرت", "en": "Whole wheat instead of white bread.", "ar": "خبز أسمر بدل الأبيض."},
+{"ground": "paper", "en": "Less salt, less sugar. Less, not zero.", "ar": "ملح أقل، سكر أقل. أقل، مش صفر."},
+{"ground": "slate", "en": "No processed food. No cereal, no microwave pizza.", "ar": "ما في أكل مصنّع. لا سيريال ولا بيتزا مايكروويف."},
+{"ground": "paper", "en": "Every kitchen is different. If a food isn't on your list, ask before you guess.", "ar": "كل مطبخ غير شكل. إذا في أكلة مش عاللائحة، اسأل قبل ما تخمّن."},
+{"type": "cta", "ground": "sand", "en": "Fruit and vegetables: I change them up. That's the whole secret, and it isn't one.", "ar": "الفواكه والخضار: بنوّعهن. هيدا كل السرّ، وهو مش سرّ.", "cta": ["Which food did you give up? One word in the comments.", "شو الأكلة اللي تركتها؟ كلمة وحدة بالتعليقات."]}
+]}
