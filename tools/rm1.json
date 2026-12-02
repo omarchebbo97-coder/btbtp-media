@@ -1,0 +1,12 @@
+{"post": "RM1", "swipe": true, "slides": [
+{"type": "hook", "photo": "../refs/real/RM1_bottle_hidden.jpg", "pos": "62%", "eyebrow": "My story · the medicine", "eyebrow_ar": "قصّتي · الدوا", "sig": "Omar", "en": "The medicine that saved my liver stopped my kidneys.", "ar": "الدوا اللي حمى كبدي، هو نفسو وقّف كلاويي."},
+{"ground": "slate", "en": "After my liver transplant, I started an immune medicine, so my body wouldn't attack the new liver.", "ar": "بعد زراعة الكبد، صرت آخد دوا المناعة، تا جسمي ما يهاجم الكبد الجديد."},
+{"ground": "paper", "en": "Nobody told my kidneys it was coming for them too.", "ar": "وما حدا قال لكلاويي إنّو جايي لعندن كمان."},
+{"ground": "slate", "en": "Year after year, they worked a little less.", "ar": "سنة ورا سنة، صاروا يشتغلوا أقل وأقل."},
+{"ground": "paper", "label": "The biopsy", "label_ar": "الخزعة", "en": "Then a biopsy. The result: the medicine itself.", "ar": "بعدين عملولي خزعة. النتيجة: الدوا نفسو."},
+{"photo": "../refs/aunties_master.png", "pos": "60%", "en": "My old kidneys. They stopped working. They never stopped talking.", "ar": "كلاويي القديمة. وقفوا عن الشغل، بس ما وقفوا عن الحكي."},
+{"ground": "slate", "en": "Today I still take an immune medicine every day. The bottle on the first slide is one of them.", "ar": "اليوم بعدني آخد دوا المناعة كل يوم. القنّينة بأوّل صورة وحدة منهن."},
+{"ground": "paper", "label": "What changed", "label_ar": "شو تغيّر", "en": "A blood test every month, and my medical team adjusts the dose.", "ar": "فحص دم كل شهر، وفريقي الطبي بيظبط الجرعة."},
+{"ground": "slate", "en": "The medicine isn't the enemy. It just needs watching.", "ar": "الدوا مش عدوّ. بس بدّو مراقبة."},
+{"type": "cta", "ground": "sand", "en": "Same kind of pill, new kidney. This time somebody's watching.", "ar": "نفس نوع الحبّة، كلية جديدة. وهالمرّة في حدا عم يراقب.", "cta": ["Did your meds affect another organ? Tell me in the comments.", "الأدوية أثّرت عندك على عضو تاني؟ خبّرني بالتعليقات."]}
+]}
