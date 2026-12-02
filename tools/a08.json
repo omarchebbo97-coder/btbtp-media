@@ -1,1 +1,59 @@
-{"post": "A08", "swipe": true, "slides": [{"en": "Four hours of dialysis. University students. One deck of cards.", "ar": "أربع ساعات غسيل. طلاب جامعة. وورق لعب واحد.", "type": "hook", "photo": "../refs/machine_master.png", "pos": "70%", "eyebrow": "International Volunteer Day", "eyebrow_ar": "اليوم الدولي للمتطوعين", "sig": "Omar", "pos_ig": "25%"}, {"en": "Some of my dialysis sessions went fast. It wasn't the machine.", "ar": "بعض جلسات الغسيل مرّت بسرعة. ولم يكن السبب الآلة.", "ground": "slate"}, {"en": "Students came to the centre through a volunteering program.", "ar": "كان طلاب يأتون إلى المركز عبر برنامج تطوّع.", "ground": "paper", "label": "The volunteers", "label_ar": "المتطوعون"}, {"en": "Cards. Chess. Uno. Whatever we could get our hands on.", "ar": "ورق. شطرنج. أونو. أيّ شيء نجده.", "ground": "slate"}, {"en": "Some conversations lasted the whole four hours.", "ar": "بعض الأحاديث استمرّت الساعات الأربع كلّها.", "ground": "paper"}, {"en": "A few of them stayed after dialysis ended.", "ar": "بعضهم بقي بعد أن انتهى الغسيل.", "ground": "slate"}, {"en": "They're friends now.", "ar": "صاروا أصدقاء.", "ground": "paper"}, {"en": "The machine took four hours either way.", "ar": "الآلة كانت تأخذ أربع ساعات في كلّ الأحوال.", "ground": "sand", "type": "cta", "cta": ["Tag a volunteer you remember.", "اعمل تاغ لمتطوّع بتتذكّرو"]}]}
+{
+"post": "A08",
+"swipe": true,
+"slides": [
+{
+"en": "Four hours of dialysis. University students. One deck of cards.",
+"ar": "أربع ساعات غسيل. طلاب جامعة. وورق لعب واحد.",
+"type": "hook",
+"photo": "../scenes/dialysis_center_tall.jpg",
+"pos": "70%",
+"eyebrow": "International Volunteer Day",
+"eyebrow_ar": "اليوم الدولي للمتطوعين",
+"sig": "Omar",
+"photo_tt": "../scenes/dialysis_center_tall_tiktok.jpg"
+},
+{
+"en": "Some of my dialysis sessions went fast. It wasn't the machine.",
+"ar": "بعض جلسات الغسيل مرّت بسرعة. ولم يكن السبب الآلة.",
+"ground": "slate"
+},
+{
+"en": "Students came to the centre through a volunteering program.",
+"ar": "كان طلاب يأتون إلى المركز عبر برنامج تطوّع.",
+"ground": "paper",
+"label": "The volunteers",
+"label_ar": "المتطوعون"
+},
+{
+"en": "Cards. Chess. Uno. Whatever we could get our hands on.",
+"ar": "ورق. شطرنج. أونو. أيّ شيء نجده.",
+"ground": "slate"
+},
+{
+"en": "Some conversations lasted the whole four hours.",
+"ar": "بعض الأحاديث استمرّت الساعات الأربع كلّها.",
+"ground": "paper"
+},
+{
+"en": "A few of them stayed after dialysis ended.",
+"ar": "بعضهم بقي بعد أن انتهى الغسيل.",
+"ground": "slate"
+},
+{
+"en": "They're friends now.",
+"ar": "صاروا أصدقاء.",
+"ground": "paper"
+},
+{
+"en": "The machine took four hours either way.",
+"ar": "الآلة كانت تأخذ أربع ساعات في كلّ الأحوال.",
+"ground": "sand",
+"type": "cta",
+"cta": [
+"Tag a volunteer you remember.",
+"اعمل تاغ لمتطوّع بتتذكّرو"
+]
+}
+]
+}

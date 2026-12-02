@@ -1,1 +1,64 @@
-{"post": "A07", "swipe": true, "slides": [{"en": "I looked fine. I was on dialysis.", "ar": "كنتُ أبدو بخير. كنتُ على غسيل الكلى.", "type": "hook", "photo": "../scenes/wadad_chair.jpg", "pos": "70%", "eyebrow": "An illness you can't see", "eyebrow_ar": "مرض ما بينشاف", "sig": "Omar"}, {"en": "At sixteen, I went from class to a dialysis machine. Nobody at school could see it.", "ar": "في السادسة عشرة، كنت أذهب من الحصص إلى آلة غسيل الكلى. لم يكن أحد في المدرسة يرى ذلك.", "ground": "slate"}, {"en": "Big needles in my arm, every other day.", "ar": "إبر كبيرة في ذراعي، كل يومين.", "ground": "paper", "label": "March 2013", "label_ar": "آذار ٢٠١٣"}, {"en": "Class in the morning.", "ar": "حصص في الصباح.", "ground": "slate"}, {"en": "Six hours at the hospital, transport included.", "ar": "ست ساعات في المستشفى مع الطريق.", "ground": "paper"}, {"en": "Home late. Class early again.", "ar": "عودة متأخرة إلى البيت. ثم حصص باكراً من جديد.", "ground": "slate"}, {"en": "In the ward, I was the only teenager.", "ar": "في القسم، كنتُ المراهق الوحيد.", "ground": "paper"}, {"en": "Everyone else was sixty or seventy.", "ar": "الباقون في الستين أو السبعين.", "ground": "slate"}, {"en": "From the outside: a tired student.\nFrom the inside: a machine every other day.", "ar": "من الخارج: طالب متعب.\nمن الداخل: آلة كل يومين.", "ground": "sand", "type": "cta", "cta": ["Did people tell you that you looked fine?", "حدا قلّك «بس شكلك منيح»؟"]}]}
+{
+"post": "A07",
+"swipe": true,
+"slides": [
+{
+"en": "I looked fine. I was on dialysis.",
+"ar": "كنتُ أبدو بخير. كنتُ على غسيل الكلى.",
+"type": "hook",
+"photo": "../scenes/dialysis_center_tall.jpg",
+"pos": "70%",
+"eyebrow": "An illness you can't see",
+"eyebrow_ar": "مرض ما بينشاف",
+"sig": "Omar",
+"photo_tt": "../scenes/dialysis_center_tall_tiktok.jpg"
+},
+{
+"en": "At sixteen, I went from class to a dialysis machine. Nobody at school could see it.",
+"ar": "في السادسة عشرة، كنت أذهب من الحصص إلى آلة غسيل الكلى. لم يكن أحد في المدرسة يرى ذلك.",
+"ground": "slate"
+},
+{
+"en": "Big needles in my arm, every other day.",
+"ar": "إبر كبيرة في ذراعي، كل يومين.",
+"ground": "paper",
+"label": "March 2013",
+"label_ar": "آذار ٢٠١٣"
+},
+{
+"en": "Class in the morning.",
+"ar": "حصص في الصباح.",
+"ground": "slate"
+},
+{
+"en": "Six hours at the hospital, transport included.",
+"ar": "ست ساعات في المستشفى مع الطريق.",
+"ground": "paper"
+},
+{
+"en": "Home late. Class early again.",
+"ar": "عودة متأخرة إلى البيت. ثم حصص باكراً من جديد.",
+"ground": "slate"
+},
+{
+"en": "In the ward, I was the only teenager.",
+"ar": "في القسم، كنتُ المراهق الوحيد.",
+"ground": "paper"
+},
+{
+"en": "Everyone else was sixty or seventy.",
+"ar": "الباقون في الستين أو السبعين.",
+"ground": "slate"
+},
+{
+"en": "From the outside: a tired student.\nFrom the inside: a machine every other day.",
+"ar": "من الخارج: طالب متعب.\nمن الداخل: آلة كل يومين.",
+"ground": "sand",
+"type": "cta",
+"cta": [
+"Did people tell you that you looked fine?",
+"حدا قلّك «بس شكلك منيح»؟"
+]
+}
+]
+}
