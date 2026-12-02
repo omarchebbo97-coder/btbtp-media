@@ -1,0 +1,38 @@
+LF1 – Season 0 recap (built 2 Dec 2026, no credits). Waiting for Omar's approval.
+
+Files
+- YouTube (16:9, 7:16): video/LF1_recap_youtube_16x9.mp4 + thumbnail video/LF1_recap_thumbnail.jpg
+- TikTok + Facebook (vertical, 7:04): video/LF1_recap_vertical.mp4
+- Instagram best-of (vertical, 2:57: episodes 1, 6, 7, 8, 12): video/LF1_recap_ig_bestof.mp4
+
+YouTube title (Arabic, search-style)
+فشل الكلى والغسيل والزراعة: الموسم الكامل مع وداد وسعاد
+
+YouTube description
+وداد وسعاد هما كليتا عمر القديمتان. توقفتا عن العمل، لكنهما لم تتوقفا عن الكلام. في هذا الفيديو الموسم صفر كاملاً: ماذا يحدث عندما تتوقف الكلى، الغسيل، الأدوية، الدم والضغط والعظم، وما بعد الزراعة.
+
+0:00 البداية
+0:03 الحلقة 1: مين دفع الفاتورة؟
+0:52 الحلقة 2: وصل الدوا
+1:38 الحلقة 3: الرقم اللي ما وقف يطلع
+2:15 الحلقة 4: القلب جايي يشتكي
+2:50 الحلقة 5: كرية الدم التعبانة
+3:24 الحلقة 6: وصلت الماكينة
+4:00 الحلقة 7: ممنوع الموز
+4:34 الحلقة 8: المي بالقطّارة
+5:06 الحلقة 9: العضم زعلان
+5:36 الحلقة 10: البيضات
+6:08 الحلقة 11: انطوش الفنطوش
+6:40 الحلقة 12: الخالات تقاعدوا
+
+هذه تجربتي، وليست نصيحة طبية. كل مريض مختلف، اسأل فريقك الطبي.
+اشتركوا ليصلكم الموسم الأول.
+#فشل_الكلى #غسيل_الكلى #زراعة_الكلى #kidneyfailure #dialysis
+
+Captions
+TikTok / Facebook: فشل الكلى من الأول للآخر: الموسم صفر كامل مع وداد وسعاد، في فيديو واحد. أي حلقة كانت الأقرب لتجربتك؟ كل مريض مختلف، اسأل فريقك الطبي. #فشل_الكلى #غسيل_الكلى #زراعة_الكلى #لبنان
+Instagram (English): Wadad and Souad, my old kidneys, in one sitting: the best of Season 0. Which episode was closest to yours? Every patient is different, ask your medical team. #kidneyfailure #dialysis #kidneytransplant #lebanon
+
+Notes
+- Buffer can schedule YouTube regularVideo (landscape, up to 15 min), so the YouTube file can go through Buffer after approval; if it is refused, Omar uploads it in YouTube Studio.
+- The episodes keep their own end cards ("next episode: ..."), which read naturally between chapters.
