@@ -78,3 +78,4 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | ai36_haboura_catheter_upside_left.jpg | Haboura upside down (cap on the floor), purple, swinging LEFT with motion lines, yellow catheter tube to a urine bag on the hospital bed (Omar, Nano Banana, 3 Dec; tube starts near his face) | catheter after transplant, AI36 swing gag |
 - scenes/ai36_haboura_catheter_tip_FAILED.png (3 Dec, ElevenLabs gemini-3.1-flash-image edit, 609 credits): NOT USED. Tube still comes from below the face, not the cap tip; came out 16:9.
 - scenes/ai36_haboura_catheter_tip_v1.jpg (3 Dec, Omar, Nano Banana): Haboura upside down floating, catheter from the cap tip to the urine bag. Omar: 'okay but I prefer something better' — fallback only.
+- scenes/ai36_haboura_catheter_tip_v2.jpg (3 Dec, Omar, Nano Banana): better v2 — cap dome with tip, catheter from the tip, arms on the sides, no towel. Swing preview made with ffmpeg rotate 0.12 rad.
