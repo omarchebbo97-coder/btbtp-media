@@ -92,11 +92,25 @@ p{{font-size:13.6px;line-height:1.75}}
 .cols .t{{font-size:13px;font-weight:600;color:var(--navy);margin:4px 0 6px}}
 .cols .s{{font-size:11.2px;color:var(--mute);line-height:1.55;margin-top:6px}}
 
+/* week plan */
+.daily{{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:8px}}
+.daily div{{background:#fff;border-radius:12px;padding:6px 4px;text-align:center;font-size:10.2px;line-height:1.4;color:var(--ink)}}
+.daily .e{{font-size:20px;display:block}}
+.daily b{{color:var(--navy);display:block;font-size:11px}}
+table.week{{width:100%;border-collapse:separate;border-spacing:0 5px;font-size:11.2px;line-height:1.5}}
+table.week th{{font-size:10.5px;color:var(--gold);font-weight:600;text-align:right;padding:0 5px}}
+table.week td{{background:#fff;padding:5px 6px;vertical-align:top}}
+table.week td:first-child{{border-radius:0 10px 10px 0;font-weight:600;color:var(--navy);white-space:nowrap;width:46px}}
+table.week td:last-child{{border-radius:10px 0 0 10px}}
+table.week .fish{{color:#1f6f8b;font-weight:600}}
+.tip{{display:flex;gap:8px;align-items:flex-start;background:var(--navy);color:#fff;border-radius:12px;padding:7px 11px;margin-top:6px;font-size:11.2px;line-height:1.55}}
+.tip .k{{color:#e8c269;font-weight:600;white-space:nowrap}}
+
 /* checklist */
 .chk p{{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:12px;padding:9px 12px;margin:6px 0;font-size:13.6px}}
 .chk .box{{flex:0 0 16px;height:16px;border:2px solid var(--gold);border-radius:4px;margin-top:4px}}
 
-.src p{{font-size:11px;line-height:1.55;background:#fff;border-radius:10px;padding:7px 10px;margin:5px 0}}
+.src p{{font-size:10.6px;line-height:1.45;background:#fff;border-radius:10px;padding:5px 10px;margin:4px 0}}
 .src b{{color:var(--navy)}}
 
 .cover{{padding:0;background:var(--navy)}}
@@ -370,6 +384,32 @@ page("الماء: كم؟",
  '<div><div class="v">⚠️</div><div class="l">الكثير جداً قد يخفض الصوديوم</div></div></div>',
  hero="food_e8_happy.jpg", pos="center 50%")
 
+# ---------- sample week ----------
+W = [
+ ("السبت", "بيض مسلوق، خبز أسمر قليل الملح، خيار معقّم", "صدر دجاج مشوي، رز، خضار مطبوخة", "لبن مبستر، تفاحة معقّمة"),
+ ("الأحد", "لبنة مبسترة، خبز، بندورة معقّمة", '<span class="fish">🐟 سمك بالفرن</span>، بطاطا مسلوقة، سلطة معقّمة', "شوربة عدس"),
+ ("الاثنين", "شوفان بحليب مبستر، موزة صغيرة", "لحمة حمرا قليلة الدهن مشوية، برغل، كوسا مطبوخة", "جبنة بيضاء مبسترة، خبز، خيار"),
+ ("الثلاثاء", "بيض مستوي كاملاً، خبز", "فاصوليا مطبوخة، رز", "دجاج بالفرن، خضار مشوية"),
+ ("الأربعاء", "لبن مبستر، إجاص معقّم", '<span class="fish">🐟 تونة أو سردين معلّب</span>، معكرونة، خضار', "بطاطا بالفرن، لبن"),
+ ("الخميس", "فول مطبوخ، خبز", "كفتة بالفرن، رز، فاصوليا خضرا مطبوخة", "شوربة خضار، بيضة مسلوقة"),
+ ("الجمعة", "لبنة مبسترة، خبز، خيار", "مجدّرة، سلطة معقّمة", "دجاج مسلوق، بطاطا مسلوقة"),
+]
+page("أسبوع نموذجي: مثال، مش وصفة",
+ '<div class="daily">'
+ '<div><span class="e">💧</span><b>ماء</b>الكمية حسب فريقك</div>'
+ '<div><span class="e">🥗</span><b>٥ حصص</b>خضار وفاكهة يومياً</div>'
+ '<div><span class="e">🍗</span><b>بروتين</b>بكل وجبة</div>'
+ '<div><span class="e">🧂</span><b>ملح أقل</b>من ملعقة صغيرة</div>'
+ '</div>'
+ '<table class="week"><tr><th></th><th>فطور</th><th>غدا</th><th>عشا</th></tr>'
+ + "".join(f"<tr><td>{d}</td><td>{a}</td><td>{b}</td><td>{c}</td></tr>" for d, a, b, c in W)
+ + '</table>'
+ '<div class="tip"><span class="k">الطبخ</span><span>اشوِ أو اسلق أو اخبز بالفرن بدل القلي: دهون أقل. اختر خبزاً قليل الملح والسكر، والأسمر أفضل.</span></div>'
+ '<div class="tip"><span class="k">السمك</span><span>مرتين بالأسبوع، غير مقلي (جمعية القلب الأميركية).</span></div>'
+ '<div class="tip"><span class="k">الحركة</span><span>مشي ٣٠ دقيقة، ٥ أيام = ١٥٠ دقيقة بالأسبوع (WHO). ابدأ خفيفاً وبموافقة فريقك.</span></div>'
+ '<div class="tip" style="background:#fff8ec;color:var(--ink);border:1.5px dashed var(--amber)"><span class="k" style="color:var(--amber)">انتبه</span><span>البوتاسيوم عالٍ؟ فريقك قد يبدّل البطاطا والموز والبقوليات. السكر عالٍ؟ قد يخفّف الرز والخبز.</span></div>',
+ sub="يجمع إرشادات WHO والمراكز المعروفة مع ورقتي. فريقك يعدّله على قياسك.")
+
 # ---------- 19 checklist ----------
 qs = ["متى أعود إلى الخضار والفاكهة النيّة؟", "هل الرمّان ودبس الرمّان مسموحان مع دوائي؟", "هل اللحمة الحمرا والبقوليات مسموحة لي الآن؟",
       "ما نتيجة السكر والبوتاسيوم والمغنيزيوم والفوسفور عندي؟", "كم ملح وسكر مسموح لي في اليوم؟", "كم ماء أشرب؟",
@@ -386,6 +426,7 @@ page("لائحتي أنا", '<div class="chk">' + "".join(f'<p style="min-height
 src = [
  ("National Kidney Foundation (USA)", "Diet After Kidney Transplant · Common Nutrient and Herbal Interactions", "الجريب فروت، الرمّان، النارنج، الأعشاب، الملح، سلامة الغذاء"),
  ("World Health Organization", "Healthy diet, Fact sheet No. 394", "القاعدة العامة: الملح، السكر، الخضار والفاكهة، البقوليات"),
+ ("WHO 2020 · American Heart Association 2018", "Physical activity guidelines · Seafood advisory", "الحركة ١٥٠ دقيقة، السمك مرتين بالأسبوع"),
  ("FDA / USDA", "Food Safety for Transplant Recipients", "الأطعمة النيّة، اللحوم الباردة، حرارة الطبخ والبرّاد"),
  ("NHS Glasgow · Guy's and St Thomas' (UK)", "Diet after kidney transplant", "مدة تجنّب الأطعمة الأكثر جراثيم، الفوسفور، الكحول"),
  ("Kidney Care UK", "Vitamins and supplements with CKD or a kidney transplant", "الأعشاب والمكمّلات"),
