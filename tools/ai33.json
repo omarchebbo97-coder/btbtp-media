@@ -1,0 +1,165 @@
+{
+ "out": "S1_AI33_sperm_test",
+ "end": "حدا خبّرك إنّو الخصوبة بدّا وقت بعد الزراعة؟ شو قلّك فريقك الطبي؟",
+ "endsub": "Did anyone tell you fertility takes time after a transplant? What did your team say?",
+ "tempo": 1.12,
+ "gap": 0.2,
+ "tail": 2.4,
+ "lines": [
+  {
+   "who": "Souad",
+   "ar": "عمل فحص الحيوانات المنوية بعد الزراعة… وطلعوا قلال كتير! وداد، سمعتي؟",
+   "en": "He had a sperm test after the transplant… and they came out very few! Wadad, did you hear?",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.0,
+    1.12,
+    0.5,
+    0.55
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai33_l01_t.wav"
+  },
+  {
+   "who": "Wadad",
+   "ar": "قلال؟ وكيف بيعملوا هالفحص أصلاً؟",
+   "en": "Few? How do they even do that test?",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.45,
+    1.6,
+    0.36,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai33_l02_t.wav"
+  },
+  {
+   "who": "Souad",
+   "ar": "بيعطوك كاسة وبيفوّتوك عغرفة لحالك… وبس تطلع، البنت عالاستقبال بتطلّع يمين وشمال، بتقرّب لعندك، وبتوشوشك كأنّك عامل جريمة: عملتو ولّا لأ؟",
+   "en": "They give you a cup and put you in a room alone… and when you come out, the girl at the front desk looks left and right, leans in and whispers like you committed a crime: did you do it or not?",
+   "img": "/home/claude/btbtp-media/scenes/ai33_haboura_lab_sperm.jpg",
+   "z": [
+    1.0,
+    1.08,
+    0.5,
+    0.6
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai33_l03_t.wav",
+   "imgs": [
+    {
+     "img": "/home/claude/btbtp-media/scenes/ai33_reception_whisper.jpg",
+     "z": [
+      1.0,
+      1.1,
+      0.45,
+      0.55
+     ],
+     "at": 4.6
+    }
+   ]
+  },
+  {
+   "who": "Wadad",
+   "ar": "يي! عيب!",
+   "en": "Oh! Shame!",
+   "img": "/home/claude/btbtp-media/scenes/ai33_reception_whisper.jpg",
+   "z": [
+    1.7,
+    1.85,
+    0.2,
+    0.48
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai33_l04_t.wav"
+  },
+  {
+   "who": "Haboura",
+   "ar": "مش عيب! هيدا فحص طبي متل أي فحص! أنا عملت شغلي… الحق مش عليّي!",
+   "en": "It's not shameful! It's a medical test like any other! I did my job… it's not my fault!",
+   "img": "/home/claude/btbtp-media/scenes/ai33_haboura_lab_sperm.jpg",
+   "z": [
+    1.15,
+    1.3,
+    0.5,
+    0.62
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai33_l05_t.wav"
+  },
+  {
+   "who": "Baydat",
+   "ar": "الحق عالحبّة القاعدة فوقنا!",
+   "en": "Blame the pill sitting on top of us!",
+   "img": "/home/claude/btbtp-media/scenes/ai33_pill_on_baydat.jpg",
+   "z": [
+    1.35,
+    1.5,
+    0.5,
+    0.78
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai33_l06_t.wav"
+  },
+  {
+   "who": "Medicine",
+   "ar": "أنا دوا المناعة. بحمي الكلوة الجديدة… وإنتو صبروا شوي.",
+   "en": "I'm the immune medicine. I protect the new kidney… you two, be patient a bit.",
+   "img": "/home/claude/btbtp-media/scenes/ai33_pill_on_baydat.jpg",
+   "z": [
+    1.1,
+    1.25,
+    0.5,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai33_l07_t.wav"
+  },
+  {
+   "who": "Baydat",
+   "ar": "الجسم طالع من عملية كبيرة. بدّو كم شهر تا يطيب، والهرمونات تا ترجع تتظبط.",
+   "en": "The body just came out of major surgery. It needs a few months to heal, and the hormones to rebalance.",
+   "img": "/home/claude/btbtp-media/refs/baydat_xray_tall.jpg",
+   "z": [
+    1.0,
+    1.1,
+    0.5,
+    0.7
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai33_l08_t.wav"
+  },
+  {
+   "who": "Wadad",
+   "ar": "يعني ما سكّرنا المحل؟",
+   "en": "So we didn't close the shop?",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.3,
+    1.4,
+    0.38,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai33_l09_t.wav"
+  },
+  {
+   "who": "Baydat",
+   "ar": "لأ! بس اسألوا فريقكن الطبي… مش الخالات.",
+   "en": "No! But ask your medical team… not the aunties.",
+   "img": "/home/claude/btbtp-media/refs/baydat_xray_tall.jpg",
+   "z": [
+    1.35,
+    1.5,
+    0.5,
+    0.85
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai33_l10_t.wav"
+  },
+  {
+   "who": "Souad",
+   "ar": "نحنا كلاوي متقاعدة… مش مكتب استعلامات.",
+   "en": "We're retired kidneys… not an information desk.",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.45,
+    1.6,
+    0.64,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai33_l11_t.wav"
+  }
+ ]
+}
