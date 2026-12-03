@@ -73,3 +73,4 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | ai33_haboura_lab.jpg | Haboura sweating in the lab waiting room, holding a lidded sample cup (Omar, Nano Banana, 3 Dec) | sperm test, AI33 line 4 |
 | ai33_pill_on_baydat.jpg | The pill bottle, arms crossed and smug, sitting on the squashed, annoyed baydat (Omar, Nano Banana, 3 Dec) | immune medicine side effects on fertility, AI33 lines 5-6 |
 | ai33_reception_whisper.jpg | Lab receptionist whispering to Haboura (sample cup with two tiny sperm peeking out), Wadad and Souad peeking behind her (Omar, Nano Banana, 3 Dec) | AI33 line 3, the real moment at the lab |
+| ai33_haboura_lab_sperm.jpg | Haboura in the lab with three tiny sperm climbing out of his sample cup (Omar, Nano Banana, 3 Dec; screenshot, bars cropped) | AI33 line 4 |
