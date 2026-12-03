@@ -15,7 +15,7 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | heart_master.jpg | Angry, sweating heart pointing | blood pressure, heart strain |
 | bloodcell_master.jpg | Tired blood cell hugging a pillow | anaemia, tiredness, blood tests |
 | bone_master.jpg | Cracked bone | bones, calcium, phosphorus, parathyroid |
-| machine_master.png | Dialysis machine with tubes for arms | dialysis, fistula, the chair |
+| machine_master.png | Dialysis machine with tubes for arms (NOT for new posts: Omar 3 Dec, machine always in a centre) | dialysis, fistula, the chair |
 | banana_master.png | Sad banana with a suitcase | potassium, banned dialysis foods |
 | sushi_master.jpg | Sad salmon nigiri with a suitcase (made by Omar in Nano Banana, 17 Nov) | raw food / sushi off the plate after transplant, banned foods after transplant |
 | bladder_style.jpg | The bladder in a hammock, water splashing, alarm clock | bladder, water, peeing again after transplant |
