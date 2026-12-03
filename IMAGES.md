@@ -76,3 +76,4 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | ai33_haboura_lab_sperm.jpg | Haboura in the lab with three tiny sperm climbing out of his sample cup (Omar, Nano Banana, 3 Dec; screenshot, bars cropped) | AI33 line 4 |
 | ai36_haboura_catheter.jpg | Haboura turned purple, panicking, holding the catheter tube that runs to a urine bag on the hospital bed (Omar, Nano Banana, 3 Dec) | catheter after transplant, AI36 lines 3, 7, 9 |
 | ai36_haboura_catheter_upside_left.jpg | Haboura upside down (cap on the floor), purple, swinging LEFT with motion lines, yellow catheter tube to a urine bag on the hospital bed (Omar, Nano Banana, 3 Dec; tube starts near his face) | catheter after transplant, AI36 swing gag |
+- scenes/ai36_haboura_catheter_tip_FAILED.png (3 Dec, ElevenLabs gemini-3.1-flash-image edit, 609 credits): NOT USED. Tube still comes from below the face, not the cap tip; came out 16:9.
