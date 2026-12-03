@@ -1,0 +1,129 @@
+{
+ "out": "S1_AI36_catheter",
+ "end": "حسّيتو كمان بكل حركة؟ شو كان أصعب شي مع النربيش؟",
+ "endsub": "Did you feel every move too? What was the hardest part with the catheter?",
+ "tempo": 1.12,
+ "gap": 0.2,
+ "tail": 2.4,
+ "lines": [
+  {
+   "who": "Souad",
+   "ar": "وداد! بعد الزراعة… الهبّورة صار عندها دنَب!",
+   "en": "Wadad! After the transplant… the Haboura grew a tail!",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.0,
+    1.12,
+    0.5,
+    0.55
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai36_l01_t.wav"
+  },
+  {
+   "who": "Wadad",
+   "ar": "ودايماً مدندل!",
+   "en": "And always dangling!",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.45,
+    1.6,
+    0.36,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai36_l02_t.wav"
+  },
+  {
+   "who": "Haboura",
+   "ar": "إنتو بتضحكو… أنا كل حركة بحسّ فيها.",
+   "en": "You're laughing… I feel every move.",
+   "img": "/home/claude/btbtp-media/scenes/ai36_haboura_catheter_tip_v2.jpg",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai36_l03_t.wav",
+   "vid": "/home/claude/btbtp-media/video/clips/ai36_swing_anim.mp4"
+  },
+  {
+   "who": "Haboura",
+   "ar": "بقوم من التخت… بيشدّ. بتقلّب… بيشدّ. بمشي… بيشدّ!",
+   "en": "I get out of bed… it pulls. I turn over… it pulls. I walk… it pulls!",
+   "img": "/home/claude/btbtp-media/scenes/ai36_haboura_catheter_tip_v2.jpg",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai36_l04_t.wav",
+   "vid": "/home/claude/btbtp-media/video/clips/ai36_swing_free.mp4"
+  },
+  {
+   "who": "Haboura",
+   "ar": "ولوني تغيّر… كنت أحمر، صرت بنفسجي. وما طالع بإيدي شي.",
+   "en": "And my colour changed… I was red, now I'm purple. And there's nothing I can do.",
+   "img": "/home/claude/btbtp-media/scenes/ai36_haboura_catheter.jpg",
+   "z": [
+    1.0,
+    1.12,
+    0.5,
+    0.45
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai36_l05_t.wav"
+  },
+  {
+   "who": "Souad",
+   "ar": "وكل شوي تفوت الممرضة: خلّيني شوف النربيش!",
+   "en": "And every few minutes the nurse walks in: let me check the tube!",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.45,
+    1.6,
+    0.64,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai36_l06_t.wav"
+  },
+  {
+   "who": "Haboura",
+   "ar": "ما عاد في خصوصية… بس بعرف إنّها عم تحميني.",
+   "en": "No privacy left… but I know she's protecting me.",
+   "img": "/home/claude/btbtp-media/scenes/ai36_haboura_catheter_tip_v1.jpg",
+   "z": [
+    1.05,
+    1.18,
+    0.5,
+    0.45
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai36_l07_t.wav"
+  },
+  {
+   "who": "New kidney",
+   "ar": "النربيش بيضلّ كم يوم بعد العملية، تا يقيسوا البول وترتاح المثانة، والممرضات بيفحصوه تا ما يلتهب. كل مريض غير، اسألوا فريقكن الطبي.",
+   "en": "The catheter stays a few days after the operation, so they can measure the urine and let the bladder rest, and nurses check it so it doesn't get infected. Every patient is different, ask your medical team.",
+   "img": "/home/claude/btbtp-media/scenes/ai20_bed.jpg",
+   "z": [
+    1.0,
+    1.12,
+    0.5,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai36_l08_t.wav"
+  },
+  {
+   "who": "Haboura",
+   "ar": "وأوّل خطوة بلاه… حسّيت حالي رجعت بني آدم.",
+   "en": "And the first step without it… I felt human again.",
+   "img": "/home/claude/btbtp-media/scenes/ai20_pigeon.png",
+   "z": [
+    1.0,
+    1.15,
+    0.5,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai36_l09_t.wav"
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-# v2 builder: captions top, colour per speaker, long lines split, end card only in the tail
+# v2 builder (3 Dec: a line can use "vid": a video file looped under the captions, instead of "img"): captions top, colour per speaker, long lines split, end card only in the tail
 import json,subprocess,os,sys,re
 SP=os.environ.get('BTBTP_SP','/tmp/claude-0/-home-claude/988431de-1e8a-5e55-a69c-1b6d3578148a/scratchpad')
 COL={'Wadad':'rgba(168,64,112,.92)','Souad':'rgba(62,112,84,.92)','New kidney':'rgba(176,128,30,.94)','guest':'rgba(61,88,108,.93)','end':'rgba(61,88,108,.95)'}
@@ -31,7 +31,7 @@ def build(cfg_path):
         last=i==N;g=cfg.get('tail',2.8) if last else cfg.get('gap',0.3)
         a=l['audio'];sd=dur(a)/T;dd=sd+g;n=int(round(dd*30))
         img=l['img'];z0,z1,cx,cy=l['z']
-        names=plan[i-1];ins=['-loop','1','-i',img];ov='[v]';k=1;tot=sum(x[1] for x in names);t0=0;chain=''
+        names=plan[i-1];vid=l.get('vid');ins=(['-stream_loop','-1','-i',vid] if vid else ['-loop','1','-i',img]);ov='[v]';k=1;tot=sum(x[1] for x in names);t0=0;chain=''
         # optional picture switches inside one line (23 Nov): "imgs":[{"img":..,"z":[z0,z1,cx,cy],"at":seconds into the trimmed audio}]
         for e in l.get('imgs',[]):
             ez0,ez1,ecx,ecy=e['z'];ins+=['-loop','1','-i',e['img']];ta=e['at']/T
@@ -42,7 +42,8 @@ def build(cfg_path):
             chain+=f"{ov}[{k}]overlay=0:0:enable='between(t,{t0:.2f},{end:.2f})'[o{k}];";ov=f'[o{k}]';k+=1;t0=t1
         if last:
             ins+=['-i','endcard.png'];chain+=f"{ov}[{k}]overlay=0:0:enable='gte(t,{sd+0.25:.2f})'[o{k}];";ov=f'[o{k}]'
-        fc=f"[0]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,zoompan=z='{z0}+({z1}-{z0})*on/{n}':x='iw*{cx}-iw/zoom/2':y='ih*{cy}-ih/zoom/2':d={n}:s=1080x1920:fps=30[v];"+chain+f"{ov}format=yuv420p"
+        base=(f"[0]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,setpts=PTS-STARTPTS[v];" if vid else None)
+        fc=base+chain+f"{ov}format=yuv420p" if vid else f"[0]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,zoompan=z='{z0}+({z1}-{z0})*on/{n}':x='iw*{cx}-iw/zoom/2':y='ih*{cy}-ih/zoom/2':d={n}:s=1080x1920:fps=30[v];"+chain+f"{ov}format=yuv420p"
         subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y',*ins,'-filter_complex',fc,'-t',str(round(dd,3)),'-r','30','-c:v','libx264','-preset','medium','-crf','18',f'seg_{i}.mp4'],check=True)
         subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-i',a,'-af',f'atempo={T},apad=pad_dur={g},aresample=44100','-t',str(round(dd,3)),'-ac','2',f'a{i}.wav'],check=True)
         lst.write(f"file 'seg_{i}.mp4'\n");al.append(f'a{i}.wav')
