@@ -1,11 +1,69 @@
-{"post": "FAQ4", "swipe": true, "slides": [
-{"type": "hook", "photo": "../refs/medicine_master.jpg", "pos": "60%", "eyebrow": "You Asked · FAQ after transplant", "eyebrow_ar": "سألتوني · أسئلة بعد الزراعة", "sig": "Omar", "en": "My immune medicine and I have been together since 2006.", "ar": "أنا ودوا المناعة سوا من سنة ٢٠٠٦."},
-{"ground": "slate", "en": "You ask how long you take medicine after a transplant. Short answer: for as long as the new kidney works.", "ar": "بتسألوني لإيمتى بتاخد دوا بعد الزراعة. الجواب القصير: طول ما الكلية الجديدة شغّالة."},
-{"ground": "paper", "label": "Me", "label_ar": "أنا", "en": "First liver transplant in 2006. I've taken it every day since.", "ar": "أول زراعة كبد سنة ٢٠٠٦. ومن وقتها باخده كل يوم."},
-{"ground": "slate", "en": "Today: Prograf, Myfortic and Prednisone. Every day.", "ar": "اليوم: بروغراف، مايفورتيك وبريدنيزون. كل يوم."},
-{"ground": "paper", "label": "What changes", "label_ar": "شو بيتغيّر", "en": "The dose. It's usually higher at first, then lowered over time.", "ar": "الجرعة. عادةً بتكون أعلى بالأول، وبعدين بتخفّ مع الوقت."},
-{"ground": "slate", "en": "That's what my monthly blood test is for: my Prograf level.", "ar": "لهيك في فحص دم كل شهر: مستوى البروغراف."},
-{"ground": "paper", "label": "What doesn't", "label_ar": "شو ما بيتغيّر", "en": "Skipping isn't an option. A missed dose can give the body a chance to attack the kidney.", "ar": "التخطّي مش خيار. جرعة منسيّة ممكن تعطي الجسم فرصة يهاجم الكلية."},
-{"ground": "slate", "en": "I never stop or change a dose on my own. That call belongs to my medical team.", "ar": "عمري ما بوقّف أو بغيّر جرعة لحالي. هيدا قرار فريقي الطبي."},
-{"type": "cta", "ground": "sand", "en": "Same pills every day since 2006. They've outlasted my first liver.", "ar": "نفس الحبوب كل يوم من ٢٠٠٦. عمّروا أكتر من كبدي الأول.", "cta": ["When did you start yours? Comment the year.", "من أيمتى عم تاخد دواك؟ اكتب السنة بالتعليقات."]}
-]}
+{
+"post": "FAQ4",
+"swipe": true,
+"slides": [
+{
+"type": "hook",
+"photo": "../refs/medicine_prograf_en.jpg",
+"pos": "60%",
+"eyebrow": "You Asked · FAQ after transplant",
+"eyebrow_ar": "أسئلتكم عن الحياة بعد الزراعة",
+"sig": "Omar",
+"en": "My immune medicine and I have been together since 2006.",
+"ar": "أنا ودوا المناعة سوا من سنة ٢٠٠٦.",
+"photo_tt": "../refs/medicine_prograf_ar_tiktok.jpg",
+"pos_ig": "90%"
+},
+{
+"ground": "slate",
+"en": "You ask how long you take medicine after a transplant. Short answer: for as long as the new kidney works.",
+"ar": "بتسألوني لإيمتى بتاخد دوا بعد الزراعة. الجواب القصير: طول ما الكلية الجديدة شغّالة."
+},
+{
+"ground": "paper",
+"label": "Me",
+"label_ar": "أنا",
+"en": "First liver transplant in 2006. I've taken it every day since.",
+"ar": "أول زراعة كبد سنة ٢٠٠٦. ومن وقتها باخده كل يوم."
+},
+{
+"ground": "slate",
+"en": "Today: Prograf, Myfortic and Prednisone. Every day.",
+"ar": "اليوم: بروغراف، مايفورتيك وبريدنيزون. كل يوم."
+},
+{
+"ground": "paper",
+"label": "What changes",
+"label_ar": "شو بيتغيّر",
+"en": "The dose. It's usually higher at first, then lowered over time.",
+"ar": "الجرعة. عادةً بتكون أعلى بالأول، وبعدين بتخفّ مع الوقت."
+},
+{
+"ground": "slate",
+"en": "That's what my monthly blood test is for: my Prograf level.",
+"ar": "لهيك في فحص دم كل شهر: مستوى البروغراف."
+},
+{
+"ground": "paper",
+"label": "What doesn't",
+"label_ar": "شو ما بيتغيّر",
+"en": "Skipping isn't an option. A missed dose can give the body a chance to attack the kidney.",
+"ar": "التخطّي مش خيار. جرعة منسيّة ممكن تعطي الجسم فرصة يهاجم الكلية."
+},
+{
+"ground": "slate",
+"en": "I never stop or change a dose on my own. That call belongs to my medical team.",
+"ar": "عمري ما بوقّف أو بغيّر جرعة لحالي. هيدا قرار فريقي الطبي."
+},
+{
+"type": "cta",
+"ground": "sand",
+"en": "Same pills every day since 2006. They've outlasted my first liver.",
+"ar": "نفس الحبوب كل يوم من ٢٠٠٦. عمّروا أكتر من كبدي الأول.",
+"cta": [
+"When did you start yours? Comment the year.",
+"من أيمتى عم تاخد دواك؟ اكتب السنة بالتعليقات."
+]
+}
+]
+}
