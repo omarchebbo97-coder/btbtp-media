@@ -75,3 +75,4 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | ai33_reception_whisper.jpg | Lab receptionist whispering to Haboura (sample cup with two tiny sperm peeking out), Wadad and Souad peeking behind her (Omar, Nano Banana, 3 Dec) | AI33 line 3, the real moment at the lab |
 | ai33_haboura_lab_sperm.jpg | Haboura in the lab with three tiny sperm climbing out of his sample cup (Omar, Nano Banana, 3 Dec; screenshot, bars cropped) | AI33 line 4 |
 | ai36_haboura_catheter.jpg | Haboura turned purple, panicking, holding the catheter tube that runs to a urine bag on the hospital bed (Omar, Nano Banana, 3 Dec) | catheter after transplant, AI36 lines 3, 7, 9 |
+| ai36_haboura_catheter_upside_left.jpg | Haboura upside down (cap on the floor), purple, swinging LEFT with motion lines, yellow catheter tube to a urine bag on the hospital bed (Omar, Nano Banana, 3 Dec; tube starts near his face) | catheter after transplant, AI36 swing gag |
