@@ -72,3 +72,4 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | mushroom_master.jpg | NOT USED (Omar 3 Dec: the male organ character is Haboura, refs/haboura_master.png). Beige mushroom: shy, blushing, sweating, holding a lidded sample cup in a lab waiting room (Omar, Nano Banana, 3 Dec) | sperm test, male fertility, the sperm episode (AI33) |
 | ai33_haboura_lab.jpg | Haboura sweating in the lab waiting room, holding a lidded sample cup (Omar, Nano Banana, 3 Dec) | sperm test, AI33 line 4 |
 | ai33_pill_on_baydat.jpg | The pill bottle, arms crossed and smug, sitting on the squashed, annoyed baydat (Omar, Nano Banana, 3 Dec) | immune medicine side effects on fertility, AI33 lines 5-6 |
+| ai33_reception_whisper.jpg | Lab receptionist whispering to Haboura (sample cup with two tiny sperm peeking out), Wadad and Souad peeking behind her (Omar, Nano Banana, 3 Dec) | AI33 line 3, the real moment at the lab |
