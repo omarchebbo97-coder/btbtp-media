@@ -1,0 +1,62 @@
+{
+"post": "A09",
+"swipe": true,
+"slides": [
+{
+"type": "hook",
+"photo": "../scenes/ai09_paper.jpg",
+"pos": "72%",
+"eyebrow": "Universal Health Coverage Day",
+"eyebrow_ar": "يوم التغطية الصحية الشاملة",
+"sig": "Omar",
+"en": "June 2024: people's donations paid for my transplant. In three days.",
+"ar": "حزيران ٢٠٢٤: تبرّعات الناس دفعت حقّ زراعتي. بثلاث أيام."
+},
+{
+"ground": "slate",
+"en": "About $30,000. I have not been that popular since.",
+"ar": "حوالي ٣٠ ألف دولار. ومن وقتها، ما حدا رجع حبّني هالقدّ."
+},
+{
+"photo": "../scenes/dialysis_center_tall.jpg",
+"photo_tt": "../scenes/dialysis_center_tall_tiktok.jpg",
+"pos": "70%",
+"en": "Before that: dialysis. About $13,000 a year.",
+"ar": "قبلها: غسيل كلى. حوالي ١٣ ألف دولار بالسنة."
+},
+{
+"ground": "paper",
+"en": "Every year. Two years of dialysis: about $26,000.",
+"ar": "كل سنة. سنتين غسيل: حوالي ٢٦ ألف دولار."
+},
+{
+"ground": "slate",
+"label": "The transplant",
+"label_ar": "الزراعة",
+"en": "A kidney transplant: about $17,000. Once.",
+"ar": "زراعة الكلية: حوالي ١٧ ألف دولار. مرّة وحدة."
+},
+{
+"ground": "paper",
+"label": "Since August 2025",
+"label_ar": "من آب ٢٠٢٥",
+"en": "Lebanon's Ministry of Public Health covers the full cost of a kidney transplant for anyone who needs one.",
+"ar": "وزارة الصحة العامة بلبنان بتغطّي كامل كلفة زراعة الكلية لكل حدا بيحتاجها."
+},
+{
+"ground": "slate",
+"en": "One condition: there has to be a donor.",
+"ar": "بشرط واحد: يكون في متبرّع."
+},
+{
+"type": "cta",
+"ground": "sand",
+"en": "My brother gave me the kidney. Donations paid the bill.",
+"ar": "خيّي عطاني الكلية، وتبرّعات الناس دفعت الفاتورة.",
+"cta": [
+"Who paid for your dialysis or transplant?",
+"مين دفع حقّ غسيلك أو زراعتك؟"
+]
+}
+]
+}
