@@ -9,8 +9,8 @@
 "eyebrow": "Universal Health Coverage Day",
 "eyebrow_ar": "يوم التغطية الصحية الشاملة",
 "sig": "Omar",
-"en": "June 2024: people's donations paid for my kidney transplant.",
-"ar": "حزيران ٢٠٢٤: تبرّعات الناس دفعت حقّ زراعة الكلية."
+"en": "June 2024: people donated to my kidney transplant.",
+"ar": "حزيران ٢٠٢٤: الناس تبرّعوا لزراعة الكلية."
 },
 {
 "ground": "slate",
@@ -61,8 +61,8 @@
 {
 "type": "cta",
 "ground": "sand",
-"en": "My brother gave me the kidney. Donations paid the bill.",
-"ar": "خيّي عطاني الكلية، وتبرّعات الناس دفعت الفاتورة.",
+"en": "My brother gave me the kidney. People donated the rest.",
+"ar": "خيّي عطاني الكلية، والناس تبرّعوا بالباقي.",
 "cta": [
 "Who paid for your dialysis or transplant?",
 "مين دفع حقّ غسيلك أو زراعتك؟"
