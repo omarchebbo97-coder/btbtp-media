@@ -181,7 +181,7 @@ P.append('''<section class="page cover">
   <div class="k">دليل توعية مجاني · بعد زراعة الكلية أو الكبد</div>
   <h1>ماذا آكل بعد الزراعة؟</h1>
   <p>لماذا يسمع كل مريض جواباً مختلفاً، وما الذي تسأل عنه فريقك الطبي.</p>
-  <div class="by" style="color:#9aa3b5;font-size:11px;margin-bottom:-8px">آخر تحديث: كانون الأول ٢٠٢٦</div>
+  <div class="by" style="color:#9aa3b5;font-size:11px;margin-bottom:-8px">آخر تحديث: كانون الأول ٢٠٢٦ · راجعته أخصائية التغذية ياسمين أسطا <bdi dir="ltr">@wellthbyyasmine</bdi></div>
   <div class="by">من عمر · كبد من أبي في ٢٠٠٦، وكلية من أخي أمين في ٢٠٢٤<br><bdi dir="ltr">@omar_organtransplants</bdi></div>
  </div>
 </section>
@@ -198,7 +198,7 @@ page("اقرأ هذا أولاً",
  '<div class="legend" style="margin-top:16px"><span class="sub" style="margin:0 0 0 4px">كيف تقرأ الدليل:</span>'
  + badge("yes") + badge("no") + badge("less") + badge("ask") + '</div>'
  + why("لا تغيّر أكلك أو دواءك وحدك بسبب هذا الدليل. خذه معك إلى موعدك القادم.", "مهم"),
- sub="كتبته كمريض، لا كطبيب، وراجعته أخصائية تغذية. جمعت فيه ما تعلّمته وما تقوله مراكز زراعة معروفة.",
+ sub="كتبته كمريض، لا كطبيب، وراجعته أخصائية التغذية ياسمين أسطا <bdi dir=\"ltr\">@wellthbyyasmine</bdi>. جمعت فيه ما تعلّمته وما تقوله مراكز زراعة معروفة.",
  hero="food_newkidney_master.jpg", pos="center 45%")
 
 # ---------- 3 why different answers ----------
@@ -478,7 +478,7 @@ src = [
  ("Epidemiology 2007", "Carbonated beverages and chronic kidney disease", "الكولا والكلى"),
  ("Pharmaceutics 2022 (PMC9611668) · BioMed Res Int 2013", "Tacrolimus–food interactions · Nigella sativa and cyclosporine", "الفواكه والأعشاب مع الدواء"),
  ("Hôtel-Dieu de France, Beirut", "ورقة قسم التغذية التي أعطوني إياها بعد الزراعة", "تجربتي أنا"),
- ("Dietitian review, Dec 2026", "مراجعة أخصائية تغذية", "المدد، المطاعم، الغسل، الحرارة، الأقسام، الصوديوم، الماء"),
+ ("Dietitian Yasmine Osta, LD, MSc · @wellthbyyasmine", "مراجعة الدليل، كانون الأول ٢٠٢٦", "المدد، المطاعم، الغسل، الحرارة، الأقسام، الصوديوم، الماء"),
 ]
 page("المصادر", '<div class="src">' + "".join(f'<p><b class="lat">{a}</b><br><span class="lat">{b}</span><br>{c}</p>' for a, b, c in src) + "</div>",
  sub="كل معلومة في هذا الدليل من واحد من هذه المصادر أو من ورقة مستشفاي.")
