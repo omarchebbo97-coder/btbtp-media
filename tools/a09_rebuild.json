@@ -14,8 +14,18 @@
 },
 {
 "ground": "slate",
-"en": "It took three days. I have not been that popular since.",
-"ar": "أخدت تلات أيام. ومن وقتها، ما حدا رجع حبّني هالقدّ."
+"en": "About $30,000, in three days. I have not been that popular since.",
+"ar": "حوالي ٣٠ ألف دولار، بتلات أيام. ومن وقتها، ما حدا رجع حبّني هالقدّ."
+},
+{
+"ground": "paper",
+"en": "It wasn't only the operation: blood tests outside the hospital, scans, medicines.",
+"ar": "ما كانت بس للعملية: فحوصات دم برّا المستشفى، صور أشعة، وأدوية."
+},
+{
+"ground": "slate",
+"en": "And six months of Pentacarinate. Nearly $250 a session.",
+"ar": "وستّ أشهر بنتاكارينات. كل جلسة قرابة ٢٥٠ دولار."
 },
 {
 "photo": "../scenes/dialysis_center_tall.jpg",
