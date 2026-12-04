@@ -21,7 +21,7 @@
 - zaatar.jpg: زعتر
 - nuts.jpg: مكسّرات
 - dried_fruit.jpg: فاكهة مجفّفة
-- herb_cheese.jpg: أجبان فيها أعشاب أو بهارات
+- herb_cheese.jpg: شنكليش وأجبان بأعشاب
 - whipped_cream.jpg: كريما مخفوقة
 - loose_icecream.jpg: بوظة غير مغلّفة
 - single_packs.jpg: عبوات فردية
@@ -48,6 +48,12 @@
 - licorice.jpg: عرق سوس
 - black_seed.jpg: حبّة البركة
 - herbal_tea.jpg: زهورات وشاي أعشاب
+- creatine.jpg: كرياتين
+- whey.jpg: بروتين واي ومكمّلات بروتين
+- vitamin_c.jpg: فيتامين C بجرعات عالية
+- turmeric_pills.jpg: حبوب كركم
+- multivitamin.jpg: فيتامينات متعددة
+- detox.jpg: منتجات تنحيف وديتوكس
 - pickles.jpg: كبيس ومخلّلات
 - olives.jpg: زيتون
 - salty_cheese.jpg: أجبان مالحة
