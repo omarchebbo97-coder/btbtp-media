@@ -52,6 +52,7 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | h_end1.png | Heart in a hammock, new kidney with a clock |
 | h_in2.png | Heart angry with a complaint letter |
 | e12_arrive.png | New kidney arriving at the door with a suitcase, aunties on the sofa |
+| newkidney_christmas.jpg | New kidney in a Santa hat on a stool, hanging a water-bottle ornament on a small Christmas tree with a gold kidney star, inside the body (Omar, Nano Banana, 4 Dec) | Christmas, holidays |
 | e12_retire.png | Aunties retired on the sofa, new kidney in front |
 | ai03_jug.png / ai03_question.jpg | Bladder and new kidney with a water jug; reading a question (You Asked: water) |
 | ai09_hourglass.jpg | Aunties with an hourglass (waiting for a kidney) |
