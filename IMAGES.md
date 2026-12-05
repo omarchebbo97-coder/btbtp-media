@@ -82,3 +82,4 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 - scenes/ai36_haboura_catheter_tip_v2.jpg (3 Dec, Omar, Nano Banana): better v2 — cap dome with tip, catheter from the tip, arms on the sides, no towel. Swing preview made with ffmpeg rotate 0.12 rad.
 | ai22_wadad_fridge.jpg | Wadad (curlers, pearls, glasses, floral nightgown) caught at the open fridge at midnight with a plate of knafeh, clock at 12 (Omar, Nano Banana, 5 Dec) | appetite from immune medicine / cortisone, midnight snacks, AI22 line 5 |
 | ai22_moon_face.jpg | The new kidney at the bathroom mirror, its reflection puffed round like a full moon, full moon in the window (Omar, Nano Banana, 5 Dec) | moon face from cortisone, AI22 line 3 |
+| ai22_souad_acne.jpg | Souad (floral headscarf) at the bathroom mirror, her reflection shocked with pimples on her face (Omar, Nano Banana, 5 Dec) | acne from cortisone / immune medicine, AI22 line 7 |
