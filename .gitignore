@@ -1,1 +1,3 @@
 tools/node_modules
+# TikTok 3k+ originals not approved for posting (duplicates, personal data, other creators, AI, audio-only): kept local only, never pushed to this public repo (6 Dec)
+video/tiktok_new/*.mp4
