@@ -1,0 +1,205 @@
+{
+ "out": "S1_AI22_villains",
+ "end": "شو الخطّة اللي جرّبها فيك دوا المناعة؟",
+ "endsub": "Which plan did your immune medicine try on you?",
+ "tempo": 1.1,
+ "gap": 0.2,
+ "tail": 2.4,
+ "lines": [
+  {
+   "who": "Medicine",
+   "ar": "أنا دوا المناعة. بحمي الكلوة الجديدة… والباقي؟ عندي خطط.",
+   "en": "I'm the immune medicine. I protect the new kidney… and everything else? I have plans.",
+   "img": "/home/claude/btbtp-media/refs/medicine_master.jpg",
+   "z": [
+    1.0,
+    1.15,
+    0.5,
+    0.45
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l01_t.wav"
+  },
+  {
+   "who": "Medicine",
+   "ar": "خطّة الشعر: عند ناس بيخفّ… وعند ناس بيطلع بمحلّات ما حدا طلبها.",
+   "en": "The hair plan: for some it thins… for others it grows where nobody asked.",
+   "img": "/home/claude/btbtp-media/refs/hair_master.png",
+   "z": [
+    1.0,
+    1.12,
+    0.48,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l02_t.wav"
+  },
+  {
+   "who": "Medicine",
+   "ar": "خطّة الوجّ: بخلّيه مدوّر متل القمر.",
+   "en": "The face plan: I make it round like the moon.",
+   "img": "/home/claude/btbtp-media/scenes/ai22_moon_face.jpg",
+   "z": [
+    1.0,
+    1.15,
+    0.3,
+    0.42
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l03_t.wav"
+  },
+  {
+   "who": "Wadad",
+   "ar": "وأنا؟ نصّ الليل قدّام البرّاد… كلّو من وقت ما إجت هالجديدة!",
+   "en": "And me? Midnight, in front of the fridge… it's all since the new one came!",
+   "img": "/home/claude/btbtp-media/scenes/ai22_wadad_fridge.jpg",
+   "z": [
+    1.0,
+    1.12,
+    0.5,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l04_t.wav"
+  },
+  {
+   "who": "Baydat",
+   "ar": "وليش قاعد علينا نحنا؟!",
+   "en": "And why is he sitting on US?!",
+   "img": "/home/claude/btbtp-media/scenes/ai33_pill_on_baydat.jpg",
+   "z": [
+    1.05,
+    1.2,
+    0.5,
+    0.6
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l05_t.wav"
+  },
+  {
+   "who": "Medicine",
+   "ar": "وخطّة الجلد: حبوب عالوجّ وعالصدر… متل أيّام المراهقة.",
+   "en": "The skin plan: pimples on the face and the chest… like your teenage years.",
+   "img": "/home/claude/btbtp-media/scenes/ai22_souad_acne.jpg",
+   "z": [
+    1.0,
+    1.15,
+    0.35,
+    0.4
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l06_t.wav"
+  },
+  {
+   "who": "Medicine",
+   "ar": "خطّة البطن: أوّل كم شهر… بتصير تعرف كل حمّامات المنطقة.",
+   "en": "The stomach plan: the first few months… you get to know every bathroom in the neighbourhood.",
+   "img": "/home/claude/btbtp-media/refs/intestines_master.jpg",
+   "z": [
+    1.0,
+    1.12,
+    0.5,
+    0.55
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l07_t.wav"
+  },
+  {
+   "who": "Bone",
+   "ar": "وأنا؟ الكورتيزون عم ياكلني شوي شوي.",
+   "en": "And me? The cortisone is eating me bit by bit.",
+   "img": "/home/claude/btbtp-media/refs/bone_master.jpg",
+   "z": [
+    1.0,
+    1.12,
+    0.5,
+    0.55
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l08_t.wav"
+  },
+  {
+   "who": "Medicine",
+   "ar": "خطّة السكّر: بعلّي السكّر… وبتصير التحاليل عرس.",
+   "en": "The sugar plan: I push the sugar up… and your blood tests turn into a party.",
+   "img": "/home/claude/btbtp-media/refs/bloodcell_master.jpg",
+   "z": [
+    1.0,
+    1.12,
+    0.5,
+    0.55
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l09_t.wav"
+  },
+  {
+   "who": "Medicine",
+   "ar": "وخطّة النوم: الكلّ نايم… إلّا إنت.",
+   "en": "And the sleep plan: everyone's asleep… except you.",
+   "img": "/home/claude/btbtp-media/scenes/ai22_sleep_dark.jpg",
+   "z": [
+    1.0,
+    1.15,
+    0.5,
+    0.6
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l10_t.wav"
+  },
+  {
+   "who": "Souad",
+   "ar": "والفخد اللي بينمّل؟ أكيد من الجديدة!",
+   "en": "And the thigh that goes numb? For sure it's the new one!",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.45,
+    1.6,
+    0.64,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l11_t.wav"
+  },
+  {
+   "who": "Medicine",
+   "ar": "لا لا، هيدي مش أنا ولا هيي! هيدي من العملية.",
+   "en": "No no, that's not me, and not her! That's from the surgery.",
+   "img": "/home/claude/btbtp-media/refs/medicine_master.jpg",
+   "z": [
+    1.15,
+    1.3,
+    0.5,
+    0.4
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l12_t.wav"
+  },
+  {
+   "who": "New kidney",
+   "ar": "مش كل حدا بتصير معو كل هالخطط. وهيدا حديث مع فريقك الطبي… ما بتوقّف الدوا لحالك.",
+   "en": "Not everyone gets all these plans. That's a talk with your medical team… you don't stop the medicine on your own.",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1.0,
+    1.12,
+    0.5,
+    0.45
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l13_t.wav"
+  },
+  {
+   "who": "Medicine",
+   "ar": "وبعدو مبسوط بكلوتو؟!",
+   "en": "And he's STILL happy with his kidney?!",
+   "img": "/home/claude/btbtp-media/refs/medicine_master.jpg",
+   "z": [
+    1.2,
+    1.4,
+    0.5,
+    0.4
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l14_t.wav"
+  },
+  {
+   "who": "New kidney",
+   "ar": "كتير.",
+   "en": "Very.",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1.1,
+    1.25,
+    0.5,
+    0.4
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai22_l15_t.wav"
+  }
+ ]
+}
