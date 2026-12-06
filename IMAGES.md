@@ -84,3 +84,4 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | ai22_moon_face.jpg | The new kidney at the bathroom mirror, its reflection puffed round like a full moon, full moon in the window (Omar, Nano Banana, 5 Dec) | moon face from cortisone, AI22 line 3 |
 | ai22_souad_acne.jpg | Souad (floral headscarf) at the bathroom mirror, her reflection shocked with pimples on her face (Omar, Nano Banana, 5 Dec) | acne from cortisone / immune medicine, AI22 line 7 |
 | ai22_sleep_dark.jpg | newkidney_isolation_bedroom.jpg darkened to night (ffmpeg, 6 Dec, no credits) | can't sleep, insomnia from cortisone / immune medicine, AI22 sleep plan |
+| ai33_pill_on_baydat_prograf.jpg | Same as ai33_pill_on_baydat.jpg with PROGRAF / tacrolimus written on the white label (6 Dec, Omar asked) | Prograf side effects on the baydat, AI22 line 6 |
