@@ -1,0 +1,101 @@
+{
+ "out": "S1_AI37_forgotten_stent",
+ "end": "إيمتى شالولك الستنت؟ ولّا ما حدا قلّك إنك عندك واحد؟",
+ "endsub": "When did yours come out? Or did nobody tell you that you had one?",
+ "tempo": 1.0,
+ "gap": 0.2,
+ "tail": 2.4,
+ "lines": [
+  {
+   "who": "New kidney",
+   "ar": "إنت بعدك هون؟ قالولي كم أسبوع!",
+   "en": "You're still here? They told me a few weeks!",
+   "img": "/home/claude/btbtp-media/refs/stent_master.jpg",
+   "z": [
+    1.05,
+    1.15,
+    0.5,
+    0.62
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai37_l01_t.wav"
+  },
+  {
+   "who": "JJ stent",
+   "ar": "كم أسبوع… كم شهر… كم سنة. مين عم يعدّ؟",
+   "en": "A few weeks… a few months… a few years. Who's counting?",
+   "img": "/home/claude/btbtp-media/refs/stent_master.jpg",
+   "z": [
+    1.6,
+    1.75,
+    0.72,
+    0.62
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai37_l02_t.wav"
+  },
+  {
+   "who": "Wadad",
+   "ar": "هيدا الستنت. بيحطّوه بالعملية تا يحمي الكلوة الجديدة أوّل فترة.",
+   "en": "That's the stent. They put it in during the operation to protect the new kidney at first.",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.4,
+    1.55,
+    0.37,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai37_l03_t.wav"
+  },
+  {
+   "who": "Souad",
+   "ar": "بس لازم ينشال بعد كم أسبوع. ومرّات بينتسى سنين… وبيعمل التهابات وبتتكوّن عليه حصى.",
+   "en": "But it has to come out after a few weeks. Sometimes it's forgotten for years… it causes infections and stones form on it.",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.4,
+    1.55,
+    0.63,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai37_l04_t.wav"
+  },
+  {
+   "who": "JJ stent",
+   "ar": "أنا؟ حصى؟ أنا ضيف محترم!",
+   "en": "Me? Stones? I'm a respectable guest!",
+   "img": "/home/claude/btbtp-media/refs/stent_master.jpg",
+   "z": [
+    1.85,
+    2.0,
+    0.78,
+    0.6
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai37_l05_t.wav"
+  },
+  {
+   "who": "New kidney",
+   "ar": "الضيف المحترم بيعرف إيمتى يفلّ.",
+   "en": "A respectable guest knows when to leave.",
+   "img": "/home/claude/btbtp-media/refs/stent_master.jpg",
+   "z": [
+    1.6,
+    1.7,
+    0.3,
+    0.6
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai37_l06_t.wav"
+  },
+  {
+   "who": "JJ stent",
+   "ar": "طيّب… بس خلّيني كفّي الحلقة.",
+   "en": "Fine… just let me finish the episode.",
+   "img": "/home/claude/btbtp-media/refs/stent_master.jpg",
+   "z": [
+    1.45,
+    1.7,
+    0.74,
+    0.64
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai37_l07_t.wav"
+  }
+ ]
+}
