@@ -1,0 +1,56 @@
+{
+"post": "RM2",
+"swipe": true,
+"slides": [
+{
+"type": "hook",
+"photo": "../refs/real/RM2_transplant_hidden.jpg",
+"pos": "45%",
+"sig": "Omar",
+"en": "A whole medical team was waiting for me to pass gas.",
+"ar": "فريق طبي كامل كان ناطرني طلّع غازات."
+},
+{
+"ground": "slate",
+"en": "Day two after my kidney transplant. No food until the gut wakes up.",
+"ar": "اليوم التاني بعد زراعة الكلية. ممنوع الأكل لحتى تفيق المصارين."
+},
+{
+"ground": "paper",
+"en": "And how do they know it's awake? Gas.",
+"ar": "وكيف بيعرفوا إنّها فاقت؟ الغازات."
+},
+{
+"photo": "../refs/intestines_master.jpg",
+"pos": "60%",
+"pos_ig": "80%",
+"en": "Every round, the same question: \"Anything yet?\"",
+"ar": "بكل جولة، نفس السؤال: «في شي؟»"
+},
+{
+"ground": "slate",
+"en": "Meanwhile, the cortisone made me hungrier than I have ever been.",
+"ar": "وبهالوقت، الكورتيزون خلّاني جوعان متل ما عمري جعت."
+},
+{
+"ground": "paper",
+"en": "Hungrier than ever. Not allowed to eat. Waiting on gas.",
+"ar": "جوعان أكتر من أي وقت. ممنوع آكل. وناطر غازات."
+},
+{
+"ground": "slate",
+"en": "When it finally happened, it was the most celebrated moment of my day.",
+"ar": "ولمّا صارت أخيراً، كانت أكتر لحظة انحتفل فيها بنهاري."
+},
+{
+"type": "cta",
+"ground": "sand",
+"en": "A new kidney, and the big news of the day was gas.",
+"ar": "كلية جديدة، وأهمّ خبر بالنهار كان غازات.",
+"cta": [
+"What's your funniest hospital moment? Tell me in the comments.",
+"شو أطرف لحظة صارت معك بالمستشفى؟ خبّرني بالتعليقات."
+]
+}
+]
+}

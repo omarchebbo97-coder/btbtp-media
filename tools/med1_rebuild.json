@@ -1,0 +1,81 @@
+{
+"post": "MED1",
+"swipe": true,
+"slides": [
+{
+"type": "hook",
+"photo": "../refs/medicine_prograf_en.jpg",
+"photo_tt": "../refs/medicine_prograf_ar_tiktok.jpg",
+"pos": "60%",
+"pos_ig": "100%",
+"eyebrow": "You Asked · FAQ after transplant",
+"eyebrow_ar": "أسئلتكم عن الحياة بعد الزراعة",
+"sig": "Omar",
+"en": "Seven medicines a day. Three of them protect my brother's kidney.",
+"ar": "سبع أدوية كل يوم. تلاتة منهن بيحموا كلية خيّي."
+},
+{
+"ground": "slate",
+"en": "My immune system thinks the new kidney is a burglar.",
+"ar": "جهاز المناعة عندي مفكّر إنّو الكلية الجديدة حرامي."
+},
+{
+"ground": "paper",
+"label": "Prograf (tacrolimus)",
+"label_ar": "بروغراف (تاكروليموس)",
+"en": "Prograf cuts the alarm. It blocks the signal that wakes up the immune cells.",
+"ar": "البروغراف بيقطع الإنذار. بيمنع الإشارة اللي بتفيّق خلايا المناعة."
+},
+{
+"ground": "slate",
+"label": "Every month",
+"label_ar": "كل شهر",
+"en": "A blood test checks my Prograf level. Grapefruit and pomegranate can push it up.",
+"ar": "فحص دم لمستوى البروغراف. الجريب فروت والرمّان ممكن يرفعوه."
+},
+{
+"photo": "../refs/medicine_myfortic.jpg",
+"pos": "60%",
+"pos_ig": "100%",
+"en": "Myfortic stops the reinforcements. It keeps immune cells from multiplying.",
+"ar": "المايفورتيك بيوقّف التعزيزات. بيمنع خلايا المناعة تتكاثر.",
+"photo_tt": "../refs/medicine_myfortic_ar_tiktok.jpg"
+},
+{
+"ground": "paper",
+"label": "Prednisone",
+"label_ar": "بريدنيزون",
+"en": "Prednisone turns everything down. A steroid that calms the whole immune response.",
+"ar": "البريدنيزون بيخفّف كل شي. كورتيزون بيروّق ردّة فعل المناعة كلّها."
+},
+{
+"ground": "slate",
+"en": "It's also the one behind the round face and the midnight hunger.",
+"ar": "وهوّي كمان ورا الوجه المدوّر والجوع نص الليل."
+},
+{
+"ground": "paper",
+"label": "Why three",
+"label_ar": "ليش تلاتة",
+"en": "Smaller doses from three angles mean fewer side effects than one big dose.",
+"ar": "جرعات أصغر من تلات جهات، يعني أعراض جانبية أقل من جرعة وحدة كبيرة."
+},
+{
+"ground": "slate",
+"label": "The other four",
+"label_ar": "الأربعة الباقيين",
+"en": "Isoptin and Concor for blood pressure and the heart. Vitamin D. Magnesium, because some of these medicines make the body lose it.",
+"ar": "إيزوبتين وكونكور للضغط والقلب. فيتامين د. والمغنيسيوم، لأنّو بعض هالأدوية بتخلّي الجسم يخسره."
+},
+{
+"type": "cta",
+"ground": "sand",
+"en": "Immune medicine every day since 2006. It's been with me longer than this kidney.",
+"ar": "دوا المناعة معي كل يوم من ٢٠٠٦. أقدم من هالكلية.",
+"cta": [
+"Which pill do you never forget? Comment its name.",
+"أيّ دوا عمرك ما بتنساه؟ اكتب اسمه بالتعليقات."
+]
+}
+]
+}
