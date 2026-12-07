@@ -77,3 +77,4 @@
 
 - VOICE TRIM RECIPE (exact, matches AI28/AI32 wavs): ffmpeg -i in.mp3 -af "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse" -ar 44100 -ac 1 out_t.wav
 - AI32 lifting episode (7 Dec): 8 lines voiced once each, 549 credits, work/audio/ai32_lNN_t.wav (26.3 s total); waiting for Omar's Nano Banana pictures before the build.
+- JJ STENT CHARACTER (Omar, 7 Dec): refs/stent_master.jpg (Nano Banana), voice efz2hVShG5BbKLpPzPnI "JJ stent (BTBTP)": young Lebanese lazy lodger, slow, cheeky (sample 2 of 3). Facts source: Forgotten ureteral stents, systematic review, PMC10913558; transplant case reports PMC9272339, PMC12400456.
