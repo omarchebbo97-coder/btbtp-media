@@ -1,0 +1,98 @@
+{
+"post": "NY27",
+"swipe": true,
+"slides": [
+{
+"type": "hook",
+"photo": "../refs/aunties_master.png",
+"pos": "65%",
+"eyebrow": "New Year 2027",
+"eyebrow_ar": "رأس السنة ٢٠٢٧",
+"sig": "Omar",
+"en": "My organs wrote their New Year's resolutions.",
+"ar": "أعضائي كتبت قراراتها للسنة الجديدة."
+},
+{
+"ground": "slate",
+"en": "Some are old, some are new, one came from my brother. Each one made a promise for 2027.",
+"ar": "بعضها قديم، بعضها جديد، وواحد جاءني من أخي. وكلّ واحد وعد بشيء لسنة ٢٠٢٧."
+},
+{
+"type": "hook",
+"photo": "../refs/newkidney_master.png",
+"pos": "65%",
+"eyebrow": "The new kidney",
+"eyebrow_ar": "الكلية الجديدة",
+"en": "“3 litres of water a day. Every day.”",
+"ar": "«٣ ليترات ماء في اليوم. كل يوم.»"
+},
+{
+"type": "hook",
+"photo": "../scenes/bladder_low.jpg",
+"pos": "70%",
+"eyebrow": "The bladder",
+"eyebrow_ar": "المثانة",
+"en": "“Stop complaining about the three litres.”",
+"ar": "«سأتوقّف عن الشكوى من الليترات الثلاثة.»"
+},
+{
+"type": "hook",
+"photo": "../refs/guard_master.png",
+"pos": "65%",
+"eyebrow": "The immune guard",
+"eyebrow_ar": "حارس المناعة",
+"en": "“Stay calm. The new kidney is family, not an intruder.”",
+"ar": "«سأبقى هادئاً. الكلية الجديدة من العائلة، وليست دخيلة.»"
+},
+{
+"type": "hook",
+"photo": "../refs/medicine_prograf_en.jpg",
+"photo_tt": "../refs/medicine_prograf_ar_tiktok.jpg",
+"pos": "60%",
+"pos_ig": "40%",
+"eyebrow": "Prograf",
+"eyebrow_ar": "بروغراف",
+"en": "“On time, every day. Even on New Year's Eve.”",
+"ar": "«على الدقيقة، كل يوم. حتى ليلة رأس السنة.»"
+},
+{
+"type": "hook",
+"photo": "../refs/stent_master.jpg",
+"pos": "65%",
+"eyebrow": "The JJ stent",
+"eyebrow_ar": "الدعامة البولية",
+"en": "“Leave on time. Without being asked twice.”",
+"ar": "«سأغادر في موعدي، من دون أن يطلبوا مني مرّتين.»"
+},
+{
+"type": "hook",
+"photo": "../refs/haboura_master.png",
+"pos": "65%",
+"eyebrow": "Haboura",
+"eyebrow_ar": "الهبّورة",
+"en": "“Stop blushing at every check-up. Hard, when you're already red.”",
+"ar": "«سأتوقّف عن الاحمرار في كل فحص. صعب، وأنا أحمر أصلاً.»",
+"pos_ig": "40%"
+},
+{
+"type": "hook",
+"photo": "../scenes/e12_retire.png",
+"pos": "65%",
+"eyebrow": "Wadad and Souad, the old kidneys",
+"eyebrow_ar": "وداد وسعاد، الكليتان القديمتان",
+"en": "“This year we retire for real. We take the sofa. The new kidney takes the work.”",
+"ar": "«هذه السنة نتقاعد فعلاً. الكنبة لنا، والشغل على الكلية الجديدة.»",
+"pos_ig": "40%"
+},
+{
+"type": "cta",
+"ground": "sand",
+"en": "Me? I just carry them all around.",
+"ar": "وأنا؟ أنا فقط أحملهم كلّهم معي.",
+"cta": [
+"What's your health resolution for 2027?",
+"ما قرارك الصحي لسنة ٢٠٢٧؟"
+]
+}
+]
+}

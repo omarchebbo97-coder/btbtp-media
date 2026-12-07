@@ -1,0 +1,70 @@
+{
+"post": "XMAS26",
+"swipe": true,
+"slides": [
+{
+"type": "hook",
+"photo": "../scenes/newkidney_christmas.jpg",
+"pos": "60%",
+"eyebrow": "Christmas 2026",
+"eyebrow_ar": "عيد الميلاد ٢٠٢٦",
+"sig": "Omar",
+"en": "My new kidney's third Christmas with me.",
+"ar": "كليتي الجديدة تحتفل معي بعيد الميلاد للمرّة الثالثة."
+},
+{
+"ground": "slate",
+"en": "13 June 2024: my brother Amine gave me his kidney. The biggest gift of my life.",
+"ar": "١٣ حزيران ٢٠٢٤: أخي أمين أعطاني كليته. أكبر هدية في حياتي."
+},
+{
+"ground": "paper",
+"en": "No ribbon. No wrapping paper. Just an operating room.",
+"ar": "بلا شريط ولا ورق تغليف. فقط غرفة عمليات."
+},
+{
+"type": "hook",
+"photo": "../scenes/newkidney_isolation_bedroom.jpg",
+"pos": "75%",
+"en": "Then two months of quarantine at home, in a mask.",
+"ar": "بعدها شهران من العزل في البيت، مع كمّامة."
+},
+{
+"ground": "slate",
+"label": "Christmas 2024",
+"label_ar": "عيد الميلاد ٢٠٢٤",
+"en": "Its first Christmas. It was six months old, and I was still careful around crowds.",
+"ar": "أول عيد لها معي. كان عمرها ستة أشهر، وكنت ما زلت حذراً من الزحمة."
+},
+{
+"ground": "paper",
+"en": "On my plate: no grapefruit, no pomegranate, no raw kibbeh.",
+"ar": "في صحني: لا جريب فروت، لا رمّان، ولا كبّة نيّة."
+},
+{
+"ground": "slate",
+"en": "3 litres of water a day, no days off. Even the tree has a water bottle on it.",
+"ar": "٣ ليترات ماء في اليوم، بلا عطلة. حتى الشجرة عليها قنينة ماء."
+},
+{
+"ground": "paper",
+"en": "And my immune medicine, on time, every day. Christmas Eve included.",
+"ar": "ودواء المناعة على الدقيقة، كل يوم. ليلة الميلاد أيضاً."
+},
+{
+"ground": "slate",
+"en": "Not everyone has a brother like Amine. That's why organ donation matters.",
+"ar": "ليس لكل مريض أخ مثل أمين. لهذا التبرّع بالأعضاء مهم."
+},
+{
+"type": "cta",
+"ground": "sand",
+"en": "Third Christmas together. Best gift I ever got, and I didn't even have to pretend I liked it.",
+"ar": "عيد الميلاد الثالث معاً. أجمل هدية في حياتي، ولم أضطر حتى أن أتظاهر بأنها أعجبتني.",
+"cta": [
+"Who gave you the biggest gift of your life?",
+"مَن أعطاك أكبر هدية في حياتك؟"
+]
+}
+]
+}
