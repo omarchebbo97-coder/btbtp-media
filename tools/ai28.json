@@ -1,0 +1,126 @@
+{
+ "out": "S1_AI28_immune_guard",
+ "end": "حدا قلّكن إنو الجسم ممكن يرفض الكلوة الجديدة؟ شو كانت ردّة فعلكن؟",
+ "endsub": "Did anyone tell you the body can reject a new kidney? How did you react?",
+ "tempo": 1.1,
+ "gap": 0.2,
+ "tail": 2.4,
+ "lines": [
+  {
+   "who": "Immune guard",
+   "ar": "وقّفي عندك! مين إنتي؟ ومين فوّتك لهون؟",
+   "en": "Stop right there! Who are you? And who let you in here?",
+   "img": "/home/claude/btbtp-media/refs/guard_master.png",
+   "z": [
+    1.0,
+    1.1,
+    0.5,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai28_l01_t.wav",
+   "imgs": [
+    {
+     "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+     "z": [
+      1.05,
+      1.12,
+      0.5,
+      0.45
+     ],
+     "at": 1.15
+    }
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "مرحبا… أنا من عند أمين. جايي إشتغل بس.",
+   "en": "Hi… I'm from Amine. I'm just here to work.",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1.0,
+    1.1,
+    0.5,
+    0.45
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai28_l02_t.wav"
+  },
+  {
+   "who": "Immune guard",
+   "ar": "غريبة يعني برّا. هيدي شغلتي.",
+   "en": "Stranger means out. That's my job.",
+   "img": "/home/claude/btbtp-media/refs/guard_master.png",
+   "z": [
+    1.05,
+    1.18,
+    0.5,
+    0.45
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai28_l03_t.wav"
+  },
+  {
+   "who": "Wadad",
+   "ar": "هيدا حرس المناعة. بيطرد كل غريب… جرثومة أو كلوة، ما بيفرّق.",
+   "en": "That's the immune guard. He throws out every stranger… a germ or a kidney, he can't tell.",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.4,
+    1.55,
+    0.37,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai28_l04_t.wav"
+  },
+  {
+   "who": "Souad",
+   "ar": "لهيك عمر بياخد دوا المناعة كل يوم، عالدقيقة. الدوا بيروّق الحرس.",
+   "en": "That's why Omar takes his immune medicine every day, on the minute. It calms the guard down.",
+   "img": "/home/claude/btbtp-media/refs/medicine_prograf_ar_tiktok.jpg",
+   "z": [
+    1.0,
+    1.12,
+    0.5,
+    0.45
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai28_l05_t.wav"
+  },
+  {
+   "who": "Wadad",
+   "ar": "بس لمّا الحرس بينعس… الجراثيم كمان بتفوت. لهيك الالتهابات أسهل بعد الزراعة، متل التهاب البول.",
+   "en": "But when the guard dozes off… germs get in too. That's why infections come easier after a transplant, like a urine infection.",
+   "img": "/home/claude/btbtp-media/scenes/ai28_guard_sleepy.jpg",
+   "z": [
+    1.0,
+    1.3,
+    0.5,
+    0.47
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai28_l06_t.wav"
+  },
+  {
+   "who": "Immune guard",
+   "ar": "طيّب… طيّب… بس عيني عليكي.",
+   "en": "Fine… fine… but I've got my eye on you.",
+   "img": "/home/claude/btbtp-media/refs/guard_master.png",
+   "z": [
+    1.12,
+    1.22,
+    0.5,
+    0.45
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai28_l07_t.wav"
+  },
+  {
+   "who": "New kidney",
+   "ar": "وأنا عيني عالساعة.",
+   "en": "And I've got my eye on the clock.",
+   "img": "/home/claude/btbtp-media/scenes/h_end1.png",
+   "z": [
+    1.3,
+    1.45,
+    0.63,
+    0.53
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai28_l08_t.wav"
+  }
+ ]
+}
