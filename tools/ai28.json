@@ -113,12 +113,12 @@
    "who": "New kidney",
    "ar": "وأنا عيني عالساعة.",
    "en": "And I've got my eye on the clock.",
-   "img": "/home/claude/btbtp-media/scenes/h_end1.png",
+   "img": "/home/claude/btbtp-media/scenes/ai28_kidney_prograf_clock.jpg",
    "z": [
-    1.3,
-    1.45,
-    0.63,
-    0.53
+    1.0,
+    1.08,
+    0.45,
+    0.62
    ],
    "audio": "/home/claude/btbtp-media/work/audio/ai28_l08_t.wav"
   }

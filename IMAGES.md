@@ -86,3 +86,4 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | ai22_sleep_dark.jpg | newkidney_isolation_bedroom.jpg darkened to night (ffmpeg, 6 Dec, no credits) | can't sleep, insomnia from cortisone / immune medicine, AI22 sleep plan |
 | ai33_pill_on_baydat_prograf.jpg | Same as ai33_pill_on_baydat.jpg with PROGRAF / tacrolimus written on the white label (6 Dec, Omar asked) | Prograf side effects on the baydat, AI22 line 6 |
 | ai28_guard_sleepy.jpg | refs/guard_master.png darkened (ffmpeg, 7 Dec, no credits): the immune guard dozing | the guard falling asleep, weaker immunity, infections after transplant, AI28 line 6 |
+| ai28_kidney_prograf_clock.jpg | The new kidney (backpack) hugging the Prograf bottle (Arabic label بروغراف / تاكروليموس), a small alarm clock beside them, the immune guard dozing by his door in the background, Zzz (Omar, Nano Banana, 7 Dec) | taking immune medicine on time, the guard calmed by the medicine, AI28 line 8 |
