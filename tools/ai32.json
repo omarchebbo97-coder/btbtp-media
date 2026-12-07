@@ -1,0 +1,114 @@
+{
+ "out": "S1_AI32_lifting",
+ "end": "شو أوّل شي تقيل حملتو بعد الزراعة؟ ومين زعّقلك؟",
+ "endsub": "What was the first heavy thing you lifted after your transplant? And who yelled at you?",
+ "tempo": 1.0,
+ "gap": 0.2,
+ "tail": 2.4,
+ "lines": [
+  {
+   "who": "Souad",
+   "ar": "نزّل قنينة الغاز! نزّلها هلّق!",
+   "en": "Put the gas cylinder down! Right now!",
+   "img": "/home/claude/btbtp-media/scenes/ai32_kidney_gas_cylinder_fill.jpg",
+   "z": [
+    1.25,
+    1.35,
+    0.72,
+    0.6
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai32_l01_t.wav"
+  },
+  {
+   "who": "New kidney",
+   "ar": "شو؟ صرت منيح… حاسس حالي سوبرمان.",
+   "en": "What? I'm fine now… I feel like Superman.",
+   "img": "/home/claude/btbtp-media/scenes/ai32_kidney_gas_cylinder_fill.jpg",
+   "z": [
+    1.25,
+    1.4,
+    0.45,
+    0.58
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai32_l02_t.wav"
+  },
+  {
+   "who": "Wadad",
+   "ar": "سوبرمان مع جرح بنص بطنو.",
+   "en": "Superman with a scar across his belly.",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.4,
+    1.55,
+    0.37,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai32_l03_t.wav"
+  },
+  {
+   "who": "Souad",
+   "ar": "بعد الزراعة، الجرح بدّو وقت يسكّر من جوّا، حتى لو من برّا مبيّن منيح. التقيل ممنوع كم أسبوع.",
+   "en": "After a transplant, the wound needs time to heal inside, even if it looks fine outside. Nothing heavy for a few weeks.",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.4,
+    1.55,
+    0.63,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai32_l04_t.wav"
+  },
+  {
+   "who": "Wadad",
+   "ar": "وقدّيش يعني «كم أسبوع»؟",
+   "en": "And how many is \"a few weeks\"?",
+   "img": "/home/claude/btbtp-media/refs/aunties_master.png",
+   "z": [
+    1.3,
+    1.45,
+    0.37,
+    0.5
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai32_l05_t.wav"
+  },
+  {
+   "who": "New kidney",
+   "ar": "هيدا بيقرّرو الفريق الطبي… مش جارنا أبو سمير.",
+   "en": "That's for the medical team to decide… not our neighbour Abu Samir.",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1.0,
+    1.1,
+    0.5,
+    0.45
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai32_l06_t.wav"
+  },
+  {
+   "who": "Wadad",
+   "ar": "يعني مين بدّو يطلّع الغاز؟",
+   "en": "So who's going to carry the gas up?",
+   "img": "/home/claude/btbtp-media/scenes/ai32_wadad_stairs_gas.jpg",
+   "z": [
+    1.0,
+    1.12,
+    0.4,
+    0.6
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai32_l07_t.wav"
+  },
+  {
+   "who": "New kidney",
+   "ar": "إنتي يا وداد.",
+   "en": "You, Wadad.",
+   "img": "/home/claude/btbtp-media/scenes/ai32_wadad_stairs_gas.jpg",
+   "z": [
+    1.1,
+    1.3,
+    0.68,
+    0.45
+   ],
+   "audio": "/home/claude/btbtp-media/work/audio/ai32_l08_t.wav"
+  }
+ ]
+}
