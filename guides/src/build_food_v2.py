@@ -81,6 +81,7 @@ p{{font-size:13.6px;line-height:1.75}}
 .g4{{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
 .g4 div{{background:#fff;border-radius:16px;padding:11px 10px;text-align:center}}
 .g4 .e{{font-size:34px;line-height:1.2}}
+.g4.tight{{gap:8px}} .g4.tight div{{padding:7px 10px}}
 .g4 .v{{font-size:24px;font-weight:600;color:var(--navy);direction:ltr}}
 .g4 .t{{font-size:14px;font-weight:600;color:var(--navy);margin-top:2px}}
 .g4 .s{{font-size:11.5px;color:var(--mute);line-height:1.5;margin-top:3px}}
@@ -352,7 +353,7 @@ divider("٣", "على المدى الطويل: القلب والسكر والض�
 
 # ---------- WHO baseline ----------
 page("القاعدة العامة لكل الناس",
- '<div class="g4">'
+ '<div class="g4 tight">'
  '<div><div class="e">🧂</div><div class="v">5 g</div><div class="t">ملح في اليوم كحدّ أقصى</div><div class="s">حوالي ملعقة صغيرة واحدة.</div></div>'
  '<div><div class="e">🍬</div><div class="v">12</div><div class="t">ملعقة سكر مضاف كحدّ أقصى</div><div class="s">والأفضل أقل من ٦. يشمل العسل والعصير.</div></div>'
  '<div><div class="e">🥗</div><div class="v">400 g</div><div class="t">خضار وفاكهة</div><div class="s">خمس حصص في اليوم.</div></div>'
