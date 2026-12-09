@@ -190,7 +190,7 @@ def profile(emoji, color, title, cause, food):
 
 # ---------- 1 cover ----------
 P.append('''<section class="page cover">
- <div class="img" style="background-image:url(img/food_e7_hug.jpg)"></div>
+ <div class="img" style="background-image:url(img/food_cover_omar.jpg);background-position:center 35%"></div>
  <div class="txt">
   <div class="k">دليل مجاني · بعد زراعة الكلية أو الكبد</div>
   <h1>ماذا آكل بعد الزراعة؟</h1>
