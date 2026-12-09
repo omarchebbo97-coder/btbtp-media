@@ -122,16 +122,29 @@ table.week .fish{{color:#1f6f8b;font-weight:600}}
 .src b{{color:var(--navy)}}
 
 .cover{{padding:0;background:var(--navy)}}
-.cover .img{{height:5.9in;background:center 45%/cover}}
+.cover .img{{height:6.6in;background:center 45%/cover}}
 .cover .txt{{padding:20px 26px;color:#fff}}
 .cover .k{{color:#e8c269;font-size:12px;font-weight:600}}
 .cover h1{{color:#fff;font-size:33px;margin:6px 0 8px}}
 .cover p{{color:#dfe3ea;font-size:14px}}
 .cover .by{{margin-top:14px;font-size:12px;color:#e8c269}}
+.hd{{display:inline-flex;align-items:center;gap:4px;direction:ltr}}
+.cover .handles{{position:absolute;left:0;right:0;bottom:0;padding:12px 26px 16px;border-top:1px solid rgba(232,194,105,.35);display:flex;flex-direction:column;gap:7px}}
+.cover .handles .r{{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:#dfe3ea}}
+.cover .handles .hd{{color:#e8c269;font-size:12.5px;font-weight:600;gap:6px}}
 .legend{{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}}
 """
 
-FOOT = '<div class="foot"><span>للتوعية فقط. فريقك الطبي هو من يقرّر.</span><span class="h">@omar_organtransplants</span></div>'
+
+def ico(kind, size=14, color="currentColor"):
+    st=f'width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="{color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"'
+    if kind=="ig": return f'<svg {st}><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="{color}"/></svg>'
+    if kind=="yt": return f'<svg {st}><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="{color}"/></svg>'
+    if kind=="tt": return f'<svg {st}><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.6 2.4 4.4 5 4.6"/></svg>'
+def handle(kinds, h, size=14, color="currentColor"):
+    return '<span class="hd">' + "".join(ico(k,size,color) for k in kinds) + f'<bdi dir="ltr">@{h}</bdi></span>'
+
+FOOT = '<div class="foot"><span>للتوعية فقط. فريقك الطبي هو من يقرّر.</span><span class="h">' + handle(["ig","tt","yt"], "omar_organtransplants", 10) + '</span></div>'
 BADGE = {"yes": "نعم", "no": "لا", "less": "قلّل", "ask": "اسأل فريقك الطبي"}
 def badge(v): return f'<span class="b {v}">{BADGE[v]}</span>'
 
@@ -179,11 +192,13 @@ def profile(emoji, color, title, cause, food):
 P.append('''<section class="page cover">
  <div class="img" style="background-image:url(img/food_e7_hug.jpg)"></div>
  <div class="txt">
-  <div class="k">دليل توعية مجاني · بعد زراعة الكلية أو الكبد</div>
+  <div class="k">دليل مجاني · بعد زراعة الكلية أو الكبد</div>
   <h1>ماذا آكل بعد الزراعة؟</h1>
-  <p>لماذا يسمع كل مريض جواباً مختلفاً، وما الذي تسأل عنه فريقك الطبي.</p>
-  <div class="by" style="color:#9aa3b5;font-size:11px;margin-bottom:-8px">آخر تحديث: كانون الأول ٢٠٢٦ · راجعته أخصائية التغذية ياسمين الأسطة <bdi dir="ltr">@wellthbyyasmine</bdi></div>
-  <div class="by">من عمر · كبد من أبي في ٢٠٠٦، وكلية من أخي أمين في ٢٠٢٤<br><bdi dir="ltr">@omar_organtransplants</bdi></div>
+  <p>وماذا تسأل فريقك الطبي.</p>
+ </div>
+ <div class="handles">
+  <div class="r"><span>من عمر</span>''' + handle(["ig","tt","yt"], "omar_organtransplants", 15, "#e8c269") + '''</div>
+  <div class="r"><span>راجعته أخصائية التغذية ياسمين الأسطة</span>''' + handle(["ig"], "wellthbyyasmine", 15, "#e8c269") + '''</div>
  </div>
 </section>
 ''')
@@ -199,7 +214,7 @@ page("اقرأ هذا أولاً",
  '<div class="legend" style="margin-top:16px"><span class="sub" style="margin:0 0 0 4px">كيف تقرأ الدليل:</span>'
  + badge("yes") + badge("no") + badge("less") + badge("ask") + '</div>'
  + why("لا تغيّر أكلك أو دواءك وحدك بسبب هذا الدليل. خذه معك إلى موعدك القادم.", "مهم"),
- sub="كتبته كمريض، لا كطبيب، وراجعته أخصائية التغذية ياسمين الأسطة <bdi dir=\"ltr\">@wellthbyyasmine</bdi>. جمعت فيه ما تعلّمته وما تقوله مراكز زراعة معروفة.",
+ sub="كتبته كمريض، لا كطبيب. جمعت فيه ما تعلّمته وما تقوله مراكز زراعة معروفة.",
  hero="food_newkidney_master.jpg", pos="center 45%")
 
 # ---------- 3 why different answers ----------
