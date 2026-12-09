@@ -432,7 +432,7 @@ page("الكحول: نعم أو لا؟",
  '</div>'
  + why("الكحول يضيف سعرات ووزناً ويرفع الضغط. لا تقرّر وحدك، ولا تخجل من السؤال.", "لماذا؟"),
  sub="السؤال الذي يخجل كثيرون من طرحه. الجواب يختلف حسب العضو والمركز.",
- hero="food_h_in2.jpg", pos="center 55%")
+ hero="food_alcohol.jpg", pos="center 58%")
 
 # ---------- 18 water ----------
 page("الماء: كم؟",
@@ -500,9 +500,10 @@ page("المصادر", '<div class="src">' + "".join(f'<p><b class="lat">{a}</b>
  sub="كل معلومة في هذا الدليل من واحد من هذه المصادر أو من ورقة مستشفاي.")
 
 # ---------- 21 back ----------
-P.append('<section class="page cover"><div class="img" style="background-image:url(img/food_h_end1.jpg);height:6.4in"></div><div class="txt">'
- '<h1 style="font-size:26px">شاركه مع من يحتاجه</h1><p>مريض جديد، أهل مريض، أو صديق سمع «ممنوع» ولم يعرف لماذا.</p>'
- '<div class="by">قصّتي كاملة في كتابي «Beyond The Body, Beyond The Pain»<br><bdi dir="ltr">@omar_organtransplants</bdi></div></div></section>\n')
+P.append('<section class="page cover"><div class="img" style="background-image:url(img/food_h_end1.jpg);height:6.6in"></div><div class="txt">'
+ '<h1 style="font-size:28px">شاركه مع من يحتاجه</h1><p>قصّتي كاملة في كتابي «<bdi dir="ltr">Beyond The Body, Beyond The Pain</bdi>»</p></div>'
+ '<div class="handles"><div class="r"><span>من عمر</span>' + handle(["ig","tt","yt"], "omar_organtransplants", 15, "#e8c269") + '</div>'
+ '<div class="r"><span>راجعته أخصائية التغذية ياسمين الأسطة</span>' + handle(["ig"], "wellthbyyasmine", 15, "#e8c269") + '</div></div></section>\n')
 
 html = f'<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(P)}</body></html>'
 open(os.path.join(D, "food_after_transplant_ar_v2.html"), "w", encoding="utf-8").write(html)
