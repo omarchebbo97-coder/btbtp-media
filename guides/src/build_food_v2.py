@@ -223,7 +223,7 @@ page("لماذا سمعت أجوبة مختلفة؟",
  + '<div class="g4">'
  '<div><div class="e">💊</div><div class="t">دواؤك</div><div class="s">تاكروليموس؟ سيكلوسبورين؟ كورتيزون؟ كل دواء له أطعمة تزعجه.</div></div>'
  '<div><div class="e">📅</div><div class="t">متى زرعت</div><div class="s">الأسابيع الأولى غير السنة الأولى، وغير بعد سنوات.</div></div>'
- '<div><div class="e">🩸</div><div class="t">فحوصات دمك</div><div class="s">سكر، بوتاسيوم، مغنيزيوم، فوسفور، صوديوم.</div></div>'
+ '<div><div class="e">🩸</div><div class="t">فحوصات دمك</div><div class="s">مستوى البروغراف، سكر، بوتاسيوم، مغنيزيوم، فوسفور، صوديوم…</div></div>'
  '<div><div class="e">🏥</div><div class="t">طبيبك ومستشفاك</div><div class="s">كل طبيب وكل مستشفى له قواعده.</div></div>'
  '</div>'
  + why("لهذا قد يكون كل واحد منهم على حق، بالنسبة لمريضه هو.", "الخلاصة"),
