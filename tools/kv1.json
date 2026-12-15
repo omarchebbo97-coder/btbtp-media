@@ -1,0 +1,95 @@
+{
+ "post": "KV1",
+ "swipe": true,
+ "slides": [
+  {
+   "type": "hook",
+   "photo": "../scenes/e12_arrive.png",
+   "pos": "70%",
+   "pos_ig": "22%",
+   "eyebrow": "Kidney voucher",
+   "eyebrow_ar": "قسيمة الكلية",
+   "en": "Donate a kidney today. Your loved one gets one later, if they ever need it.",
+   "ar": "تتبرّع بكليتك اليوم، ومن تحبّه يحصل على كلية لاحقاً إذا احتاجها يوماً.",
+   "sig": "Omar",
+   "top_tt": 450
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/ai09_hourglass.jpg",
+   "pos": "70%",
+   "pos_ig": "22%",
+   "en": "It started in 2014 with a grandfather who couldn't wait.",
+   "ar": "بدأت الفكرة عام ٢٠١٤ مع جدّ لم يكن يستطيع الانتظار.",
+   "top_tt": 450
+  },
+  {
+   "label": "The grandfather",
+   "label_ar": "الجدّ",
+   "ground": "paper",
+   "en": "His grandson would need a kidney in 10 to 15 years. He was already 65.",
+   "ar": "حفيده سيحتاج كلية بعد ١٠ إلى ١٥ سنة، وهو كان قد بلغ ٦٥ عاماً.",
+   "pad_tt": "300px 190px 470px 190px"
+  },
+  {
+   "label": "How it works",
+   "label_ar": "كيف تعمل",
+   "ground": "slate",
+   "en": "You donate your kidney now, to a stranger who needs one today.",
+   "ar": "تتبرّع بكليتك الآن لشخص غريب يحتاجها اليوم.",
+   "pad_tt": "300px 190px 470px 190px"
+  },
+  {
+   "label": "How it works",
+   "label_ar": "كيف تعمل",
+   "ground": "paper",
+   "en": "Your loved one gets a voucher: priority for a living donor kidney when they need it.",
+   "ar": "ومن تحبّه يحصل على قسيمة: أولوية لكلية من متبرّع حيّ عندما يحتاجها.",
+   "pad_tt": "300px 190px 470px 190px"
+  },
+  {
+   "label": "Family voucher",
+   "label_ar": "قسيمة العائلة",
+   "ground": "slate",
+   "en": "One donation can name up to five family members.",
+   "ar": "تبرّع واحد يمكن أن يشمل حتى خمسة أفراد من العائلة.",
+   "pad_tt": "300px 190px 470px 190px"
+  },
+  {
+   "label": "Family voucher",
+   "label_ar": "قسيمة العائلة",
+   "ground": "paper",
+   "en": "When one of them uses it, the other vouchers end.",
+   "ar": "عندما يستخدمها أحدهم، تنتهي القسائم الأخرى.",
+   "pad_tt": "300px 190px 470px 190px"
+  },
+  {
+   "label": "Where",
+   "label_ar": "أين",
+   "ground": "slate",
+   "en": "It's a US programme, run by the National Kidney Registry with over 100 transplant centres.",
+   "ar": "إنه برنامج أمريكي يديره السجلّ الوطني للكلى مع أكثر من ١٠٠ مركز زراعة.",
+   "pad_tt": "300px 190px 470px 190px"
+  },
+  {
+   "label": "Here",
+   "label_ar": "عندنا",
+   "photo": "../refs/newkidney_master.png",
+   "pos": "65%",
+   "en": "Most kidneys here come from family, like mine came from my brother. Ask your medical team about living donation.",
+   "ar": "معظم الكلى عندنا تأتي من العائلة، مثل كليتي التي جاءت من أخي. اسأل فريقك الطبي عن التبرّع من الأحياء.",
+   "top_tt": 450
+  },
+  {
+   "type": "cta",
+   "ground": "sand",
+   "en": "Would you donate today for someone you love tomorrow?",
+   "ar": "هل تتبرّع اليوم من أجل شخص تحبّه غداً؟",
+   "cta": [
+    "Yes or no? Tell me in the comments.",
+    "نعم أم لا؟ اكتب في التعليقات."
+   ],
+   "pad_tt": "300px 190px 470px 190px"
+  }
+ ]
+}
