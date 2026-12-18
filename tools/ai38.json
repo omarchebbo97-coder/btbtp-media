@@ -1,0 +1,116 @@
+{
+ "out": "S1_AI38_the_tank",
+ "end": "شو كان السؤال اللي استحيت تسأله لفريقك الطبي بعد الزراعة؟",
+ "endsub": "What question were you too shy to ask your medical team after your transplant?",
+ "tempo": 1.04,
+ "gap": 0.22,
+ "tail": 2.6,
+ "lines": [
+  {
+   "who": "Baydat",
+   "ar": "شوف! الخزّان شبه فاضي… كم نقطة بس!",
+   "en": "Look! The tank's almost empty… just a few drops!",
+   "audio": "/home/claude/btb/work/audio/ai38_l01_t.wav",
+   "img": "/home/claude/btb/refs/baydat_xray_tall.jpg",
+   "z": [
+    1.7,
+    2.0,
+    0.5,
+    0.74
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "هيدا خزّان الخصوبة، مش خزّان البنزين. والمريض ركّب كلوة من تلات شهور.",
+   "en": "That's the fertility tank, not a fuel tank. And this patient got his kidney three months ago.",
+   "audio": "/home/claude/btb/work/audio/ai38_l02_t.wav",
+   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "vid": "/home/claude/btb/scenes/ai38_tank_slow.mp4",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Baydat",
+   "ar": "ولاحظ… وخجلان يسأل فريقو الطبي!",
+   "en": "He noticed… and he's too shy to ask his medical team!",
+   "audio": "/home/claude/btb/work/audio/ai38_l03_t.wav",
+   "img": "/home/claude/btb/refs/baydat_xray_tall.jpg",
+   "z": [
+    2.1,
+    2.3,
+    0.5,
+    0.76
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "بعد الزراعة الجسم والأدوية لسّا عم يتأقلموا. المصنع بدّو وقت، أحياناً سنة كاملة، وبعدها بيعمل الفحص.",
+   "en": "After a transplant, the body and the medicines are still adjusting. The factory needs time, sometimes a whole year, then he gets tested.",
+   "audio": "/home/claude/btb/work/audio/ai38_l04_t.wav",
+   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "z": [
+    1.15,
+    1.35,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "who": "Baydat",
+   "ar": "سنة؟! وهو هلّق عم يقرأ عالإنترنت ويخاف أكتر!",
+   "en": "A year?! And right now he's reading the internet and getting more scared!",
+   "audio": "/home/claude/btb/work/audio/ai38_l05_t.wav",
+   "img": "/home/claude/btb/refs/baydat_xray_tall.jpg",
+   "z": [
+    1.5,
+    1.6,
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "أنا بعد ستّة أشهر من الزراعة، فحصي كان أقلّ من المعدّل.",
+   "en": "Me? Six months after my transplant, my result was below normal.",
+   "audio": "/home/claude/btb/work/audio/ai38_l06_t.wav",
+   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "z": [
+    1.7,
+    1.9,
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "who": "Baydat",
+   "ar": "يعني ما لازم أركض عالمحطّة؟",
+   "en": "So I don't need to rush to the petrol station?",
+   "audio": "/home/claude/btb/work/audio/ai38_l07_t.wav",
+   "img": "/home/claude/btb/refs/baydat_xray_tall.jpg",
+   "z": [
+    2.3,
+    2.5,
+    0.5,
+    0.77
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "ما في محطّة. في صبر… وفحص بعد سنة.",
+   "en": "There's no station. There's patience… and a test after a year.",
+   "audio": "/home/claude/btb/work/audio/ai38_l08_t.wav",
+   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "vid": "/home/claude/btb/scenes/ai38_tank_refill.mp4",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}
