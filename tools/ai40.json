@@ -1,0 +1,120 @@
+{
+ "out": "S1_AI40_two_poops",
+ "end": "شو أغرب شي عملتو الأدوية بمعدتك بعد الزراعة؟",
+ "endsub": "What's the strangest thing your medicines did to your stomach after transplant?",
+ "tempo": 1.04,
+ "gap": 0.22,
+ "tail": 2.6,
+ "lines": [
+  {
+   "who": "New kidney",
+   "ar": "يا خرا! امبارح مسكّرين، واليوم فاتحين عالآخر؟!",
+   "en": "Oh crap! Yesterday you were shut, and today you're wide open?!",
+   "audio": "/home/claude/btb/work/audio/ai40_l01_t.wav",
+   "vid": "/home/claude/btb/scenes/ai40_s1.mp4",
+   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Hard poop",
+   "ar": "أنا علقان من امبارح… مش طالع.",
+   "en": "I've been stuck since yesterday… not coming out.",
+   "audio": "/home/claude/btb/work/audio/ai40_l02_t.wav",
+   "vid": "/home/claude/btb/scenes/ai40_s2.mp4",
+   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Liquid poop",
+   "ar": "وأنا طالع بلا استئذان!",
+   "en": "And I'm leaving without asking!",
+   "audio": "/home/claude/btb/work/audio/ai40_l03_t.wav",
+   "vid": "/home/claude/btb/scenes/ai40_s3.mp4",
+   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Hard poop",
+   "ar": "وإذا علقت كتير، بضغط على قسطل البول تبعك… والبول بيرجع عليك.",
+   "en": "And if I stay stuck too long, I press on your urine tube… and the urine backs up into you.",
+   "audio": "/home/claude/btb/work/audio/ai40_l04_t.wav",
+   "vid": "/home/claude/btb/scenes/ai40_s4.mp4",
+   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Liquid poop",
+   "ar": "وأنا بخلّي مستوى البروغراف يطلع بالدم… والزيادة بتأذيك إنت.",
+   "en": "And I push the Prograf level up in the blood… and too much of it hurts you.",
+   "audio": "/home/claude/btb/work/audio/ai40_l05_t.wav",
+   "vid": "/home/claude/btb/scenes/ai40_s5.mp4",
+   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "عُمَر ما صار معو ولا شي من هيدا… بس كتار منكن كتبولو إنو صار معكن.",
+   "en": "None of this happened to Omar… but many of you wrote to him that it happened to you.",
+   "audio": "/home/claude/btb/work/audio/ai40_l06_t.wav",
+   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "z": [
+    1.15,
+    1.3,
+    0.5,
+    0.52
+   ]
+  },
+  {
+   "who": "Liquid poop",
+   "ar": "يعني نحنا التنين ضدّك؟",
+   "en": "So we're both against you?",
+   "audio": "/home/claude/btb/work/audio/ai40_l07_t.wav",
+   "vid": "/home/claude/btb/scenes/ai40_s7.mp4",
+   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "لا… بس إذا طوّلتو، بخبّر عليكن الفريق الطبي.",
+   "en": "No… but if you drag on, I'm telling the medical team on you.",
+   "audio": "/home/claude/btb/work/audio/ai40_l08_t.wav",
+   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "z": [
+    1.6,
+    1.75,
+    0.5,
+    0.45
+   ]
+  }
+ ]
+}
