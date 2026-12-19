@@ -1,0 +1,101 @@
+{
+ "out": "S1_AI39_holiday_dinner",
+ "end": "شو كانت أصعب أكلة تتجنّبها بالعيد؟",
+ "endsub": "What was the hardest food to avoid over the holidays?",
+ "tempo": 1.04,
+ "gap": 0.22,
+ "tail": 2.6,
+ "lines": [
+  {
+   "who": "Bladder",
+   "ar": "عشا العيد! شوربة، بوظة، تلج… وأنا قاعدة فاضية عالكرسي من أيام الغسيل!",
+   "en": "Holiday dinner! Soup, ice cream, ice… and I've been sitting empty on this stool since the dialysis days!",
+   "audio": "/home/claude/btb/work/audio/ai39_l01_t.wav",
+   "img": "/home/claude/btb/scenes/e8_empty.png",
+   "z": [
+    1.25,
+    1.45,
+    0.48,
+    0.6
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "أيام الغسيل كانوا يحسبوا كل شي سائل: الشوربة، البوظة، حتى التلج. مش بس الميّ.",
+   "en": "On dialysis they counted every liquid: soup, ice cream, even ice. Not just water.",
+   "audio": "/home/claude/btb/work/audio/ai39_l02_t.wav",
+   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "z": [
+    1.2,
+    1.4,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "who": "Bladder",
+   "ar": "حتى التلج؟! يعني أنا كنت عم أستنّى عالفاضي؟",
+   "en": "Even ice?! So I was waiting for nothing?",
+   "audio": "/home/claude/btb/work/audio/ai39_l03_t.wav",
+   "img": "/home/claude/btb/scenes/e8_empty.png",
+   "z": [
+    2.0,
+    2.2,
+    0.48,
+    0.52
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "أنا كنت عدّ الرشفات عالعشا، وبعدين اكتشفت إنو الشوربة محسوبة.",
+   "en": "I used to count sips at dinner, then found out the soup counted too.",
+   "audio": "/home/claude/btb/work/audio/ai39_l04_t.wav",
+   "img": "/home/claude/btb/scenes/ai03_jug.jpg",
+   "z": [
+    1.6,
+    1.75,
+    0.33,
+    0.62
+   ]
+  },
+  {
+   "who": "Bladder",
+   "ar": "وهلّق؟ فيني ارجع انبسط؟",
+   "en": "And now? Can I enjoy myself again?",
+   "audio": "/home/claude/btb/work/audio/ai39_l05_t.wav",
+   "img": "/home/claude/btb/scenes/e8_empty.png",
+   "z": [
+    1.0,
+    1.1,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "بعد الزراعة في مرونة أكتر، وبتقدر تشرب ميّ أكتر. بس فريقك الطبي بيحدّد، وكل مريض مختلف.",
+   "en": "After a transplant there's more flexibility, and you can drink more water. But your medical team decides, and every patient is different.",
+   "audio": "/home/claude/btb/work/audio/ai39_l06_t.wav",
+   "img": "/home/claude/btb/scenes/ai03_jug.jpg",
+   "z": [
+    1.05,
+    1.25,
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "who": "Bladder",
+   "ar": "يعني أخيراً بوظة العيد… بإذن الفريق الطبي.",
+   "en": "So finally, holiday ice cream… with the medical team's permission.",
+   "audio": "/home/claude/btb/work/audio/ai39_l07_t.wav",
+   "img": "/home/claude/btb/scenes/e8_happy.png",
+   "z": [
+    1.15,
+    1.35,
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}
