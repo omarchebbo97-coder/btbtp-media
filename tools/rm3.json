@@ -1,0 +1,67 @@
+{
+"post": "RM3",
+"swipe": true,
+"slides": [
+{
+"type": "hook",
+"photo": "../refs/real/RM3_cup_hidden.jpg",
+"pos": "45%",
+"sig": "Omar",
+"en": "The test men run away from.",
+"ar": "الفحص اللي الرجال بيهربوا منو.",
+"top_tt": 450
+},
+{
+"photo": "../refs/baydat_xray_tall.jpg",
+"pos": "85%",
+"en": "It's a semen analysis. Kidney failure can affect sperm, and one small cup shows how much.",
+"ar": "تحليل السائل المنوي. الفشل الكلوي ممكن يأثّر على الحيوانات المنوية، وكوب صغير بيبيّن قديش.",
+"top_tt": 450
+},
+{
+"label": "What it measures",
+"label_ar": "شو بيقيس",
+"ground": "paper",
+"en": "Volume. Count. Movement. Shape.",
+"ar": "الكمية. العدد. الحركة. الشكل.",
+"pad_tt": "300px 190px 470px 190px"
+},
+{
+"photo": "../refs/testosterone_master.png",
+"pos": "65%",
+"en": "When to ask: before a transplant, before trying for a baby, or before starting some anti-rejection drugs.",
+"ar": "متى تسأل عنو: قبل الزراعة، قبل ما تجرّب تجيب ولد، أو قبل ما تبلّش بعض أدوية منع الرفض.",
+"top_tt": 450
+},
+{
+"ground": "slate",
+"en": "How it's done: a private room and a sterile cup.",
+"ar": "كيف بيصير: غرفة خاصة وكوب معقّم.",
+"pad_tt": "300px 190px 470px 190px"
+},
+{
+"photo": "../refs/aunties_master.png",
+"pos": "65%",
+"en": "Usually a few days without ejaculating first. Your lab gives the details.",
+"ar": "وعادةً امتناع لكم يوم قبلو. المختبر بيعطيك التفاصيل.",
+"top_tt": 450
+},
+{
+"ground": "paper",
+"en": "The hardest part is not the cup. It's booking the appointment.",
+"ar": "أصعب شي مش الكوب. أصعب شي تحجز الموعد.",
+"pad_tt": "300px 190px 470px 190px"
+},
+{
+"type": "cta",
+"ground": "sand",
+"en": "Every patient is different. Ask your medical team.",
+"ar": "كل مريض مختلف. اسأل فريقك الطبي.",
+"cta": [
+"Send it to a man who keeps putting it off.",
+"ابعتها لرجّال عم يأجّل هالفحص."
+],
+"pad_tt": "300px 190px 470px 190px"
+}
+]
+}
