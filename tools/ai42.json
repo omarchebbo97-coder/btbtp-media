@@ -11,7 +11,7 @@
    "ar": "الساعة عدّت وإنت لساتك عالتلفون! وين دوايي؟!",
    "en": "Time's up and you're still on your phone! Where's my medicine?!",
    "audio": "/home/claude/btb/work/audio/ai42_l01_t.wav",
-   "img": "/home/claude/btb/scenes/ai42_bottle_phone_sofa.jpg",
+   "img": "/home/claude/btb/scenes/ai42_bottle_phone_sofa_prograf.jpg",
    "z": [
     1.0,
     1.15,
@@ -37,12 +37,12 @@
    "ar": "بنفس الوقت؟ يعني نص ساعة بتفرق؟",
    "en": "Same time? Does half an hour really matter?",
    "audio": "/home/claude/btb/work/audio/ai42_l03_t.wav",
-   "img": "/home/claude/btb/refs/medicine_master.jpg",
+   "img": "/home/claude/btb/refs/medicine_prograf_ar.jpg",
    "z": [
-    1.15,
-    1.3,
+    1.05,
+    1.2,
     0.5,
-    0.47
+    0.6
    ]
   },
   {
@@ -50,7 +50,7 @@
    "ar": "مستوى الدوا بالدم لازم يضل ثابت. أنا بحطّ منبّه عالتلفون.",
    "en": "The medicine level in the blood has to stay steady. I set an alarm on my phone.",
    "audio": "/home/claude/btb/work/audio/ai42_l04_t.wav",
-   "img": "/home/claude/btb/scenes/ai42_kidney_bottle_clock_nolabel.jpg",
+   "img": "/home/claude/btb/scenes/ai28_kidney_prograf_clock.jpg",
    "z": [
     1.3,
     1.45,
@@ -63,7 +63,7 @@
    "ar": "وإذا نسيت؟",
    "en": "And if you forget?",
    "audio": "/home/claude/btb/work/audio/ai42_l05_t.wav",
-   "img": "/home/claude/btb/scenes/ai42_bottle_phone_sofa.jpg",
+   "img": "/home/claude/btb/scenes/ai42_bottle_phone_sofa_prograf.jpg",
    "z": [
     1.5,
     1.65,
@@ -89,7 +89,7 @@
    "ar": "منبّه؟! تأخّرت عالفكرة!",
    "en": "An alarm?! You're late with that idea!",
    "audio": "/home/claude/btb/work/audio/ai42_l07_t.wav",
-   "img": "/home/claude/btb/scenes/ai42_bottle_phone_sofa.jpg",
+   "img": "/home/claude/btb/scenes/ai42_bottle_phone_sofa_prograf.jpg",
    "z": [
     1.3,
     1.0,
