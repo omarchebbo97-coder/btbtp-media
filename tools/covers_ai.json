@@ -1,0 +1,75 @@
+[
+ {
+  "id": "AI16",
+  "src": "scenes/ai16_pigkidney.png",
+  "headline": "كلوة خنزير|بجسم الإنسان؟"
+ },
+ {
+  "id": "AI22",
+  "src": "scenes/ai22_moon_face.jpg",
+  "headline": "دوا المناعة|وخططو الغريبة"
+ },
+ {
+  "id": "AI28",
+  "src": "scenes/ai28_guard_sleepy.jpg",
+  "headline": "وقّفي عندك|مين إنتي؟"
+ },
+ {
+  "id": "AI32",
+  "src": "scenes/ai32_wadad_stairs_gas.jpg",
+  "headline": "نزّل قنينة الغاز"
+ },
+ {
+  "id": "AI33",
+  "src": "scenes/ai33_reception_whisper.jpg",
+  "headline": "بعد الزراعة|الخصوبة بدّا وقت"
+ },
+ {
+  "id": "AI34",
+  "src": "refs/aunties_master.png",
+  "headline": "كلاوي عُمَر|القديمة"
+ },
+ {
+  "id": "AI35",
+  "src": "scenes/cysto_camera.jpg",
+  "headline": "كاميرا|من تحت؟"
+ },
+ {
+  "id": "AI36",
+  "src": "scenes/ai36_haboura_catheter.jpg",
+  "headline": "النربيش|بعد الزراعة"
+ },
+ {
+  "id": "AI37",
+  "src": "refs/stent_master.jpg",
+  "headline": "الستنت|إنت بعدك هون؟"
+ },
+ {
+  "id": "AI38",
+  "src": "scenes/ai38_tank_slow.mp4",
+  "t": 1.0,
+  "headline": "الخزّان|شبه فاضي"
+ },
+ {
+  "id": "AI39",
+  "src": "scenes/e8_happy.png",
+  "headline": "عشا العيد|وحدّ السوائل"
+ },
+ {
+  "id": "AI40",
+  "src": "scenes/ai40_s1.mp4",
+  "t": 1.0,
+  "headline": "الأدوية|ومعدتك"
+ },
+ {
+  "id": "AI41",
+  "src": "scenes/ai41_s1.mp4",
+  "t": 1.0,
+  "headline": "الكلاوي القديمة|أربع سنتي"
+ },
+ {
+  "id": "AI42",
+  "src": "scenes/ai42_bottle_phone_sofa_prograf.jpg",
+  "headline": "بنفس الوقت|كل يوم"
+ }
+]
