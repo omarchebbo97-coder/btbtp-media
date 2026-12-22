@@ -1,0 +1,123 @@
+{
+ "out": "S1_AI46_everyone_back_to_work",
+ "end": "شو أوّل شي رجعت تعملو بعد الزراعة؟",
+ "endsub": "What was the first thing you went back to after your transplant?",
+ "tempo": 1.04,
+ "gap": 0.22,
+ "tail": 2.6,
+ "maxlen": 34,
+ "lines": [
+  {
+   "who": "New kidney",
+   "ar": "يلا يا جماعة! خلصت الفرصة! الكل عالشغل!",
+   "en": "Come on everyone! Break is over! Back to work!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai46_l01_t.wav",
+   "vid": "/home/claude/pre/ai46_1.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Blood cell",
+   "ar": "مين إنت؟ أنا نايم من سنين.",
+   "en": "Who are you? I've been asleep for years.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai46_l02_t.wav",
+   "vid": "/home/claude/pre/ai46_2.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "أنا الكلوة الجديدة! بسببك عُمَر كان يوقف نصّ الدرج!",
+   "en": "I'm the new kidney! Because of you, Omar had to stop halfway up the stairs!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai46_l03_t.wav",
+   "vid": "/home/claude/pre/ai46_3.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "بعتت إشارة للعضم يعمل دم جديد.",
+   "en": "I sent the bones a signal to make new blood.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai46_l04_t.wav",
+   "vid": "/home/claude/pre/ai46_4.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Bone",
+   "ar": "أخيراً حدا حكي معي! يلا، طالعين كريات جداد!",
+   "en": "Finally someone talked to me! Here we go, new blood cells coming up!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai46_l05_t.wav",
+   "vid": "/home/claude/pre/ai46_5.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Antoush",
+   "ar": "وأنا كمان؟ رجعت عالدوام؟",
+   "en": "Me too? Am I back on shift?",
+   "audio": "/home/claude/btbtp-media/work/audio/ai46_l06_t.wav",
+   "vid": "/home/claude/pre/ai46_6.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "مش الكل بيرجع بنفس السرعة. كل جسم إلو وقتو.",
+   "en": "Not everything comes back at the same speed. Every body has its own time.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai46_l07_t.wav",
+   "vid": "/home/claude/pre/ai46_7.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Baydat",
+   "ar": "إيه… نحنا من النوع البطيء.",
+   "en": "Yeah… we're the slow type.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai46_l08_t.wav",
+   "vid": "/home/claude/pre/ai46_8.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

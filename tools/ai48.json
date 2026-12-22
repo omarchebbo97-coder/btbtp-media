@@ -1,0 +1,137 @@
+{
+ "out": "S1_AI48_two_thieves",
+ "end": "كل قدّيش بتعمل تحاليلك؟",
+ "endsub": "How often do you do your blood tests?",
+ "tempo": 1.04,
+ "gap": 0.22,
+ "tail": 2.6,
+ "maxlen": 34,
+ "lines": [
+  {
+   "who": "Thief A",
+   "ar": "كسروا الباب! هجوم!",
+   "en": "Break the door! Attack!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai48_l01_t.wav",
+   "vid": "/home/claude/pre/ai48_1.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "حرامية! وين الحارس؟!",
+   "en": "Thieves! Where is the guard?!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai48_l02_t.wav",
+   "vid": "/home/claude/pre/ai48_2.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Thief B",
+   "ar": "شو هالصوت؟ أنا بسرق معلقة كل يوم… وما حدا حاسس.",
+   "en": "Why so loud? I steal one spoon a day… and nobody notices.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai48_l03_t.wav",
+   "vid": "/home/claude/pre/ai48_3.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "لحظة… إنتو المناعة؟!",
+   "en": "Wait… you're the immune system?!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai48_l04_t.wav",
+   "vid": "/home/claude/pre/ai48_4.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Thief A",
+   "ar": "إيه! والغريب هون إنت!",
+   "en": "Yes! And you're the stranger here!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai48_l05_t.wav",
+   "vid": "/home/claude/pre/ai48_5.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "هيدا اسمو رفض: واحد سريع، وواحد بطيء بياخد سنين.",
+   "en": "This is called rejection: one is fast, and one is slow and takes years.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai48_l06_t.wav",
+   "vid": "/home/claude/pre/ai48_6.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Thief B",
+   "ar": "وكيف بدّك تكمشني وأنا ما بعمل صوت؟",
+   "en": "And how will you catch me if I don't make a sound?",
+   "audio": "/home/claude/btbtp-media/work/audio/ai48_l07_t.wav",
+   "vid": "/home/claude/pre/ai48_7.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "بتحليل الدم. عُمَر بيعملو كل شهر.",
+   "en": "With a blood test. Omar does it every month.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai48_l08_t.wav",
+   "vid": "/home/claude/pre/ai48_8.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Thief B",
+   "ar": "طيب… خود معلقتك.",
+   "en": "Fine… take your spoon.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai48_l09_t.wav",
+   "vid": "/home/claude/pre/ai48_9.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

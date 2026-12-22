@@ -34,3 +34,4 @@ Stills: video/lf1_stills/. Prompts: video/LF1_v2_prompts.md.
 video/S1_AI38_the_tank.mp4, video/S1_AI39_holiday_dinner.mp4, video/S1_AI40_two_poops.mp4, video/LF1_film_v1_preview_720p.mp4 (film v1, 5/10, being remade)
 
 - `N0_domino_fall.mp4` (Gemini Veo, 22 Dec 2026, 10 s 16:9): the aunties slump and the organs fall like dominoes in the pink tunnel. Clean 0–3.9 s; from 4.2 s Gemini duplicates characters (extra heart, bone, kidneys). Season 0 film v2 opening.
+- `lf1_G13_needles`, `lf1_G14_scroll`, `lf1_G16_wave`, `lf1_G17_medicine`, `lf1_G18_guilty`, `lf1_G19_lineup`, `lf1_N1_heart`, `lf1_N2_bloodcells` (.mp4, veo-lite, 22 Dec 2026, 4 s, 16:9): Season 0 film v2, Parts 3 and 4. Mute their sound.

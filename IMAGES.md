@@ -95,3 +95,19 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | stent_catheter_bed_v1.jpg | DRAFT v1: cartoon patient in a hospital bed, see-through belly: new kidney (backpack) annoyed, JJ stent lounging in a hammock with a remote, bladder squeezed with the catheter coming out; under the blanket a traffic-jam sign and a white flag; smiling urine bag (Omar, Nano Banana, 8 Dec). The stent does not yet run from kidney to bladder | JJ stent + catheter crowding, 'two tubes, one road' (draft) |
 | ai40_poop_hard.jpg | Hard poop (constipation), grumpy, arms crossed, stuck in pink intestine tunnel | AI40 constipation/diarrhoea, Omar Gemini 19 Dec |
 | ai40_poop_liquid.jpg | Liquid poop (diarrhoea), panicked, splashing, running in pink intestine tunnel | AI40 constipation/diarrhoea, Omar Gemini 19 Dec |
+
+## ElevenLabs credit run, 22 Dec 2026 (all in scenes/, 9:16 unless noted)
+
+| File | Shows | Use for |
+|---|---|---|
+| ai43_kidney_shocked / hla / pra / xrays / donor_scan / committee / paperwork .jpg | New kidney shocked in the market; two cells with matching shapes; long red-dotted list; chest and teeth X-rays; kidney scan on a screen; ethics committee desk; kidney buried in paper | AI43 organ market, donor tests, legal donation |
+| ai43_market_clip.mp4 (16:9) | Omar's Gemini clip: the seller at his stall, one kidney in his hand | AI43 only, always with the «ممنوع» stamp |
+| ai45_p1_flirt / p2_window / p3_juice / p4_heartbroken / p5_pomelo .jpg | Grapefruit flirting with the Prograf bottle; kidney panicking at the window; juice poured on the bottle; bottle with a dead flower; pomelo cousin at the door | AI45 grapefruit and tacrolimus |
+| ai46_p1_megaphone / p2_bloodcell_bed / p3_signal / p4_bone_strong / p5_antoush_clock .jpg | Kidney with a megaphone; blood cell asleep with cobwebs; golden signal to the bone; strong bone with new blood cells; Antoush clocking in | AI46, what comes back after transplant, film Part 4 |
+| ai47_p1_office / p2_guard_id / p3_aunties_pile / p4_buried / p5_three_kidneys / p6_proud .jpg | Messy office in the tunnel; guard asking for ID; aunties beside a pile of old work; kidney buried in creatinine; fast, slow and sleeping kidney; proud kidney with a broom | AI47, first days after transplant, delayed graft function |
+| ai48_p1_door / p2_bed / p3_spoon_thief / p4_masks_off / p5_tube_light / p6_spoon_back .jpg | Loud thief breaking the door; kidney scared in bed; quiet thief with spoons; both masks off (immune cells); blood tube as a flashlight; thief returning the spoon | AI48, acute and chronic rejection, monthly blood tests |
+| ai49_p1_souad / p3_list / p5_lab / p6_thumbsup .jpg | Souad confused by a blank paper; guard with a crossed-out list; kidney mixing blood in goggles; guard thumbs up at the open door | AI49 HLA, PRA, cross match |
+| ai50_p1_cage / p2_aunties / p3_worries / p4_open_door / p5_out .jpg | Kidney masked in a birdcage; aunties beside the cage; worry clouds; open cage door; kidney stepping out with sanitizer | AI50, anxiety after transplant |
+| lf1_G13 to G19, lf1_N1, lf1_N2 .jpg (16:9) | Machine with needles; list of banned foods; tiny cup and jug; wave and aunties; Prograf bottle arriving; bottle and angry aunties; line-up; happy heart; happy blood cells | Season 0 film |
+
+Clips of the same pictures: scenes/ai43_s*.mp4 to ai50_s*.mp4 (4 s, 720x1280, own sound, mute in the edit).

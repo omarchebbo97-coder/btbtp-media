@@ -1,0 +1,123 @@
+{
+ "out": "S1_AI47_first_day_at_work",
+ "end": "قدّيش أخدت كلوتك لتقلّع؟",
+ "endsub": "How long did your new kidney take to start working?",
+ "tempo": 1.04,
+ "gap": 0.22,
+ "tail": 2.6,
+ "maxlen": 34,
+ "lines": [
+  {
+   "who": "New kidney",
+   "ar": "أوّل يوم شغل… وشو هالفوضى؟!",
+   "en": "First day at work… and what is this mess?!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai47_l01_t.wav",
+   "vid": "/home/claude/pre/ai47_1.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Guard",
+   "ar": "هويتك! مين بعتك لهون؟",
+   "en": "ID! Who sent you here?",
+   "audio": "/home/claude/btbtp-media/work/audio/ai47_l02_t.wav",
+   "vid": "/home/claude/pre/ai47_2.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "أنا الكلوة الجديدة! وخيّو لعُمَر بعتني.",
+   "en": "I'm the new kidney! Omar's brother sent me.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai47_l03_t.wav",
+   "vid": "/home/claude/pre/ai47_3.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Wadad",
+   "ar": "تركنالك شوية شغل يا حبيبي… سنين.",
+   "en": "We left you a little work, my dear… years of it.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai47_l04_t.wav",
+   "vid": "/home/claude/pre/ai47_4.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "عندي كرياتينين لفوق راسي! من وين ببلّش؟",
+   "en": "I'm in creatinine up to my head! Where do I even start?",
+   "audio": "/home/claude/btbtp-media/work/audio/ai47_l05_t.wav",
+   "vid": "/home/claude/pre/ai47_5.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Souad",
+   "ar": "روق حبيبي. في كلاوي بدها أيام، وفي بدها أسابيع لتقلّع. مش يعني فشلت.",
+   "en": "Relax, my dear. Some kidneys need days, some need weeks to get going. It doesn't mean they failed.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai47_l06_t.wav",
+   "vid": "/home/claude/pre/ai47_6.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "أنا نزّلتو من تسعة لتنين ونص… بيومين!",
+   "en": "I brought it from nine down to two and a half… in two days!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai47_l07_t.wav",
+   "vid": "/home/claude/pre/ai47_7.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Wadad",
+   "ar": "بيومين؟! فضحتنا!",
+   "en": "In two days?! You made us look bad!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai47_l08_t.wav",
+   "vid": "/home/claude/pre/ai47_8.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

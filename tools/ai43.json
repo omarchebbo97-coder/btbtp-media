@@ -1,0 +1,179 @@
+{
+ "out": "S1_AI43_organ_market",
+ "end": "شو أغرب رسالة وصلتك عن التبرّع بالأعضاء؟",
+ "endsub": "What's the strangest message you ever got about organ donation?",
+ "tempo": 1.08,
+ "gap": 0.16,
+ "tail": 2.4,
+ "maxlen": 34,
+ "lines": [
+  {
+   "who": "Seller",
+   "ar": "كلوة للبيع! كلوة للبيع! وكبد عالعرض!",
+   "en": "Kidney for sale! Kidney for sale! And livers on offer!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai43_l01_t.wav",
+   "vid": "/home/claude/pre/ai43_1.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "شو هالسوق؟! هيدي مش بندورة! بيع الأعضاء ممنوع بالقانون!",
+   "en": "What kind of market is this?! These aren't tomatoes! Selling organs is against the law!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai43_l02_t.wav",
+   "vid": "/home/claude/pre/ai43_2.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Seller",
+   "ar": "ليش معقّدينها؟ واحد بيعطي، وواحد بياخد!",
+   "en": "Why make it complicated? One gives, one takes!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai43_l03_t.wav",
+   "vid": "/home/claude/pre/ai43_3.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Wadad",
+   "ar": "معقّدينها؟! سحبوا من عُمَر شي تمن أنابيب دم بمرّة وحدة!",
+   "en": "Complicated?! They took about eight tubes of blood from Omar in one go!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai43_l04_t.wav",
+   "vid": "/home/claude/pre/ai43_4.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Souad",
+   "ar": "وفحص بول… وكروس ماتش… وHLA… وPRA…",
+   "en": "And a urine test… and a cross match… and HLA… and PRA…",
+   "audio": "/home/claude/btbtp-media/work/audio/ai43_l05_t.wav",
+   "vid": "/home/claude/pre/ai43_5.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Wadad",
+   "ar": "وصورة للصدر… وبانوراما للسنان!",
+   "en": "And a chest X-ray… and a panoramic X-ray of his teeth!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai43_l06_t.wav",
+   "vid": "/home/claude/pre/ai43_6.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Souad",
+   "ar": "للسنان؟! شو خصّ سنانو بالكلوة؟!",
+   "en": "His teeth?! What do his teeth have to do with the kidney?!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai43_l07_t.wav",
+   "vid": "/home/claude/pre/ai43_7.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "والمتبرّع إلو صورة خاصة، ليقرّروا أي كلوة بيشيلوا.",
+   "en": "And the donor gets a special scan, to decide which kidney to take.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai43_l08_t.wav",
+   "vid": "/home/claude/pre/ai43_8.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "وبعدها لجنة أخلاقيات بالمستشفى، وتواقيع من وزارة الصحة. هيدا الطريق القانوني.",
+   "en": "Then the hospital's ethics committee, and signatures from the Ministry of Health. That's the legal way.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai43_l09_t.wav",
+   "vid": "/home/claude/pre/ai43_9.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "خيّو لعُمَر ضلّ شهر كامل… وكنّا مستعجلين!",
+   "en": "It took Omar's brother a whole month… and we were in a hurry!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai43_l10_t.wav",
+   "vid": "/home/claude/pre/ai43_10.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Seller",
+   "ar": "يعني… بسكّر المحل؟",
+   "en": "So… I close the shop?",
+   "audio": "/home/claude/btbtp-media/work/audio/ai43_l11_t.wav",
+   "vid": "/home/claude/pre/ai43_11.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "سكّر. هون في بس تبرّع.",
+   "en": "Close it. Here there is only donation.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai43_l12_t.wav",
+   "vid": "/home/claude/pre/ai43_12.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

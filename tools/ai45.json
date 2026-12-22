@@ -1,0 +1,123 @@
+{
+ "out": "S1_AI45_grapefruit",
+ "end": "شو أكتر أكلة اشتقتلها بعد الزراعة؟",
+ "endsub": "Which food did you miss the most after your transplant?",
+ "tempo": 1.04,
+ "gap": 0.22,
+ "tail": 2.6,
+ "maxlen": 34,
+ "lines": [
+  {
+   "who": "Grapefruit",
+   "ar": "مسا الخير يا حلو… شو اسمك؟",
+   "en": "Good evening, handsome… what's your name?",
+   "audio": "/home/claude/btbtp-media/work/audio/ai45_l01_t.wav",
+   "vid": "/home/claude/pre/ai45_1.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Bottle",
+   "ar": "بروغراف… بس رفقاتي بيقولولي تاكروليموس.",
+   "en": "Prograf… but my friends call me tacrolimus.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai45_l02_t.wav",
+   "vid": "/home/claude/pre/ai45_2.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "لأ! لأ! بعّديها عنّو! هيدي غريب فروت!",
+   "en": "No! No! Keep her away from him! That's grapefruit!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai45_l03_t.wav",
+   "vid": "/home/claude/pre/ai45_3.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Grapefruit",
+   "ar": "غيران؟ أنا بس بقوّيه شوي.",
+   "en": "Jealous? I only make him a little stronger.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai45_l04_t.wav",
+   "vid": "/home/claude/pre/ai45_4.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "بتقوّيه؟! بتعلّي مستواه بالدم زيادة، وبتأذيني أنا!",
+   "en": "Stronger?! You push his level in the blood too high, and I'm the one who gets hurt!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai45_l05_t.wav",
+   "vid": "/home/claude/pre/ai45_5.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Bottle",
+   "ar": "يعني… العلاقة سامّة؟",
+   "en": "So… this relationship is toxic?",
+   "audio": "/home/claude/btbtp-media/work/audio/ai45_l06_t.wav",
+   "vid": "/home/claude/pre/ai45_6.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "سامّة رسمي. حتى العصير. واسأل فريقك الطبي عن البوملي كمان.",
+   "en": "Officially toxic. Even the juice. And ask your medical team about pomelo too.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai45_l07_t.wav",
+   "vid": "/home/claude/pre/ai45_7.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Grapefruit",
+   "ar": "البوملي؟! هيدا ابن عمّي!",
+   "en": "Pomelo?! That's my cousin!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai45_l08_t.wav",
+   "vid": "/home/claude/pre/ai45_8.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}
