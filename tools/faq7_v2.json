@@ -1,0 +1,8 @@
+{"post":"FAQ7","swipe":true,"slides":[
+{"type":"hook","photo":"../scenes/faq7_kidney_door_sign.jpg","pos":"60%","sig":"Omar","en":"My new kidney is nervous about one question.","ar":"كليتي الجديدة متوترة من سؤال واحد.","top_tt":450},
+{"photo":"../scenes/faq7_kidney_green_light.jpg","pos":"55%","en":"Sex after a transplant? No number of weeks. Two things decide it.","ar":"الجنس بعد الزراعة؟ ما في عدد أسابيع محدّد. شيئين بيقرّروا.","top_tt":450},
+{"label":"The green light","label_ar":"الضوء الأخضر","ground":"paper","en":"The scar has started to heal.\nYour medical team says yes.\nAfter that, sex won't harm the new kidney. It's tucked in.","ar":"الجرح بلّش يلتئم.\nوفريقك الطبي بيقلّك إي.\nبعدها، العلاقة ما بتأذي الكلية الجديدة. هيي مرتاحة بمكانها.","pad_tt":"300px 190px 470px 190px"},
+{"photo":"../scenes/ai28_kidney_prograf_clock.jpg","pos":"65%","en":"Some anti-rejection medicines can harm a pregnancy. Contraception matters, for women and for men.","ar":"بعض أدوية منع الرفض ممكن تأذي الحمل. منع الحمل مهم، للنساء وللرجال.","top_tt":450},
+{"ground":"slate","en":"Blood pressure pills can lower desire. Not you, the pills. Sometimes they can be switched. Never stop them on your own.","ar":"أدوية الضغط ممكن تخفّض الرغبة. مش إنت، الدوا. وأحياناً بيقدروا يبدّلوه. ما توقفو لحالك.","pad_tt":"300px 190px 470px 190px"},
+{"type":"cta","ground":"sand","en":"Every patient is different. Ask your medical team. They've heard it before.","ar":"كل مريض مختلف. اسأل فريقك الطبي، سمعوا السؤال من قبل.","cta":["What did you feel too shy to ask? 👇","شو السؤال اللي استحيت تسألو؟ 👇"],"pad_tt":"300px 190px 470px 190px"}
+]}
