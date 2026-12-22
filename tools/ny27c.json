@@ -1,0 +1,98 @@
+{
+ "post": "NY27",
+ "swipe": true,
+ "slides": [
+  {
+   "type": "hook",
+   "photo": "../refs/aunties_master.png",
+   "pos": "65%",
+   "eyebrow": "New Year 2027",
+   "eyebrow_ar": "رأس السنة ٢٠٢٧",
+   "sig": "Omar",
+   "en": "My organs wrote their New Year's resolutions.",
+   "ar": "أعضائي كتبت قراراتها للسنة الجديدة."
+  },
+  {
+   "ground": "slate",
+   "en": "Some are old, some are new, one came from my brother. Each one made a promise for 2027.",
+   "ar": "بعضها قديم، بعضها جديد، وواحد جاءني من أخي. وكلّ واحد وعد بشيء لسنة ٢٠٢٧."
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/gemini_kidney_water.jpg",
+   "pos": "55%",
+   "eyebrow": "The new kidney",
+   "eyebrow_ar": "الكلية الجديدة",
+   "en": "“3 litres of water a day. Every day.”",
+   "ar": "«٣ ليترات ماء في اليوم. كل يوم.»"
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/bladder_low.jpg",
+   "pos": "70%",
+   "eyebrow": "The bladder",
+   "eyebrow_ar": "المثانة",
+   "en": "“Stop complaining about the three litres.”",
+   "ar": "«سأتوقّف عن الشكوى من الليترات الثلاثة.»"
+  },
+  {
+   "type": "hook",
+   "photo": "../refs/guard_master.png",
+   "pos": "65%",
+   "eyebrow": "The immune guard",
+   "eyebrow_ar": "حارس المناعة",
+   "en": "“Stay calm. The new kidney is family, not an intruder.”",
+   "ar": "«سأبقى هادئاً. الكلية الجديدة من العائلة، وليست دخيلة.»"
+  },
+  {
+   "type": "hook",
+   "photo": "../refs/medicine_prograf_en.jpg",
+   "photo_tt": "../refs/medicine_prograf_ar_tiktok.jpg",
+   "pos": "60%",
+   "pos_ig": "40%",
+   "eyebrow": "Prograf",
+   "eyebrow_ar": "بروغراف",
+   "en": "“On time, every day. Even on New Year's Eve.”",
+   "ar": "«على الدقيقة، كل يوم. حتى ليلة رأس السنة.»"
+  },
+  {
+   "type": "hook",
+   "photo": "../refs/stent_master.jpg",
+   "pos": "65%",
+   "eyebrow": "The JJ stent",
+   "eyebrow_ar": "الدعامة البولية",
+   "en": "“Leave on time. Without being asked twice.”",
+   "ar": "«سأغادر في موعدي، من دون أن يطلبوا مني مرّتين.»"
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/gemini_kidney_learn.jpg",
+   "pos": "55%",
+   "eyebrow": "The new kidney",
+   "eyebrow_ar": "الكلية الجديدة",
+   "en": "“I will learn one new thing about my body every month.”",
+   "ar": "«رح تعلّم شي جديد عن جسمي كل شهر.»",
+   "pos_ig": "40%"
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/gemini_kidney_promise_orig.jpg",
+   "pos": "55%",
+   "eyebrow": "The new kidney",
+   "eyebrow_ar": "الكلية الجديدة",
+   "en": "“My promise: I keep working. Yours: look after me.”",
+   "ar": "«وعدي: أكمل شغلي. وعدك: دير بالك عليّ.»",
+   "pos_ig": "40%"
+  },
+  {
+   "type": "cta",
+   "ground": "sand",
+   "en": "Me? I just carry them all around.",
+   "ar": "وأنا؟ أنا فقط أحملهم كلّهم معي.",
+   "cta": [
+    "How will you look after your kidneys in 2027?",
+    "كيف ستهتمّ بكليتيك سنة ٢٠٢٧؟"
+   ]
+  }
+ ]
+}
