@@ -1,0 +1,58 @@
+{
+ "post": "RM4",
+ "swipe": true,
+ "slides": [
+  {
+   "type": "hook",
+   "photo": "../refs/real/RM4_dialysis_hidden.jpg",
+   "pos": "45%",
+   "sig": "Omar",
+   "en": "I was the only one in the dialysis ward under sixty.",
+   "ar": "كنت الوحيد في قسم الغسيل تحت الستين.",
+   "top_tt": 450
+  },
+  {
+   "ground": "paper",
+   "en": "School in the morning. Dialysis in the afternoon. Home at night.",
+   "ar": "المدرسة صباحاً. غسيل الكلى بعد الظهر. البيت ليلاً.",
+   "pad_tt": "300px 190px 470px 190px"
+  },
+  {
+   "photo": "../scenes/dialysis_center_tall.jpg",
+   "pos": "50%",
+   "en": "Around me, everyone was reading the newspaper.",
+   "ar": "حولي، كان الجميع يقرأ الجريدة.",
+   "top_tt": 450,
+   "photo_tt": "../scenes/dialysis_center_tall_tiktok.jpg"
+  },
+  {
+   "ground": "slate",
+   "en": "At recess, everyone talked about the weekend. I had nothing to add.",
+   "ar": "في الفرصة، كان الجميع يتحدث عن عطلة الأسبوع. ولم يكن لديّ ما أضيفه.",
+   "pad_tt": "300px 190px 470px 190px"
+  },
+  {
+   "ground": "paper",
+   "en": "In the ward, the looks said it before the words: \"poor thing.\"",
+   "ar": "في القسم، كانت النظرات تقولها قبل الكلمات: «يا حرام».",
+   "pad_tt": "300px 190px 470px 190px"
+  },
+  {
+   "ground": "slate",
+   "en": "No lesson here. That's just how it was.",
+   "ar": "لا عبرة هنا. هكذا كانت الأمور ببساطة.",
+   "pad_tt": "300px 190px 470px 190px"
+  },
+  {
+   "type": "cta",
+   "ground": "sand",
+   "en": "Were you the youngest in your ward too?",
+   "ar": "هل كنت أنت أيضاً الأصغر في قسمك؟",
+   "cta": [
+    "Tell me in the comments.",
+    "احكيلي بالتعليقات."
+   ],
+   "pad_tt": "300px 190px 470px 190px"
+  }
+ ]
+}
