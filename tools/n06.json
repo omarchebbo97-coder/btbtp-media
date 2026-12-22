@@ -1,0 +1,61 @@
+{
+ "post": "N06",
+ "swipe": true,
+ "slides": [
+  {
+   "type": "hook",
+   "photo": "../scenes/n06_liver_robot_arms.jpg",
+   "pos": "70%",
+   "eyebrow": "Transplant news · 2026",
+   "eyebrow_ar": "أخبار الزراعة · ٢٠٢٦",
+   "sig": "Omar",
+   "en": "A liver transplant, done entirely by robot.",
+   "ar": "زراعة كبد كاملة… بالروبوت.",
+   "pos_ig": "38%"
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/n06_two_lobes_robot.jpg",
+   "pos": "65%",
+   "eyebrow": "Two living donors",
+   "eyebrow_ar": "متبرّعان على قيد الحياة",
+   "en": "One piece of liver wasn't enough. So two relatives each gave one.",
+   "ar": "قطعة واحدة من الكبد لم تكن كافية. فتبرّع اثنان من الأقارب، كلّ واحد بقطعة.",
+   "pos_ig": "25%"
+  },
+  {
+   "label": "King Faisal Specialist Hospital, Riyadh",
+   "label_ar": "مستشفى الملك فيصل التخصصي، الرياض",
+   "ground": "slate",
+   "en": "The robot was used from start to finish, on both donors and on the patient. Surgeons were at the controls.",
+   "ar": "استُخدم الروبوت من البداية إلى النهاية، مع المتبرّعَين ومع المريض. والجرّاحون هم من يتحكّمون به."
+  },
+  {
+   "label": "What the hospital says",
+   "label_ar": "بحسب المستشفى",
+   "ground": "paper",
+   "en": "Both donors went home on day three. No complications reported.",
+   "ar": "خرج المتبرّعان من المستشفى في اليوم الثالث. ولم تُسجَّل أي مضاعفات."
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/n06_liver_staples.jpg",
+   "pos": "72%",
+   "eyebrow": "My liver transplant",
+   "eyebrow_ar": "زراعة كبدي أنا",
+   "en": "Me? A row of staples and 15 days in hospital.",
+   "ar": "وأنا؟ صفّ من الدبابيس الطبية و١٥ يوماً في المستشفى.",
+   "pos_ig": "55%"
+  },
+  {
+   "type": "cta",
+   "ground": "sand",
+   "en": "Would you let a robot operate on you?",
+   "ar": "هل تسمح لروبوت أن يجري عمليتك؟",
+   "cta": [
+    "Yes or no? Tell me why. Source: King Faisal Specialist Hospital, January 2026.",
+    "نعم أم لا؟ أخبرني لماذا. المصدر: مستشفى الملك فيصل التخصصي، كانون الثاني ٢٠٢٦."
+   ]
+  }
+ ]
+}
