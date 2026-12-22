@@ -111,3 +111,5 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | lf1_G13 to G19, lf1_N1, lf1_N2 .jpg (16:9) | Machine with needles; list of banned foods; tiny cup and jug; wave and aunties; Prograf bottle arriving; bottle and angry aunties; line-up; happy heart; happy blood cells | Season 0 film |
 
 Clips of the same pictures: scenes/ai43_s*.mp4 to ai50_s*.mp4 (4 s, 720x1280, own sound, mute in the edit).
+
+Finished 23 Dec 2026 (waiting for Omar to watch, nothing scheduled): video/S1_AI43_organ_market, S1_AI45_grapefruit, S1_AI46_everyone_back_to_work, S1_AI47_first_day_at_work, S1_AI48_two_thieves, S1_AI49_hla_pra_crossmatch, S1_AI50_the_open_cage (.mp4 for TikTok, _ig.mp4 with the Arabic cover for Instagram) and video/LF1_film_v2_16x9.mp4 (Season 0 film, YouTube, 5:17). Rebuild: tools/shots.py work/ep/aiNN.py, tools/film16.py.

@@ -1,0 +1,5 @@
+// captions as PNGs: node cap.js jobs.json  ([[out,ar,en,color]])
+const {chromium}=require('/opt/npm-tools/node_modules/playwright');const J=JSON.parse(require('fs').readFileSync(process.argv[2]));
+(async()=>{const b=await chromium.launch({executablePath:'/opt/pw-browsers/chromium'});const p=await b.newPage({viewport:{width:1920,height:1080}});await p.goto('file:///home/claude/sp/v2/cap2.html#%7B%22ar%22%3A%22%D8%B9%22%2C%22en%22%3A%22a%22%7D');
+await p.addStyleTag({content:`.w{width:1920px;height:1080px}.c{left:50%!important;right:auto!important;transform:translateX(-50%);top:auto!important;bottom:44px;padding:14px 40px;white-space:nowrap}.ar{font-size:44px;line-height:1.45}.en{font-size:30px;margin-top:2px}`});await p.evaluate(()=>document.fonts.ready);
+for(const [o,a,e,c] of J){await p.evaluate(([a,e,c])=>{const q=document.getElementById('c');q.style.background=c;document.getElementById('ar').textContent=a;document.getElementById('en').textContent=e},[a,e,c]);await p.screenshot({path:o,omitBackground:true})}await b.close()})();

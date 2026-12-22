@@ -1,0 +1,123 @@
+{
+ "out": "S1_AI49_hla_pra_crossmatch",
+ "end": "كم مرّة عملت كروس ماتش؟",
+ "endsub": "How many cross matches have you done?",
+ "tempo": 1.04,
+ "gap": 0.22,
+ "tail": 2.6,
+ "maxlen": 34,
+ "lines": [
+  {
+   "who": "Souad",
+   "ar": "HLA‏… PRA‏… كروس ماتش… شو هيدا؟ واي فاي؟",
+   "en": "HLA… PRA… cross match… what is this? Wi-Fi?",
+   "audio": "/home/claude/btbtp-media/work/audio/ai49_l01_t.wav",
+   "vid": "/home/claude/pre/ai49_1.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "لأ يا خالتي! الـHLA متل بصمة على الخلايا. منشوف قدّيش بتشبه بصمة المتبرّع.",
+   "en": "No, auntie! HLA is like a fingerprint on the cells. We check how close it is to the donor's.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai49_l02_t.wav",
+   "vid": "/home/claude/pre/ai49_2.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Guard",
+   "ar": "وأنا عندي لايحة ناس ما بدّي ياهن يفوتوا!",
+   "en": "And I have a list of people I don't want to let in!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai49_l03_t.wav",
+   "vid": "/home/claude/pre/ai49_3.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "هيدا الـPRA: كل ما طالت لايحتو، صار أصعب نلاقي متبرّع.",
+   "en": "That's the PRA: the longer his list, the harder it is to find a donor.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai49_l04_t.wav",
+   "vid": "/home/claude/pre/ai49_4.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "والكروس ماتش؟ منخلط دم المريض مع خلايا المتبرّع… وما منتنفّس.",
+   "en": "And the cross match? We mix the patient's blood with the donor's cells… and hold our breath.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai49_l05_t.wav",
+   "vid": "/home/claude/pre/ai49_5.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Guard",
+   "ar": "همم… ما عندي شي ضدّو. النتيجة سلبية.",
+   "en": "Hmm… I have nothing against this one. The result is negative.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai49_l06_t.wav",
+   "vid": "/home/claude/pre/ai49_6.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Souad",
+   "ar": "سلبية؟! يا ويلي!",
+   "en": "Negative?! Oh no!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai49_l07_t.wav",
+   "vid": "/home/claude/pre/ai49_7.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "يا خالتي… هون السلبي هوّي الخبر الحلو!",
+   "en": "Auntie… here, negative is the good news!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai49_l08_t.wav",
+   "vid": "/home/claude/pre/ai49_8.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

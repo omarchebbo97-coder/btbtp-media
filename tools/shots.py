@@ -20,6 +20,8 @@ for i,l in enumerate(E['lines'],1):
         else:
             z0,z1,cx,cy=o.get('z',(1,1.08,.5,.5))
             vf=f"[0:v]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840:(iw-2160)*{o.get('cx',.5)}:0,zoompan=z='{z0}+({z1}-{z0})*on/{n}':x='max(0,min(iw-iw/zoom,iw*{cx}-iw/zoom/2))':y='max(0,min(ih-ih/zoom,ih*{cy}-ih/zoom/2))':d={n}:s=1080x1920:fps=30[v0]";ins=['-loop',1,'-i',src]
+        if o.get('sm'):  # whole clip smaller, feathered on a blurred copy, so the top of the picture sits under the caption
+            vf=f"[0:v]setpts={sp:.4f}*(PTS-STARTPTS),fps=30,split[a][b];[a]scale=270:480,boxblur=16:3,scale=1080:1920[bg];[b]scale=800:1422:flags=lanczos,format=yuva420p[f0];movie={R}work/ep/feather.png,loop=-1:1,format=gray[mk];[f0][mk]alphamerge[f];[bg][f]overlay=140:470:shortest=1,tpad=stop_mode=clone:stop=300[v0]"
         c='v0'
         for m,(p,t0,t1) in enumerate(o.get('ov',[]),1):
             ins+=['-i',R+p];vf+=f";[{c}][{m}:v]overlay=0:0:enable='between(t,{t0},{t1})'[w{m}]";c=f'w{m}'

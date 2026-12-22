@@ -1,0 +1,123 @@
+{
+ "out": "S1_AI50_the_open_cage",
+ "end": "شو الشي اللي بعدك خايف تعملو بعد الزراعة؟",
+ "endsub": "What are you still afraid to do after your transplant?",
+ "tempo": 1.04,
+ "gap": 0.22,
+ "tail": 2.6,
+ "maxlen": 34,
+ "lines": [
+  {
+   "who": "New kidney",
+   "ar": "لأ! ما تلمسوا الباب! في جراثيم!",
+   "en": "No! Don't touch the door! There are germs!",
+   "audio": "/home/claude/btbtp-media/work/audio/ai50_l01_t.wav",
+   "vid": "/home/claude/pre/ai50_1.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Wadad",
+   "ar": "ولك يا ولد، قدّيش إلك قاعد بهالقفص؟",
+   "en": "Boy, how long have you been sitting in that cage?",
+   "audio": "/home/claude/btbtp-media/work/audio/ai50_l02_t.wav",
+   "vid": "/home/claude/pre/ai50_2.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "بس خايف. من الرفض… من العدوى… من كل شي.",
+   "en": "I'm just scared. Of rejection… of infection… of everything.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai50_l03_t.wav",
+   "vid": "/home/claude/pre/ai50_3.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Souad",
+   "ar": "الخوف طبيعي يا حبيبي. كتير ناس بيحسّوا هيك بعد الزراعة.",
+   "en": "Fear is normal, my dear. Many people feel this way after a transplant.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai50_l04_t.wav",
+   "vid": "/home/claude/pre/ai50_4.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Wadad",
+   "ar": "بس شوف منيح… الباب مفتوح.",
+   "en": "But look closely… the door is open.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai50_l05_t.wav",
+   "vid": "/home/claude/pre/ai50_5.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "يعني في فرق بين إنّي إنتبه… وإنّي إحبس حالي؟",
+   "en": "So there's a difference between being careful… and locking myself up?",
+   "audio": "/home/claude/btbtp-media/work/audio/ai50_l06_t.wav",
+   "vid": "/home/claude/pre/ai50_6.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "Souad",
+   "ar": "إيه. وإذا القلق وقّفلك حياتك، احكي مع فريقك الطبي. هيدا مش ضعف.",
+   "en": "Yes. And if anxiety is stopping your life, talk to your medical team. That's not weakness.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai50_l07_t.wav",
+   "vid": "/home/claude/pre/ai50_7.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "who": "New kidney",
+   "ar": "طيب… طالع! بس باخد المعقّم معي.",
+   "en": "Okay… I'm coming out! But the sanitizer comes with me.",
+   "audio": "/home/claude/btbtp-media/work/audio/ai50_l08_t.wav",
+   "vid": "/home/claude/pre/ai50_8.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

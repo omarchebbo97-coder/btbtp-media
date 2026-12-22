@@ -4,7 +4,7 @@ W,Sd,K,O='Wadad','Souad','New kidney','guest'
 I=[
 # opening
 dict(a='open1',w=W,ar='وقفنا نحنا… ووقع كل الجسم!',en='We stopped… and the whole body fell!',s=[(C+'N0_domino_fall.mp4',1,dict(ss=0,to=3.9))]),
-dict(a=(1,6,7),w=W,ar='ولمّا وقفنا عن الشغل… مين دفع الحساب؟',en='And when we stopped working… who paid the bill?',s=[(C+'GASP_vertical.mp4',1,dict(ss=2.6,crop=(720,405,0,440)))]),
+dict(a=(1,6,7),w=W,ar='ولمّا وقفنا عن الشغل… مين دفع الحساب؟',en='And when we stopped working… who paid the bill?',s=[(C+'GASP_vertical.mp4',1,dict(ss=2.2,cy=.62))]),
 dict(a='open2',w=Sd,ar='وليش وقفنا أصلاً؟… خلّيها لآخر الحكاية.',en='And why did we stop at all?… Save that for the end of the story.',s=[(G+'1_souad_whisper.jpg',1,{})]),
 dict(a=(1,0,3),w=W,ar='نحنا كلاوي عمر. شغلتنا؟ منصفّي الدم، منطلّع المي الزيادة، ومنظبط الملح والضغط.',en="We're Omar's kidneys. Our job? Filter the blood, remove extra water, balance salt and blood pressure.",s=[(C+'A_aunties_chat_normal.mp4',.3,dict(ss=0)),('gfx:jobs',.7,{})]),
 dict(a=None,d=2.2,s=[('gfx:title',1,{})]),
@@ -35,8 +35,8 @@ dict(a=(9,0,1),w=W,ar='سمعتي؟ العضم زعلان منّا.',en='Heard? 
 dict(a=(9,2,2),w=O,ar='أكيد زعلان! صرت متل البسكوتة!',en="Of course I'm upset! I've become like a biscuit!",s=[(G+'8_bone_sulk.jpg',1,dict(z=(1.3,1.45,.5,.45)))]),
 dict(a=(9,3,4),w=Sd,ar='نحنا كنّا نظبط الكالسيوم والفوسفور. لمّا تعبنا، الفوسفور صار يعلى… والغدّة الزغيرة بالرقبة صارت تسحب الكالسيوم من العضم.',en='We used to balance calcium and phosphorus. When we got tired, phosphorus went up… and the small gland in the neck started pulling calcium out of the bones.',s=[('gfx:calcium',.55,{}),(G+'9_calcium_thieves.jpg',.45,{})]),
 dict(a=(9,5,5),w=O,ar='سرقة! سرقة عالمكشوف!',en='Robbery! In broad daylight!',s=[(G+'9_calcium_thieves.jpg',1,dict(z=(1.35,1.5,.5,.45)))]),
-dict(a=(10,0,0),w=W,ar='سعاد… لازم نحكي بموضوع حسّاس.',en='Souad… we need to talk about something sensitive.',s=[(R+'baydat_xray.jpg',1,dict(pan=(.1,.5)))]),
-dict(a=(10,1,1),w=Sd,ar='البيضات؟',en='The baydat?',s=[(R+'baydat_xray.jpg',1,dict(pan=(.5,.72)))]),
+dict(a=(10,0,0),w=W,ar='سعاد… لازم نحكي بموضوع حسّاس.',en='Souad… we need to talk about something sensitive.',s=[(R+'baydat_xray.jpg',1,dict(pan=(0,.55)))]),
+dict(a=(10,1,1),w=Sd,ar='البيضات؟',en='The baydat?',s=[(R+'baydat_xray.jpg',1,dict(pan=(.6,1)))]),
 dict(a=(10,2,2),w=O,ar='شو؟! ليش نحنا؟!',en='What?! Why us?!',s=[(C+'V4_baydat_v2.mp4',1,dict(ss=0))]),
 dict(a=(10,3,4),w=W,ar='لمّا الكلى بتتعب، الهرمونات بتخربط… والتستوستيرون بينزل.',en='When the kidneys fail, hormones get mixed up… and testosterone drops.',s=[('gfx:hormone',1,{})]),
 dict(a='P2-19',w=W,ar='وحتى المصنع خفّف شغلو… البيضات صاروا بإجازة.',en='Even the factory slowed down… the baydat went on holiday.',s=[(C+'V4_baydat_v2.mp4',1,dict(ss=3))]),
@@ -62,7 +62,7 @@ dict(a=(7,4,5),w=W,ar='والبوتاسيوم إذا كتر بالدم، بيل�
 dict(a=(7,6,6),w=O,ar='يعني أنا… خطير؟',en="So I'm… dangerous?",s=[(C+'V10_banana_out.mp4',1,dict(ss=5.6))]),
 dict(a='P3-12',w=Sd,ar='والموز بعد أهون… الصعب كان العطش.',en='And bananas were the easy part… the hard part was thirst.',s=[(C+'V11_dive_back.mp4',1,dict(ss=1.5))]),
 dict(a=(8,1,3),w=W,ar='عطشان؟ معو فنجان زغير. هيدا كل شي.',en="Thirsty? He gets a tiny cup. That's it.",s=[(S+'lf1_G15_tiny_cup.jpg',1,dict(z=(1,1.25,.72,.75)))]),
-dict(a=(8,4,4),w=O,ar='وأنا؟ قاعدة فاضية سنين! ولا نقطة!',en='And me? Sitting empty for years! Not a drop!',s=[(L+'st_BLAD.png',1,{})]),
+dict(a=(8,4,4),w=O,ar='وأنا؟ قاعدة فاضية سنين! ولا نقطة!',en='And me? Sitting empty for years! Not a drop!',s=[(S+'e8_empty.png',1,dict(cy=.55))]),
 dict(a=(8,5,6),w=Sd,ar='لمّا نحنا ما منطلّع مي، كل شربة بتبقى بالجسم… بالإجرين، بالرية.',en="When we can't get water out, every sip stays in the body… in the legs, in the lungs.",s=[('gfx:water',1,{})]),
 dict(a='P3-16',w=W,ar='ولهيك كل ما حدا قلّو «اشرب مي كتير»… كنّا نحنا نصرّخ!',en='So whenever someone told him "drink lots of water"… we were the ones screaming!',s=[(C+'lf1_G16_wave.mp4',1,{})]),
 dict(a=None,d=2.6,s=[(C+'V12_shrink.mp4',1,dict(ss=3.6))]),
@@ -71,7 +71,7 @@ dict(a=(2,0,0),w=Sd,ar='يي يا وداد، بتتذكّري أوّل مرّة 
 dict(a=(2,1,2),w=W,ar='إيه، كان جايي يحمي الكبد الجديد من المناعة… وما حدا قلّنا إنّو جايي لعنّا كمان.',en='Yes, it came to protect the new liver from the immune system… and nobody told us it was coming for us too.',s=[(C+'lf1_G17_medicine.mp4',1,{})]),
 dict(a='P3-20',w=O,ar='أنا دوا المناعة. بنقذ العضو المزروع… بس إذا ما انتبهتوا، بأذي الكلاوي.',en="I'm the immune medicine. I save the transplanted organ… but if nobody watches, I hurt the kidneys.",s=[(C+'lf1_G18_guilty.mp4',1,{})]),
 dict(a=(2,4,4),w=Sd,ar='وسنة ورا سنة، صرنا نشتغل أقل وأقل.',en='Year after year, we worked less and less.',s=[('gfx:years',1,{})]),
-dict(a=(2,5,7),w=W,ar='لحتى عملولنا خزعة… وطلعت النتيجة: الدوا نفسو.',en='Until they did a biopsy… and the answer was the medicine itself.',s=[(C+'lf1_G19_lineup.mp4',1,{})]),
+dict(a=(2,5,7),w=W,ar='لحتى عملولنا خزعة… وطلعت النتيجة: الدوا نفسو.',en='Until they did a biopsy… and the answer was the medicine itself.',s=[(S+'lf1_G19_lineup.jpg',1,dict(z=(1,1.18,.5,.6)))]),
 dict(a=(2,11,11),w=W,ar='هيدا الحكي كان لازم يقولوه إلنا من زمان.',en='Someone should have told us that years ago.',s=[(L+'S2_aunties_tiny.jpg',1,{})]),
 # part 4 (healthy pictures only)
 dict(a=(12,0,1),w=W,ar='سعاد… حاشة إنّو خلص دورنا.',en='Souad… I feel our time is up.',s=[(C+'C_aunties_tiny.mp4',1,dict(ss=0))]),
@@ -92,8 +92,8 @@ dict(a='P4-13',w=O,ar='يعني خلصت الإجازة؟!',en='So the holiday i
 dict(a=(11,8,8),w=K,ar='لأ! بعد الزراعة، الدورة والخصوبة كتير مرّات بيرجعوا.',en='No! After the transplant, periods and fertility often come back.',s=[(S+'ai46_p5_antoush_clock.jpg',1,dict(cy=.68))]),
 dict(a=(11,10,10),w=O,ar='هيدا الحكي!',en="Now that's what I'm talking about!",s=[(S+'ai46_s5.mp4',1,dict(cy=.68,ss=1))]),
 dict(a=(6,10,12),w=K,ar='الماكينة أنقذت حياتو. بس الغسيل مش حياة طبيعية… لهيك أنا هون.',en="The machine saved his life. But dialysis isn't a normal life… that's why I'm here.",s=[(S+'e6_sulk.png',1,dict(cy=.6))]),
-dict(a=(6,13,13),w=O,ar='طيب… بس ما تنسوني.',en="Fine… just don't forget me.",s=[(S+'e6_sulk.png',1,dict(cy=.55,z=(1.35,1.5,.3,.5)))]),
-dict(a='P4-18',w=W,ar='هيدا كان سببنا نحنا… وإنتو؟ شو كان السبب عندكن؟',en='That was our reason… and you? What was the cause for you?',s=[(S+'e12_retire.png',1,dict(cy=.55,z=(1.15,1.25,.45,.4)))]),
+dict(a=(6,13,13),w=O,ar='طيب… بس ما تنسوني.',en="Fine… just don't forget me.",s=[(S+'e6_sulk.png',1,dict(cy=.55,z=(1.25,1.35,.3,.45)))]),
+dict(a='P4-18',w=W,ar='هيدا كان سببنا نحنا… وإنتو؟ شو كان السبب عندكن؟',en='That was our reason… and you? What was the cause for you?',s=[(S+'e12_retire.png',1,dict(cy=.55,z=(1.12,1.2,.4,.35)))]),
 dict(a=(12,9,11),w=K,ar='ولا يهمّكن. الموسم الجايي… أنا بحكي.',en="Don't worry. Next season… I do the talking.",s=[(S+'e12_retire.png',1,dict(cy=.6))]),
 dict(a=None,d=5,s=[('gfx:end',1,{})]),
 ]
