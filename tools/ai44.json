@@ -10,9 +10,9 @@
    "who": "Wadad",
    "ar": "سعاد! الولد ركّب كلوة… وصار بيعاملها أحسن من مرتو!",
    "en": "Souad! The boy got a kidney… and now treats it better than his wife!",
-   "audio": "/home/claude/btb/work/audio/ai44_l01_t.wav",
-   "vid": "/home/claude/btb/scenes/ai44_s1.mp4",
-   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "audio": "/home/claude/btbtp-media/work/audio/ai44_l01_t.wav",
+   "vid": "/home/claude/btbtp-media/scenes/ai44_s1.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
    "z": [
     1,
     1,
@@ -24,9 +24,9 @@
    "who": "Souad",
    "ar": "والمسكين خايف يقرّب لمرتو… لتتأذّى الكلوة!",
    "en": "And the poor guy is scared to get close to his wife… in case the kidney gets hurt!",
-   "audio": "/home/claude/btb/work/audio/ai44_l02_t.wav",
-   "vid": "/home/claude/btb/scenes/ai44_s2.mp4",
-   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "audio": "/home/claude/btbtp-media/work/audio/ai44_l02_t.wav",
+   "vid": "/home/claude/btbtp-media/scenes/ai44_s2.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
    "z": [
     1,
     1,
@@ -38,35 +38,35 @@
    "who": "New kidney",
    "ar": "أنا هون وسامعكم.",
    "en": "I'm right here and I can hear you.",
-   "audio": "/home/claude/btb/work/audio/ai44_l03_t.wav",
-   "img": "/home/claude/btb/scenes/e12_retire.png",
+   "audio": "/home/claude/btbtp-media/work/audio/ai44_l03_t.wav",
+   "img": "/home/claude/btbtp-media/scenes/ai44_kidney_listen.jpg",
    "z": [
-    1.1,
-    1.25,
-    0.6,
-    0.55
+    1.0,
+    1.08,
+    0.5,
+    0.46
    ]
   },
   {
    "who": "New kidney",
    "ar": "بعد ما يلتئم الجرح وفريقو الطبي بيقلّو تمام، ما في سبب يخاف عليّ.",
    "en": "Once the wound heals and his medical team says it's fine, there's no reason to worry about me.",
-   "audio": "/home/claude/btb/work/audio/ai44_l04_t.wav",
-   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "audio": "/home/claude/btbtp-media/work/audio/ai44_l04_t.wav",
+   "img": "/home/claude/btbtp-media/scenes/ai44_kidney_thumbsup_scar.jpg",
    "z": [
-    1.0,
-    1.15,
-    0.5,
-    0.5
+    1.25,
+    1.32,
+    0.55,
+    0.36
    ]
   },
   {
    "who": "Wadad",
    "ar": "يعني بتتحمّل؟",
    "en": "So you can handle it?",
-   "audio": "/home/claude/btb/work/audio/ai44_l05_t.wav",
-   "vid": "/home/claude/btb/scenes/ai44_s5.mp4",
-   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "audio": "/home/claude/btbtp-media/work/audio/ai44_l05_t.wav",
+   "vid": "/home/claude/btbtp-media/scenes/ai44_s5.mp4",
+   "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
    "z": [
     1,
     1,
@@ -78,12 +78,12 @@
    "who": "New kidney",
    "ar": "شغلتي بس أصفّي الدم.",
    "en": "My only job is filtering blood.",
-   "audio": "/home/claude/btb/work/audio/ai44_l06a_t.wav",
-   "img": "/home/claude/btb/scenes/ai44_kidney_haboura.jpg",
+   "audio": "/home/claude/btbtp-media/work/audio/ai44_l06a_t.wav",
+   "img": "/home/claude/btbtp-media/scenes/ai44_kidney_haboura_flip.jpg",
    "z": [
     1.7,
     1.8,
-    0.37,
+    0.63,
     0.5
    ]
   },
@@ -91,8 +91,8 @@
    "who": "New kidney",
    "ar": "الباقي مش شغلتي.",
    "en": "The rest isn't my department.",
-   "audio": "/home/claude/btb/work/audio/ai44_l06b_t.wav",
-   "img": "/home/claude/btb/scenes/ai44_kidney_haboura.jpg",
+   "audio": "/home/claude/btbtp-media/work/audio/ai44_l06b_t.wav",
+   "img": "/home/claude/btbtp-media/scenes/ai44_kidney_haboura_flip.jpg",
    "z": [
     1.05,
     1.0,
@@ -104,14 +104,15 @@
    "who": "New kidney",
    "ar": "وإذا شي ما تحسّن، في حلول. اسأل فريقك الطبي، لأنو كل مريض مختلف.",
    "en": "And if something doesn't improve, there are solutions. Ask your medical team, because every patient is different.",
-   "audio": "/home/claude/btb/work/audio/ai44_l07_t.wav",
-   "img": "/home/claude/btb/refs/newkidney_master.png",
+   "audio": "/home/claude/btbtp-media/work/audio/ai44_l07_t.wav",
+   "img": "/home/claude/btbtp-media/scenes/ai44_kidney_advice_firstaid.jpg",
    "z": [
-    1.3,
-    1.2,
+    1.0,
+    1.08,
     0.5,
-    0.45
+    0.46
    ]
   }
- ]
+ ],
+ "maxlen": 34
 }

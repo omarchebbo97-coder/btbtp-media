@@ -3,8 +3,8 @@ import json,subprocess,os,sys,re
 SP=os.environ.get('BTBTP_SP','/tmp/claude-0/-home-claude/988431de-1e8a-5e55-a69c-1b6d3578148a/scratchpad')
 COL={'Wadad':'rgba(168,64,112,.92)','Souad':'rgba(62,112,84,.92)','New kidney':'rgba(176,128,30,.94)','guest':'rgba(61,88,108,.93)','end':'rgba(61,88,108,.95)'}
 def dur(f): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
-def split(ar,en):
-    if len(ar)<=48: return [(ar,en)]
+def split(ar,en,mx=48):
+    if len(ar)<=mx: return [(ar,en)]
     def cut(s):
         m=len(s)//2;best=None
         for i,ch in enumerate(s):
@@ -18,7 +18,7 @@ def build(cfg_path):
     cfg=json.load(open(cfg_path));out=cfg['out'];d=os.path.join(SP,'v2',out);os.makedirs(d,exist_ok=True);os.chdir(d)
     caps=[];plan=[]
     for i,l in enumerate(cfg['lines'],1):
-        parts=split(l['ar'],l['en']);col=COL.get(l['who'],COL['guest'])
+        parts=split(l['ar'],l['en'],cfg.get('maxlen',48));col=COL.get(l['who'],COL['guest'])
         names=[]
         for k,(a,e) in enumerate(parts):
             n=f'c{i}{"ab"[k]}';caps.append([n,{'ar':a,'en':e,'col':col}]);names.append((n,len(a)))
