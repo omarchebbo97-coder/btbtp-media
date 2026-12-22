@@ -19,7 +19,7 @@
    "label_ar": "١ · الآن أو أبداً",
    "ground": "slate",
    "en": "Chickenpox. It's a live vaccine, so it's given at least a month before the transplant, and not after.",
-   "ar": "جدري الماء. لقاح حيّ، يُعطى قبل الزراعة بشهر على الأقل، وليس بعدها."
+   "ar": "جدري الماء. لقاحه حيّ، لذلك يُعطى قبل الزراعة بشهر على الأقل، ولا يُعطى بعدها."
   },
   {
    "type": "hook",
@@ -33,17 +33,17 @@
   },
   {
    "label": "3 · HPV",
-   "label_ar": "٣ · فيروس الورم الحليمي",
+   "label_ar": "٣ · HPV",
    "ground": "slate",
    "en": "HPV is a virus that can lead to some cancers. Men can take the vaccine too.",
    "ar": "فيروس الورم الحليمي البشري قد يؤدّي إلى بعض أنواع السرطان. واللقاح للرجال أيضاً."
   },
   {
    "label": "4 · Hepatitis A",
-   "label_ar": "٤ · التهاب الكبد أ",
+   "label_ar": "٤ · التهاب الكبد A",
    "ground": "paper",
    "en": "Hepatitis A attacks the liver. Mine had already been through enough.",
-   "ar": "التهاب الكبد أ يصيب الكبد. وكبدي مرّ بما يكفي."
+   "ar": "فيروس التهاب الكبد A يهاجم الكبد. وكبدي مرّ بما يكفي."
   },
   {
    "type": "hook",
