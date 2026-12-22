@@ -41,3 +41,27 @@ Rule: no loops; a clip at most twice; each line's picture shows what the line me
 18. period fact → gfx calendar
 19. broken clock + «ما في أمل؟» → G11 lf1_G11_antoush_clock
 20. «ضيف أتقل» → V9_dialysis_room (opens Part 3)
+
+## Part 3 (~70 s, aunties clearly smaller) — approved 22 Dec; pictures G13–G19 still to make
+1. Machine «بشتغل شغلكن» → V9_dialysis_room 2nd half
+2. Wadad «شغلنا؟!» → still S1_aunties_smaller
+3. Machine hours → still S3_dialysis_room
+4. «البرد! حرامات» → G12 lf1_G12_cold_room (done)
+5. fistula needles → G13 machine with two comic needles, trembling blanket lump (no person)
+6. «لائحة ممنوعات» → G14 scroll unrolling from the machine (unreadable)
+7. «كان يحب الموز» → still S4_banana_out
+8. banana «ليش طردتوني؟» → V10_banana_out 1st half
+9. potassium → gfx · 10. heartbeat → gfx
+11. «يعني أنا خطير؟» → V10 2nd half
+12. «الصعب كان العطش» → V11_dive_back
+13. «فنجان زغير» → G15 tiny cup beside a huge empty jug
+14. bladder «فاضية سنين» → still st_BLAD
+15. water in legs/lungs → gfx
+16. «اشرب مي كتير» → G16 aunties scream at a giant rolling water bottle
+17. → V12_shrink
+Reveal: «ليش وقفوا؟» text slam (gfx)
+18–19. medicine arrives → G17 labelled Prograf bottle through a door of light with a suitcase
+20. «أنا دوا المناعة» → G18 labelled bottle smiling guiltily, aunties glaring
+21. years → gfx
+22. biopsy «الدوا نفسو» → G19 police line-up, labelled bottle in the middle
+23. → still S2_aunties_tiny
