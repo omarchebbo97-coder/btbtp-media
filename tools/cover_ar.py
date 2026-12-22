@@ -3,7 +3,7 @@
 usage: cover_ar.py covers_spec.json   (list of {id, src, headline, kind, t?})
 src: image path, or a .mp4 (a clean frame is taken at t seconds).
 Headline: fixed spot (y~400, above the characters), Readex Pro Arabic Bold, '|' = manual line break.
-Colour strip per type at a fixed spot (y 1500). Text is added in code, never by the image model.
+Colour strip per type at a fixed spot (y 1500), carrying the handle @omar_organtransplants (Omar, 22 Dec). Text is added in code, never by the image model.
 Everything sits inside the 3:4 profile-grid crop (y 240-1680)."""
 import sys, json, subprocess, os, tempfile
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -38,7 +38,8 @@ def make(src, head, out, kind="ai", t=1.0):
         d.text((W/2, cy-th/2+lh*i+lh/2), l, font=f, fill=(255,255,255,255), anchor="mm", direction="rtl", language="ar")
     sy = 1500
     d.rectangle((0, sy, W, sy+70), fill=strip+(255,))
-    d.text((W/2, sy+35), label, font=ImageFont.truetype(FS, 38), fill=strip_txt+(255,), anchor="mm", direction="rtl", language="ar")
+    hf = ImageFont.truetype("/usr/share/fonts/truetype/google-fonts/ofl/sourcesans3/SourceSans3[wght].ttf", 42); hf.set_variation_by_name("Bold")
+    d.text((W/2, sy+35), "@omar_organtransplants", font=hf, fill=strip_txt+(255,), anchor="mm")
     Image.alpha_composite(im, ov).convert("RGB").save(out, quality=93)
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1])); os.makedirs("covers", exist_ok=True)
