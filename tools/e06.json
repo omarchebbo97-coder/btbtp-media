@@ -1,0 +1,9 @@
+{"post":"E06","swipe":true,"slides":[
+{"type":"hook","photo":"../photos/E06_boxes_ig.jpg","photo_tt":"../photos/E06_boxes_tiktok.jpg","pos":"50%","pos_ig":"50%","eyebrow":"Before the kidney transplant","eyebrow_ar":"قبل زراعة الكلى","sig":"Omar","en":"4 vaccines I took before my transplant. One was now or never.","ar":"٤ لقاحات أخذتها قبل الزراعة. واحد منها كان الآن أو أبداً."},
+{"label":"1 · The now-or-never one","label_ar":"١ · الآن أو أبداً","ground":"slate","en":"Chickenpox. It's a live vaccine, so it's given at least a month before the transplant, and not after.","ar":"جدري الماء. لقاح حيّ، يُعطى قبل الزراعة بشهر على الأقل، وليس بعدها."},
+{"label":"2 · Three in one","label_ar":"٢ · ثلاثة في واحد","ground":"paper","en":"Diphtheria, tetanus and whooping cough. One shot for all three.","ar":"الخُناق والكُزاز والسعال الديكي. إبرة واحدة للثلاثة."},
+{"label":"3 · HPV","label_ar":"٣ · فيروس الورم الحليمي","ground":"slate","en":"HPV is a virus that can lead to some cancers. Men can take the vaccine too.","ar":"فيروس الورم الحليمي البشري قد يؤدّي إلى بعض أنواع السرطان. واللقاح للرجال أيضاً."},
+{"label":"4 · Hepatitis A","label_ar":"٤ · التهاب الكبد أ","ground":"paper","en":"Hepatitis A attacks the liver. Mine had already been through enough.","ar":"التهاب الكبد أ يصيب الكبد. وكبدي مرّ بما يكفي."},
+{"type":"hook","photo":"../refs/guard_master.png","pos":"65%","pos_ig":"45%","eyebrow":"Your list may be different","eyebrow_ar":"لائحتك قد تختلف","en":"Every patient is different. Ask your medical team while you're still waiting.","ar":"كل مريض مختلف. اسأل فريقك الطبي وأنت لا تزال على لائحة الانتظار."},
+{"type":"cta","ground":"sand","en":"Did anyone check your vaccines before your transplant?","ar":"هل سألك أحد عن لقاحاتك قبل الزراعة؟","cta":["Yes or no? Source: Australian Immunisation Handbook.","نعم أم لا؟ المصدر: الدليل الأسترالي للتحصين."]}
+]}
