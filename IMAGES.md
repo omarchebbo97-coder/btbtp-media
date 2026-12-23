@@ -113,3 +113,7 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 Clips of the same pictures: scenes/ai43_s*.mp4 to ai50_s*.mp4 (4 s, 720x1280, own sound, mute in the edit).
 
 Finished 23 Dec 2026 (waiting for Omar to watch, nothing scheduled): video/S1_AI43_organ_market, S1_AI45_grapefruit, S1_AI46_everyone_back_to_work, S1_AI47_first_day_at_work, S1_AI48_two_thieves, S1_AI49_hla_pra_crossmatch, S1_AI50_the_open_cage (.mp4 for TikTok, _ig.mp4 with the Arabic cover for Instagram) and video/LF1_film_v2_16x9.mp4 (Season 0 film, YouTube, 5:17). Rebuild: tools/shots.py work/ep/aiNN.py, tools/film16.py.
+| lf1_thumb_A_interrogation.jpg | Both aunties, shocked, pointing at the sweating Prograf bottle under an interrogation lamp (16:9, empty right side) | YouTube thumbnails, "who did it" |
+| lf1_thumb_B_gossip.jpg | Souad whispers a secret, Wadad gasps, tea splashing (16:9) | Gossip, secrets, thumbnails |
+| lf1_thumb_C_strike.jpg | Both aunties on strike on the sofa, big red switch, dark tunnel (16:9) | "We stopped working", kidney failure |
+| lf1_thumb_D_caught.jpg | Prograf bottle hands up in a spotlight, two sad kidney shadows (16:9) | Medicine side effects |
