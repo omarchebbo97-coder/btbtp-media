@@ -43,8 +43,8 @@ def rd(p,af):
     b=subprocess.run(['ffmpeg','-nostdin','-v','error','-i',p,'-af',af,'-ar',str(SR),'-ac','1','-f','f32le','-'],check=True,stdout=subprocess.PIPE).stdout
     return np.frombuffer(b,np.float32).astype(float)
 def shift(s): r=2**(s/12);return f'asetrate={SR}*{r:.6f},aresample={SR},atempo={1/r:.6f}'
-def voice(i,out):
-    a=rd(i,f'aresample={SR},'+shift(-2.5)+',atempo=0.93');g=rd(i,f'aresample={SR},'+shift(-10)+',atempo=0.93')
+def voice(i,out,T=.93):
+    a=rd(i,f'aresample={SR},'+shift(-2.5)+f',atempo={T}');g=rd(i,f'aresample={SR},'+shift(-10)+f',atempo={T}')
     n=min(len(a),len(g))+int(.9*SR);z=lambda x:np.pad(x[:n],(0,max(0,n-len(x))))
     a=z(a);g=np.tanh(3*lp(z(g),1400));x=a/np.abs(a).max()+.28*g/np.abs(g).max()
     x=x+.45*lp(a/np.abs(a).max(),180);X=verb(np.stack([x,x],1),1.3,.16,3200);X*=.8/np.abs(X).max();wavfile.write(out,SR,(X*32767).astype(np.int16))
