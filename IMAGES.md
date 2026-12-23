@@ -124,3 +124,4 @@ Finished 23 Dec 2026 (waiting for Omar to watch, nothing scheduled): video/S1_AI
 - `refs/salt_villain_master.jpg`: the salt villain (clay glass salt shaker, black cape with red lining, night kitchen, big shadow; Omar, Gemini, 23 Dec 2026); salt vs sodium video + carousel
 - `scenes/salt_p2_disguise.jpg`: the salt villain hiding in a cupboard with a fake moustache and glasses, behind a blank can, with pickles, olives, stock cubes and chips (Omar, Gemini, 23 Dec 2026)
 - `scenes/salt_p3_sprinkle.jpg`: the salt villain tiptoeing on a dining table, "shhh", shaking salt on a plate of rice and green beans (Omar, Gemini, 23 Dec 2026)
+- `scenes/salt_p4_cape_off.jpg`: the salt without his cape, sunny morning kitchen, shy friendly smile, a small pinch of salt on his palm (Omar, Gemini, 23 Dec 2026)
