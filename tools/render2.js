@@ -14,8 +14,8 @@ for(const [tag,w,h] of [['ig',1080,1350],['tiktok',1080,1920]]){const p=await b.
   await p.goto('file://'+path.resolve(__dirname,tpl)+'?i='+i+'&t='+tag+'#'+encodeURIComponent(JSON.stringify(s)));
   await p.evaluate(()=>document.fonts.ready);{const bad=await p.evaluate(async()=>{await Promise.all([...document.fonts].map(f=>f.load().catch(()=>{})));return [...document.fonts].filter(f=>f.status!=='loaded').map(f=>f.family)});if(bad.length){console.error('FONT FAILED TO LOAD: '+bad.join(', '));process.exit(1);}}
   if(spec.swipe){await p.evaluate(([i,n,tag])=>{const ar=tag==='tiktok';const d2=x=>ar?String(x).replace(/\d/g,c=>'٠١٢٣٤٥٦٧٨٩'[c]):String(x);
-   if(i<2){const c=document.createElement('div');c.style.cssText='position:fixed;'+(ar?'left:96px;':'left:50%;transform:translateX(-50%);')+'bottom:'+(ar?470:110)+'px;background:#E8C269;color:#3B2C0A;font:600 36px "Readex Pro","Source Sans 3",sans-serif;padding:12px 30px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:99;direction:'+(ar?'rtl':'ltr');c.textContent=ar?'كمّل ←':'Swipe →';document.body.appendChild(c);}
-  },[i,spec.slides.length,tag]);}
+   if(i<n){const c=document.createElement('div');c.style.cssText='position:fixed;'+(ar?'left:96px;':'left:50%;transform:translateX(-50%);')+'bottom:'+(ar?470:110)+'px;background:#E8C269;color:#3B2C0A;font:600 36px "Readex Pro","Source Sans 3",sans-serif;padding:12px 30px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:99;direction:'+(ar?'rtl':'ltr');c.textContent=ar?'كمّل ←':'Swipe →';document.body.appendChild(c);}
+  },[i,spec.swipe_n||2,tag]);}
   await p.waitForTimeout(250);
   await p.screenshot({path:`${out}/${spec.post}_${tag}_${String(i+1).padStart(2,'0')}.png`});}
  await p.close();}

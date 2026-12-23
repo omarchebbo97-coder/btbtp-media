@@ -1,0 +1,73 @@
+{
+ "post": "SALT",
+ "swipe": true,
+ "swipe_n": 1,
+ "slides": [
+  {
+   "type": "hook",
+   "photo": "../scenes/salt_car1_king.jpg",
+   "pos": "50%",
+   "en": "Who sits at your table\nevery day?",
+   "ar": "مين قاعد عطاولتك\nكل يوم؟",
+   "sig": "Omar",
+   "pos_ig": "52%"
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/salt_car2_ig.jpg",
+   "pos": "50%",
+   "en": "At home he's salt.\nOn the label he's sodium.",
+   "ar": "بالبيت اسمو ملح.\nعالعلبة اسمو صوديوم.",
+   "photo_tt": "../scenes/salt_car2_tiktok.jpg",
+   "pos_ig": "45%"
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/salt_p3_sprinkle.jpg",
+   "pos": "50%",
+   "en": "There's the salt you add…",
+   "ar": "في ملح إنت بترشّو…",
+   "pos_ig": "62%"
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/salt2_p2_fridge.jpg",
+   "pos": "50%",
+   "en": "…and the salt already there: bread, cheese, ketchup.",
+   "ar": "وفي ملح واصل قبلك: بالخبز، بالجبنة، بالكاتشب.",
+   "pos_ig": "36%"
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/e4_uphill.png",
+   "pos": "50%",
+   "en": "Too much, day after day, raises blood pressure. Your heart and kidneys feel it.",
+   "ar": "القلب أوّل واحد\nبيحسّ فيه.",
+   "pos_ig": "60%"
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/salt3_p1_jealous.jpg",
+   "pos": "50%",
+   "en": "Lemon and garlic give flavour too.",
+   "ar": "الحامض والتوم\nبيعطوا طعمة كمان.",
+   "pos_ig": "66%"
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/gemini_kidney_meal.jpg",
+   "pos": "50%",
+   "en": "Your taste adapts,\nin about 6 to 8 weeks.",
+   "ar": "شوي شوي، لساننا بيتعوّد.",
+   "pos_ig": "48%"
+  },
+  {
+   "type": "hook",
+   "photo": "../scenes/salt3_p3_tiny_chair.jpg",
+   "pos": "50%",
+   "en": "Salt isn't the enemy. He just gets a small chair.\nWhere did you find him in your food?",
+   "ar": "الملح مش عدوّ…\nبس كرسيه زغير.\nوين لقيتو بأكلك؟",
+   "pos_ig": "38%"
+  }
+ ]
+}
