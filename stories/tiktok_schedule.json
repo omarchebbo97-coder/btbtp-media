@@ -543,6 +543,18 @@
    "time": "12:35",
    "id": "salt3_after",
    "file": "stories/tt_pairs/2027-02-03_salt3_2after.jpg"
+  },
+  {
+   "date": "2027-02-06",
+   "time": "12:00",
+   "id": "baby_before",
+   "file": "stories/tt_pairs/2027-02-06_baby_1before.jpg"
+  },
+  {
+   "date": "2027-02-06",
+   "time": "12:35",
+   "id": "baby_after",
+   "file": "stories/tt_pairs/2027-02-06_baby_2after.jpg"
   }
  ]
 }
