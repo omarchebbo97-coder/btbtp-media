@@ -1,6 +1,6 @@
 {
  "out": "S1_AI47_first_day_at_work",
- "end": "قدّيش أخدت كلوتك لتقلّع؟",
+ "end": "قدّيش أخدت كلوتك لتبلّش تشتغل؟",
  "endsub": "How long did your new kidney take to start working?",
  "tempo": 1.04,
  "gap": 0.22,
@@ -79,8 +79,8 @@
   },
   {
    "who": "Souad",
-   "ar": "روق حبيبي. في كلاوي بدها أيام، وفي بدها أسابيع لتقلّع. مش يعني فشلت.",
-   "en": "Relax, my dear. Some kidneys need days, some need weeks to get going. It doesn't mean they failed.",
+   "ar": "روق حبيبي. في كلاوي بتشتغل من أوّل يوم، وفي كلاوي بدها أيام أو أسابيع. مش يعني فشلت.",
+   "en": "Relax, my dear. Some kidneys work from day one, others need days or weeks. It doesn't mean they failed.",
    "audio": "/home/claude/btbtp-media/work/audio/ai47_l06_t.wav",
    "vid": "/home/claude/pre/ai47_6.mp4",
    "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
