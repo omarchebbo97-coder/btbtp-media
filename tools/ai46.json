@@ -5,7 +5,7 @@
  "tempo": 1.04,
  "gap": 0.22,
  "tail": 2.6,
- "maxlen": 34,
+ "maxlen": 36,
  "lines": [
   {
    "who": "New kidney",
@@ -107,8 +107,8 @@
   },
   {
    "who": "Baydat",
-   "ar": "إيه… نحنا من النوع البطيء.",
-   "en": "Yeah… we're the slow type.",
+   "ar": "البيضات: إيه… نحنا من النوع البطيء.",
+   "en": "Baydat: Yeah… we're the slow type.",
    "audio": "/home/claude/btbtp-media/work/audio/ai46_l08_t.wav",
    "vid": "/home/claude/pre/ai46_8.mp4",
    "img": "/home/claude/btbtp-media/refs/newkidney_master.png",
