@@ -68,6 +68,7 @@ dict(a='P3-16',w=W,ar='ولهيك كل ما حدا قلّو «اشرب مي كت
 dict(a=None,d=2.6,s=[(C+'V12_shrink.mp4',1,dict(ss=3.6))]),
 dict(a=None,d=1.9,s=[('gfx:why',1,{})]),
 dict(a=(2,0,0),w=Sd,ar='يي يا وداد، بتتذكّري أوّل مرّة وصل الدوا؟',en='Oh Wadad, remember when the medicine first showed up?',s=[(C+'V12_shrink.mp4',1,dict(ss=6.2))]),
+dict(a='P3-18b',w=Sd,ar='وقتها كان عمر بعدو عامل زراعة كبد.',en='Omar had just had a liver transplant.',s=[(S+'n06_liver_staples.jpg',1,dict(cy=.66,z=(1,1.1,.5,.5)))]),
 dict(a=(2,1,2),w=W,ar='إيه، كان جايي يحمي الكبد الجديد من المناعة… وما حدا قلّنا إنّو جايي لعنّا كمان.',en='Yes, it came to protect the new liver from the immune system… and nobody told us it was coming for us too.',s=[(C+'lf1_G17_medicine.mp4',1,{})]),
 dict(a='P3-20',w=O,ar='أنا دوا المناعة. بنقذ العضو المزروع… بس إذا ما انتبهتوا، بأذي الكلاوي.',en="I'm the immune medicine. I save the transplanted organ… but if nobody watches, I hurt the kidneys.",s=[(C+'lf1_G18_guilty.mp4',1,{})]),
 dict(a=(2,4,4),w=Sd,ar='وسنة ورا سنة، صرنا نشتغل أقل وأقل.',en='Year after year, we worked less and less.',s=[('gfx:years',1,{})]),
