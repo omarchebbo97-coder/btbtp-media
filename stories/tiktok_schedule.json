@@ -519,6 +519,30 @@
    "time": "12:35",
    "id": "salt1_after",
    "file": "stories/tt_pairs/2027-01-30_salt1_2after.jpg"
+  },
+  {
+   "date": "2027-02-02",
+   "time": "12:00",
+   "id": "salt2_before",
+   "file": "stories/tt_pairs/2027-02-02_salt2_1before.jpg"
+  },
+  {
+   "date": "2027-02-02",
+   "time": "12:35",
+   "id": "salt2_after",
+   "file": "stories/tt_pairs/2027-02-02_salt2_2after.jpg"
+  },
+  {
+   "date": "2027-02-03",
+   "time": "12:00",
+   "id": "salt3_before",
+   "file": "stories/tt_pairs/2027-02-03_salt3_1before.jpg"
+  },
+  {
+   "date": "2027-02-03",
+   "time": "12:35",
+   "id": "salt3_after",
+   "file": "stories/tt_pairs/2027-02-03_salt3_2after.jpg"
   }
  ]
 }
