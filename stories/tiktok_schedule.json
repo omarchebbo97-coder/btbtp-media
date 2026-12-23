@@ -257,12 +257,6 @@
    "file": "stories/daily/D1216a_question_tt.jpg"
   },
   {
-   "date": "2026-12-25",
-   "time": "13:00",
-   "id": "D1225a",
-   "file": "stories/daily/D1225a_question_tt_fix.jpg"
-  },
-  {
    "date": "2026-12-19",
    "time": "12:35",
    "id": "D1219a",
@@ -293,6 +287,24 @@
    "file": "stories/daily/D1224a_question_tt_fix.jpg"
   },
   {
+   "date": "2026-12-25",
+   "time": "13:00",
+   "id": "D1225a",
+   "file": "stories/daily/D1225a_question_tt_fix.jpg"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "12:00",
+   "id": "poops_before",
+   "file": "stories/tt_pairs/2026-12-26_poops_1before.jpg"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "12:35",
+   "id": "poops_after",
+   "file": "stories/tt_pairs/2026-12-26_poops_2after.jpg"
+  },
+  {
    "date": "2026-12-26",
    "time": "13:00",
    "id": "D1226a",
@@ -312,9 +324,33 @@
   },
   {
    "date": "2026-12-29",
+   "time": "12:00",
+   "id": "bottle_before",
+   "file": "stories/tt_pairs/2026-12-29_bottle_1before.jpg"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "12:35",
+   "id": "bottle_after",
+   "file": "stories/tt_pairs/2026-12-29_bottle_2after.jpg"
+  },
+  {
+   "date": "2026-12-29",
    "time": "13:00",
    "id": "D1229a",
    "file": "stories/daily/D1229a_question_tt_fix.jpg"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "12:00",
+   "id": "lab_before",
+   "file": "stories/tt_pairs/2026-12-30_lab_1before.jpg"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "12:35",
+   "id": "lab_after",
+   "file": "stories/tt_pairs/2026-12-30_lab_2after.jpg"
   },
   {
    "date": "2026-12-30",
@@ -327,6 +363,150 @@
    "time": "13:00",
    "id": "D1231a",
    "file": "stories/daily/D1231a_question_tt_fix.jpg"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "12:00",
+   "id": "tank_before",
+   "file": "stories/tt_pairs/2027-01-02_tank_1before.jpg"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "12:35",
+   "id": "tank_after",
+   "file": "stories/tt_pairs/2027-01-02_tank_2after.jpg"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "12:00",
+   "id": "grapefruit_before",
+   "file": "stories/tt_pairs/2027-01-05_grapefruit_1before.jpg"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "12:35",
+   "id": "grapefruit_after",
+   "file": "stories/tt_pairs/2027-01-05_grapefruit_2after.jpg"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "12:00",
+   "id": "backtowork_before",
+   "file": "stories/tt_pairs/2027-01-06_backtowork_1before.jpg"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "12:35",
+   "id": "backtowork_after",
+   "file": "stories/tt_pairs/2027-01-06_backtowork_2after.jpg"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "12:00",
+   "id": "shy_before",
+   "file": "stories/tt_pairs/2027-01-09_shy_1before.jpg"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "12:35",
+   "id": "shy_after",
+   "file": "stories/tt_pairs/2027-01-09_shy_2after.jpg"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "12:00",
+   "id": "firstday_before",
+   "file": "stories/tt_pairs/2027-01-12_firstday_1before.jpg"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "12:35",
+   "id": "firstday_after",
+   "file": "stories/tt_pairs/2027-01-12_firstday_2after.jpg"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "12:00",
+   "id": "thieves_before",
+   "file": "stories/tt_pairs/2027-01-13_thieves_1before.jpg"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "12:35",
+   "id": "thieves_after",
+   "file": "stories/tt_pairs/2027-01-13_thieves_2after.jpg"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "12:00",
+   "id": "wifi_before",
+   "file": "stories/tt_pairs/2027-01-16_wifi_1before.jpg"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "12:35",
+   "id": "wifi_after",
+   "file": "stories/tt_pairs/2027-01-16_wifi_2after.jpg"
+  },
+  {
+   "date": "2027-01-19",
+   "time": "12:00",
+   "id": "cage_before",
+   "file": "stories/tt_pairs/2027-01-19_cage_1before.jpg"
+  },
+  {
+   "date": "2027-01-19",
+   "time": "12:35",
+   "id": "cage_after",
+   "file": "stories/tt_pairs/2027-01-19_cage_2after.jpg"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "12:00",
+   "id": "film1_before",
+   "file": "stories/tt_pairs/2027-01-20_film1_1before.jpg"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "12:35",
+   "id": "film1_after",
+   "file": "stories/tt_pairs/2027-01-20_film1_2after.jpg"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "12:00",
+   "id": "film2_before",
+   "file": "stories/tt_pairs/2027-01-23_film2_1before.jpg"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "12:35",
+   "id": "film2_after",
+   "file": "stories/tt_pairs/2027-01-23_film2_2after.jpg"
+  },
+  {
+   "date": "2027-01-26",
+   "time": "12:00",
+   "id": "film3_before",
+   "file": "stories/tt_pairs/2027-01-26_film3_1before.jpg"
+  },
+  {
+   "date": "2027-01-26",
+   "time": "12:35",
+   "id": "film3_after",
+   "file": "stories/tt_pairs/2027-01-26_film3_2after.jpg"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "12:00",
+   "id": "film4_before",
+   "file": "stories/tt_pairs/2027-01-27_film4_1before.jpg"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "12:35",
+   "id": "film4_after",
+   "file": "stories/tt_pairs/2027-01-27_film4_2after.jpg"
   }
  ]
 }
