@@ -123,3 +123,4 @@ Finished 23 Dec 2026 (waiting for Omar to watch, nothing scheduled): video/S1_AI
 - `guides/src/img/food_water_jug.jpg`: realistic glass jug and glass of water on a wooden table (Omar, Gemini, 23 Dec 2026); food guide page 28 header
 - `refs/salt_villain_master.jpg`: the salt villain (clay glass salt shaker, black cape with red lining, night kitchen, big shadow; Omar, Gemini, 23 Dec 2026); salt vs sodium video + carousel
 - `scenes/salt_p2_disguise.jpg`: the salt villain hiding in a cupboard with a fake moustache and glasses, behind a blank can, with pickles, olives, stock cubes and chips (Omar, Gemini, 23 Dec 2026)
+- `scenes/salt_p3_sprinkle.jpg`: the salt villain tiptoeing on a dining table, "shhh", shaking salt on a plate of rice and green beans (Omar, Gemini, 23 Dec 2026)
