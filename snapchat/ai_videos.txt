@@ -1,0 +1,33 @@
+# date | name | link  (Snapchat, daily 20:15 reminder; a date that is not listed = no AI snap that day)
+2026-12-23 | villains | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/38ec72e8485ac0c42ee1a4c48a6bc67a8d031c0f/video/S1_AI22_villains.mp4
+2026-12-24 | catheter | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/38ec72e8485ac0c42ee1a4c48a6bc67a8d031c0f/video/S1_AI36_catheter.mp4
+2026-12-25 | sperm test | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/38ec72e8485ac0c42ee1a4c48a6bc67a8d031c0f/video/S1_AI33_sperm_test.mp4
+2026-12-26 | cystoscopy | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/38ec72e8485ac0c42ee1a4c48a6bc67a8d031c0f/video/S1_AI35_cystoscopy.mp4
+2026-12-27 | meet the kidneys | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/38ec72e8485ac0c42ee1a4c48a6bc67a8d031c0f/video/S1_AI34_meet_the_kidneys.mp4
+2026-12-28 | pig kidneys | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/38ec72e8485ac0c42ee1a4c48a6bc67a8d031c0f/video/S1_AI16_pig_kidneys.mp4
+2026-12-29 | Season 0, baydat | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/38ec72e8485ac0c42ee1a4c48a6bc67a8d031c0f/video/S0E10_baydat.mp4
+2026-12-30 | Season 0, bones | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/38ec72e8485ac0c42ee1a4c48a6bc67a8d031c0f/video/S0E9_bones.mp4
+2026-12-31 | Season 0, water | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/38ec72e8485ac0c42ee1a4c48a6bc67a8d031c0f/video/S0E8_water.mp4
+2027-01-01 | Season 0, no bananas | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/38ec72e8485ac0c42ee1a4c48a6bc67a8d031c0f/video/S0E7_no_bananas.mp4
+2027-01-02 | Season 0, the machine | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/38ec72e8485ac0c42ee1a4c48a6bc67a8d031c0f/video/S0E6_the_machine.mp4
+2027-01-03 | freedom | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S1E1_freedom.mp4
+2027-01-05 | old kidneys at the yearly check-up | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S1_AI41_old_kidneys.mp4
+2027-01-07 | Season 0, the blood | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S0E5_the_blood.mp4
+2027-01-10 | grapefruit | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S1_AI45_grapefruit.mp4
+2027-01-12 | the pill bottle | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S1_AI42_pill_bottle_shift.mp4
+2027-01-14 | everyone back to work | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S1_AI46_everyone_back_to_work.mp4
+2027-01-17 | Season 0, the heart | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S0E4_the_heart.mp4
+2027-01-19 | first day at work | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S1_AI47_first_day_at_work.mp4
+2027-01-21 | two thieves | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S1_AI48_two_thieves.mp4
+2027-01-24 | two poops | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S1_AI40_two_poops.mp4
+2027-01-26 | Souad and the Wi-Fi | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S1_AI49_hla_pra_crossmatch.mp4
+2027-01-28 | the open cage | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S1_AI50_the_open_cage.mp4
+2027-01-31 | Season 0, who paid the bill | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S0E1_who_paid_the_bill.mp4
+2027-02-02 | film part 1 | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/LF1_film_part1_9x16.mp4
+2027-02-04 | film part 2 | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/LF1_film_part2_9x16.mp4
+2027-02-07 | film part 3 | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/LF1_film_part3_9x16.mp4
+2027-02-09 | film part 4 | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/LF1_film_part4_9x16.mp4
+2027-02-11 | salt villain part 1 | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S1_AI51_salt_villain.mp4
+2027-02-14 | salt villain part 2 | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S1_AI52_salt_part2.mp4
+2027-02-16 | salt villain part 3 | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S1_AI53_salt_part3.mp4
+2027-02-18 | Season 0, Antoush | https://raw.githubusercontent.com/omarchebbo97-coder/btbtp-media/7f85caa0343e7e7c3ee9b8b54cb08a4fdaffa1fa/video/S0E11_antoush.mp4

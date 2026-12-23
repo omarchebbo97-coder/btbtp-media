@@ -1,0 +1,68 @@
+# date | name | link  (Snapchat, daily 13:00 reminder)
+2026-12-24 | file 008 (dialysis) | https://drive.google.com/file/d/1X-qaV1ZRKUpbdk0m9HwODAUdG_PfyzBY/view
+2026-12-25 | file 009 (kidney transplant) | https://drive.google.com/file/d/1lhSe5oKcrnSRHWoxGpTlsafuqmroQhGC/view
+2026-12-26 | file 011 (dialysis) | https://drive.google.com/file/d/1PwSsZs5Ens-BmBpbvBg9ijTZNPPCAZHO/view
+2026-12-27 | file 012 (fistula) | https://drive.google.com/file/d/1AYcNBBkuQU34IbHIOBnoSoUMS3Geb8uL/view
+2026-12-28 | file 013 (after transplant) | https://drive.google.com/file/d/1D16kPlyLYc8NMAIzP2Po4AbIxgMelnZW/view
+2026-12-29 | file 014 (banned foods) | https://drive.google.com/file/d/1gsPh3UXMHGfHbJQ1EIEjh-z0vh7JSLU2/view
+2026-12-30 | file 015 (fistula) | https://drive.google.com/file/d/1kuzHSeVEVRiM_j-ZOBIDWGiMst2hZr5g/view
+2026-12-31 | file 016 (fistula) | https://drive.google.com/file/d/11sxHglNoa6DMYRr_stqFT26vUpewssj6/view
+2027-01-01 | file 017 (fistula) | https://drive.google.com/file/d/1oLY1gUzR8di7_DuRf61RU-cssXaoQSQ8/view
+2027-01-02 | file 022 (other) | https://drive.google.com/file/d/17hECGqOWf899cExGT-1vAyUYIDqTlTRH/view
+2027-01-03 | file 023 (kidney transplant) | https://drive.google.com/file/d/1MwHw6EmSye00v8v0PMG6RQ9q8NVNCxJv/view
+2027-01-04 | file 002 (dialysis) | https://drive.google.com/file/d/1D-oJINyI3SUENDf51T4Nkty-Hl_fRMht/view
+2027-01-05 | file 020 (after transplant) | https://drive.google.com/file/d/1_Mu-g67ALPF3F6pXYGFrlhulLoyaIHE_/view
+2027-01-06 | file 031 (fistula) | https://drive.google.com/file/d/1cVXBMUlmorqC6iQIBWHR65AiNiIIl6-o/view
+2027-01-07 | file 018 (dialysis) | https://drive.google.com/file/d/1XQqm6mM4HSieNiYuYr23c7JztosvjgTP/view
+2027-01-08 | file 025 (after transplant) | https://drive.google.com/file/d/1dmTytb5y0AQv-KwPOEYi7kxB2PJ-PoDa/view
+2027-01-09 | file 035 (other) | https://drive.google.com/file/d/1SWM7Y-MiJO3cnN40hwstVAHUt3A4GOOa/view
+2027-01-10 | file 029 (dialysis) | https://drive.google.com/file/d/1nlpkslMBUAXcFODU5NtgnyZ4RCn4rVoi/view
+2027-01-11 | file 027 (after transplant) | https://drive.google.com/file/d/17NSE_5Czr0qgowsv1iEOM7FNyvMqJAPw/view
+2027-01-12 | file 036 (banned foods) | https://drive.google.com/file/d/1F0rRcz17GXFcF292qDEhQbqkhI6zyDa6/view
+2027-01-13 | file 032 (dialysis) | https://drive.google.com/file/d/1GCkpF3z0YgwitlYtUQJQHxcsQSV-JFi8/view
+2027-01-14 | file 034 (after transplant) | https://drive.google.com/file/d/1qeG3QFNStsy4cuMb4jDXb7iDCdkdhHSW/view
+2027-01-15 | file 037 (kidney transplant) | https://drive.google.com/file/d/1k_Smlws2IN0lYBi0GFBgoNg-dwQishXo/view
+2027-01-16 | file 038 (banned foods) | https://drive.google.com/file/d/1h14CV9NerM27UQWMAF1omAHAW7W6Vv5E/view
+2027-01-17 | file 040 (dialysis) | https://drive.google.com/file/d/1b3vL7yV4FROSzlt35sxO0aJxstxtVQu9/view
+2027-01-18 | file 039 (kidney transplant) | https://drive.google.com/file/d/1YBb6JhTUKsEM_ltgj3aPqx4TMJc1weF4/view
+2027-01-19 | file 041 (other) | https://drive.google.com/file/d/1c2Wpo4iUhTN3bzyRM_K16nAzF6VD1hAC/view
+2027-01-20 | file 042 (after transplant) | https://drive.google.com/file/d/1LumQE3QWX4G9AGQQ9KN1JrUnYoC2xfkP/view
+2027-01-21 | file 043 (kidney transplant) | https://drive.google.com/file/d/13chKrKi_VxJOG3klIRxjshYQz9_ZEFH5/view
+2027-01-22 | file 048 (dialysis) | https://drive.google.com/file/d/1RfrLAZx9OKZbVSFxsWG47GsC16nivkI5/view
+2027-01-23 | file 046 (after transplant) | https://drive.google.com/file/d/1Gkdt47A9QNDoCXPQ4sOLzIftD-tH7TWv/view
+2027-01-24 | file 045 (kidney transplant) | https://drive.google.com/file/d/11eHNYc5OwgG45VvXJ6ZsnfyWnFcx7P1q/view
+2027-01-25 | file 049 (banned foods) | https://drive.google.com/file/d/1sBbs1N2SpgdsU7_gJEksD_kgk6TH-us8/view
+2027-01-26 | file 050 (dialysis) | https://drive.google.com/file/d/1qeuSifWrS38BV9gFE50hisEKZ0gW0m-E/view
+2027-01-27 | file 051 (liver transplant) | https://drive.google.com/file/d/1H9xmoWvE5ddipqbrfCU00ucvb3RI4UBn/view
+2027-01-28 | file 056 (after transplant) | https://drive.google.com/file/d/10gMuQi1AkNIbBHbCVh4TjPz3Prv_NlEw/view
+2027-01-29 | file 055 (dialysis) | https://drive.google.com/file/d/1SlmS5J-bTkVfvvj49A9vrZPatA2gBbqB/view
+2027-01-30 | file 061 (banned foods) | https://drive.google.com/file/d/1SwC5JQeysBC8m6lFjlpJgIKqMCTNGFLC/view
+2027-01-31 | file 058 (after transplant) | https://drive.google.com/file/d/1CNB09PZJOJKCvfHM576OKgySz6op9evk/view
+2027-02-01 | file 063 (other) | https://drive.google.com/file/d/1BSs8Ydg6Vl7IMNEg16o8__EDKLHWJcoh/view
+2027-02-02 | file 062 (banned foods) | https://drive.google.com/file/d/1GSe39xCRvUeJt8K45D_1zIiaLc9FzXTR/view
+2027-02-03 | file 065 (kidney transplant) | https://drive.google.com/file/d/108JL9lQIPL_ZBP1BofKCkoq24863MSwM/view
+2027-02-04 | file 067 (after transplant) | https://drive.google.com/file/d/1gRXNTgw9pxkK4KRpzxU6SJ25a_pQxk2h/view
+2027-02-05 | file 072 (fistula) | https://drive.google.com/file/d/1hre_i5ksqnmbFGh6zmRsvVU64SxQiiuH/view
+2027-02-06 | file 073 (kidney transplant) | https://drive.google.com/file/d/1hgIGoTBPDb10l9ll-vje2YVBfa0gAQUE/view
+2027-02-07 | file 077 (organ donation) | https://drive.google.com/file/d/1HcUfWsTw_oZPtzSUF_vxjqqF7P98KwR4/view
+2027-02-08 | file 146 (kidney transplant) | https://drive.google.com/file/d/1YY5luimD201aD3QN-okveNlv0V-U2N5P/view
+2027-02-09 | file 078 (fistula) | https://drive.google.com/file/d/1Ft4MtpbgR3xGJKMWc5AAGRmlP780Kz3B/view
+2027-02-10 | file 084 (banned foods) | https://drive.google.com/file/d/1dy1VTsWIt71td2yzvpGa5sl11yMbMJO3/view
+2027-02-11 | file 080 (kidney transplant) | https://drive.google.com/file/d/1DQNjkQ_kVfuoumBgBaHUqMMPT__681fZ/view
+2027-02-12 | file 079 (fistula) | https://drive.google.com/file/d/1SoOH0k687b-efsLLHzwRM5syMREXEp_d/view
+2027-02-13 | file 086 (organ donation) | https://drive.google.com/file/d/14y7q-4jNCKhdwBejnR-BQ7BzyWzxgR_A/view
+2027-02-14 | file 141 (other) | https://drive.google.com/file/d/1Vj-jzRxhCrVPG4OCbtMx5rRANkbsPYNW/view
+2027-02-15 | file 082 (kidney transplant) | https://drive.google.com/file/d/1qYHjL0IG5CaqjhHeb6jxWUSQyx2I42zC/view
+2027-02-16 | file 083 (fistula) | https://drive.google.com/file/d/1BLrT-NkB15wnHBj_FmkzTsD5Yc6_zs1X/view
+2027-02-17 | file 087 (organ donation) | https://drive.google.com/file/d/1vUubegQHHTVvjpSkyHYE_TgFzz2kDP6Y/view
+2027-02-18 | file 088 (after transplant) | https://drive.google.com/file/d/1jJEYWlnG-6hdNfRT_cjGC4qCjKUt8BDb/view
+2027-02-19 | file 091 (kidney transplant) | https://drive.google.com/file/d/1RShmiKj-zmqjPKPE2SP8ox99sJR_dMUz/view
+2027-02-20 | file 095 (fistula) | https://drive.google.com/file/d/1JsWF0oPzGb-X2BzjHB5_OXoqIyRhDI3H/view
+2027-02-21 | file 092 (after transplant) | https://drive.google.com/file/d/1De1h21KImSZ8i6LgtsWxnWRHIqmHbI5n/view
+2027-02-22 | file 093 (kidney transplant) | https://drive.google.com/file/d/1kZGYIGaW52o2ZZntk0T2D1oUNH65QR2a/view
+2027-02-23 | file 100 (living) | https://drive.google.com/file/d/1Q03t-BpxPCj2h2iJzfNaV5NCWT_h3RH0/view
+2027-02-24 | file 096 (after transplant) | https://drive.google.com/file/d/1OW70-bPA3iGxISfYNE_GE6ihaQaRrcDe/view
+2027-02-25 | file 102 (dialysis) | https://drive.google.com/file/d/1FmjF6WzRgDVmHpbGjg26pLUPi3C3GWw5/view
+2027-02-26 | file 106 (liver transplant) | https://drive.google.com/file/d/17dEyE2ON5FsNFgHcngStZhHieGDVXkU7/view
+2027-02-27 | file 098 (after transplant) | https://drive.google.com/file/d/14MNA_QMypGUQGAbcIjbxR1YXP9M2Mven/view
+2027-02-28 | file 105 (after transplant) | https://drive.google.com/file/d/1ac_dyeX3_DGA11pdIi_-Y6Bp7kOSmwdT/view
