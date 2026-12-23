@@ -117,3 +117,6 @@ Finished 23 Dec 2026 (waiting for Omar to watch, nothing scheduled): video/S1_AI
 | lf1_thumb_B_gossip.jpg | Souad whispers a secret, Wadad gasps, tea splashing (16:9) | Gossip, secrets, thumbnails |
 | lf1_thumb_C_strike.jpg | Both aunties on strike on the sofa, big red switch, dark tunnel (16:9) | "We stopped working", kidney failure |
 | lf1_thumb_D_caught.jpg | Prograf bottle hands up in a spotlight, two sad kidney shadows (16:9) | Medicine side effects |
+| lf1_heart_vertical.jpg | Angry heart bursting through the wall, vertical | Stories, covers |
+| lf1_gasp_vertical.jpg | Wadad gasps, Souad smiles, vertical still | Stories, covers |
+| ai38_tank_still.jpg | The full tank with its gauge, vertical still | Stories |
