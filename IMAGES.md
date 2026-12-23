@@ -121,3 +121,4 @@ Finished 23 Dec 2026 (waiting for Omar to watch, nothing scheduled): video/S1_AI
 | lf1_gasp_vertical.jpg | Wadad gasps, Souad smiles, vertical still | Stories, covers |
 | ai38_tank_still.jpg | The full tank with its gauge, vertical still | Stories |
 - `guides/src/img/food_water_jug.jpg`: realistic glass jug and glass of water on a wooden table (Omar, Gemini, 23 Dec 2026); food guide page 28 header
+- `refs/salt_villain_master.jpg`: the salt villain (clay glass salt shaker, black cape with red lining, night kitchen, big shadow; Omar, Gemini, 23 Dec 2026); salt vs sodium video + carousel
