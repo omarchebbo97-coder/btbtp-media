@@ -507,6 +507,18 @@
    "time": "12:35",
    "id": "film4_after",
    "file": "stories/tt_pairs/2027-01-27_film4_2after.jpg"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "12:00",
+   "id": "salt1_before",
+   "file": "stories/tt_pairs/2027-01-30_salt1_1before.jpg"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "12:35",
+   "id": "salt1_after",
+   "file": "stories/tt_pairs/2027-01-30_salt1_2after.jpg"
   }
  ]
 }
