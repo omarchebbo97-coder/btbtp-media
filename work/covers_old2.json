@@ -1,0 +1,22 @@
+[
+ {
+  "id": "AI01",
+  "src": "scenes/e8_happy.png",
+  "headline": "المثانة|رجعت كبرت"
+ },
+ {
+  "id": "AI02",
+  "src": "refs/aunties_master.png",
+  "headline": "وين راحوا|الكلاوي القديمة؟"
+ },
+ {
+  "id": "YA1",
+  "src": "scenes/ai03_jug.jpg",
+  "headline": "قدّيش لازم|تشرب مي؟"
+ },
+ {
+  "id": "ON1",
+  "src": "scenes/ai09_paper.jpg",
+  "headline": "قدّيش بتنطر|كلوة هون؟"
+ }
+]
