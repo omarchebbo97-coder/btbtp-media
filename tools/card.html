@@ -24,5 +24,5 @@ const TOP=AF?(s.top_tt||300):Math.round(H*0.06); // top_tt: TikTok safe zone (13
 document.getElementById('root').innerHTML=`<div class="s" style="width:${W}px;height:${H}px;background-image:url(${s.photo});background-position:center ${s.pos||'70%'}">
 ${(AF?s.eyebrow_ar:s.eyebrow)?`<div class="lab" style="${AF?'right:150px;font-family:Readex Pro,sans-serif;letter-spacing:0;':'left:72px;'}top:${TOP-50}px">${esc(AF?s.eyebrow_ar:s.eyebrow)}</div>`:''}
 <div class="panel" style="top:${TOP}px;${AF?'right:150px;':''}${(AF?s.minh_tt:s.minh_ig)?'min-height:'+(AF?s.minh_tt:s.minh_ig)+'px;justify-content:center;':''}">${main}${sec}</div>
-<div class="lab" style="right:${AF?160:60}px;bottom:${AF?440:40}px;font-size:22px;letter-spacing:.05em;text-transform:none">@omar_organtransplants</div></div>`;
+<div class="lab" style="left:0;right:0;text-align:center;bottom:${AF?398:36}px;font-size:36px;letter-spacing:.03em;text-transform:none;color:rgba(255,255,255,.62);text-shadow:0 0 6px rgba(0,0,0,.38)">@omar_organtransplants</div></div>`;
 </script></body></html>
