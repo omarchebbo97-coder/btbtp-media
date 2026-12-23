@@ -174,8 +174,8 @@ def divider(n, title, text, tag):
     num[0] += 1
     P.append(f'<section class="page divp"><div class="n">{n}</div><h1>{title}</h1><p>{text}</p><div><span class="tag">{tag}</span></div>{FOOT}</section>\n')
 
-def tiles_page(title, sub, items, why_text, why_k="لماذا؟"):
-    page(title, '<div class="tiles">' + "".join(tile(*i) for i in items) + "</div>" + why(why_text, why_k), sub)
+def tiles_page(title, sub, items, why_text, why_k="لماذا؟", quote=None):
+    page(title, '<div class="tiles">' + "".join(tile(*i) for i in items) + "</div>" + (omar(quote) if quote else "") + why(why_text, why_k), sub)
 
 def myth(title, heard, verdict_html, facts, if_text, hero=None, pos="center 50%", quote=None):
     f = "".join(f'<li><span class="i">{i}</span><span>{t}</span></li>' for i, t in facts)
@@ -251,7 +251,7 @@ tiles_page("خطر الجراثيم", "ممنوعة دائماً، وعلى لو
  ("raw_milk", "🥛", "no", "حليب غير مبستر", "ومنه حليب النوق الطازج"),
  ("soft_cheese", "🧀", "no", "أجبان غير مبسترة", "وأجبان العفن: بري، روكفور"),
  ("sprouts", "🌱", "no", "براعم نيّة", "وسلطات البوفيه"),
-], "أدوية منع الرفض تُضعف المناعة. جرثومة يتحمّلها غيرك قد تدخلك المستشفى.")
+], "أدوية منع الرفض تُضعف المناعة. جرثومة يتحمّلها غيرك قد تدخلك المستشفى.", quote="السوشي شطبتو من صحني بعد الزراعة.")
 
 # ---------- 6 tiles: processed ----------
 tiles_page("اللحوم المصنّعة", "من أوضح الممنوعات على ورقتي.", [
