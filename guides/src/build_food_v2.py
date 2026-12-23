@@ -216,7 +216,7 @@ page("اقرأ هذا أولاً",
  + badge("yes") + badge("no") + badge("less") + badge("ask") + '</div>'
  + why("لا تغيّر أكلك أو دواءك وحدك بسبب هذا الدليل. خذه معك إلى موعدك القادم.", "مهم"),
  sub="كتبته كمريض، لا كطبيب. جمعت فيه ما تعلّمته وما تقوله مراكز زراعة معروفة.",
- hero="food_newkidney_master.jpg", pos="center 28%;height:2.2in")
+ hero="food_newkidney_master.jpg", pos="center 43%;height:2.2in")
 
 # ---------- 3 why different answers ----------
 page("لماذا سمعت أجوبة مختلفة؟",
