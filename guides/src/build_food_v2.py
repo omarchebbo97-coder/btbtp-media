@@ -211,11 +211,12 @@ page("اقرأ هذا أولاً",
  '<div><div class="e">👩‍⚕️</div><div class="t">مَن تسأل؟</div><div class="s">طبيب الزراعة وأخصائي التغذية في مركزك.</div></div>'
  '<div><div class="e">💊</div><div class="t">والصيدلي</div><div class="s">قبل أي عشبة أو مكمّل أو دواء جديد.</div></div>'
  '</div>'
- '<div class="legend" style="margin-top:16px"><span class="sub" style="margin:0 0 0 4px">كيف تقرأ الدليل:</span>'
+ + omar("بعد الزراعة: اللحم والسمك والبيض دايماً مستويين منيح، ولا جريب فروت. الرمّان بيختلف حسب مركزك، فاسأل فريقك الطبي. وملح وسكر أقل، وبلا أكل مصنّع.")
+ + '<div class="legend" style="margin-top:16px"><span class="sub" style="margin:0 0 0 4px">كيف تقرأ الدليل:</span>'
  + badge("yes") + badge("no") + badge("less") + badge("ask") + '</div>'
  + why("لا تغيّر أكلك أو دواءك وحدك بسبب هذا الدليل. خذه معك إلى موعدك القادم.", "مهم"),
  sub="كتبته كمريض، لا كطبيب. جمعت فيه ما تعلّمته وما تقوله مراكز زراعة معروفة.",
- hero="food_newkidney_master.jpg", pos="center 45%")
+ hero="food_newkidney_master.jpg", pos="center 28%;height:2.2in")
 
 # ---------- 3 why different answers ----------
 page("لماذا سمعت أجوبة مختلفة؟",
