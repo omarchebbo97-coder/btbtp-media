@@ -442,7 +442,7 @@ page("الماء: كم؟",
  + omar("المي عندي: ٥ ليتر باليوم بالأول، بعدين ٤، وهلّق ٣. هيدي كميتي أنا، مش كميتك.")
  + '<div class="vs"><div><div class="v">👤</div><div class="l">كميتك تختلف: حسب توازن السوائل والصوديوم بدمك وفحوصاتك</div></div>'
  '<div><div class="v">⚠️</div><div class="l">الكثير جداً قد يخفض الصوديوم</div></div></div>',
- hero="food_e8_happy.jpg", pos="center 50%")
+ hero="food_water_jug.jpg", pos="center 60%")
 
 # ---------- sample week ----------
 W = [
