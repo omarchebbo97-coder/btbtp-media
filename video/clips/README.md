@@ -42,3 +42,4 @@ video/S1_AI38_the_tank.mp4, video/S1_AI39_holiday_dinner.mp4, video/S1_AI40_two_
 - `salt3_c1_jealous.mp4` (Veo lite, 23 Dec 2026, 4 s, 9:16 720x1280): salt complains and points, the lemon waves (1.5 to 3 s), the garlic blinks shyly
 - `ai55_c1_goodbye.mp4` (Gemini by Omar, 25 Dec 2026, 10 s, 9:16 720x1280): aunties wave goodbye (0 to 3 s), new kidney shocked (3 to 5 s), Souad calms him (5 to 8 s), he relaxes
 - `ai55_c2_promise.mp4` (Gemini by Omar, 25 Dec 2026, 10 s, 9:16 720x1280): new kidney under the golden 2027 (number at the top, y 215 to 545 of 1920): relief (0 to 2 s), promise (2 to 4), cheeky look (4 to 6.5), asks the viewer (7 to 8.5), smiles
+- `ai55_c3_offended.mp4` (Gemini by Omar, 25 Dec 2026, 10 s, 9:16 720x1280): Wadad offended (0 to 2.5 s), Souad points at her and talks (3 to 5), Wadad shocked, Souad smiles at the viewer (5.5 to 8)
