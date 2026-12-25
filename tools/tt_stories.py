@@ -22,7 +22,8 @@ V=[
 ('salt2','2027-02-02',S+'salt2_p2_fridge.jpg',S+'salt2_p1_bread.jpg','مين ساكن بالبرّاد؟','نزل الفيديو: الملح وصل قبلك.'),
 ('salt3','2027-02-03',S+'salt3_p2_suitcase.jpg',S+'salt3_p1_jealous.jpg','لوين رايح بالشنطة؟','نزل الفيديو: مين قاعد محلّي؟'),
 ('baby','2027-02-06',S+'ai54_p1_sneak.jpg',S+'ai54_p2_chase.jpg','شو عم توشوشو؟','نزل الفيديو: العريس هرب.'),
-('promise','2027-01-01',S+'ai55_p1_goodbye.jpg',S+'gemini_kidney_promise_orig.jpg','باي باي لمين؟','نزل الفيديو: وعد الكلوة.')]
+('promise','2027-01-01',S+'ai55_p1_goodbye.jpg',S+'gemini_kidney_promise_orig.jpg','باي باي لمين؟','نزل الفيديو: وعد الكلوة.'),
+('sheep','2027-01-08',S+'ai56_p1_sheep.jpg',S+'ai56_p3_secret.jpg','مين عم يدقّ دربكّة هون؟','نزل الفيديو: خروف الدبكة.')]
 if __name__=='__main__':
     out='../stories/tt_pairs';os.makedirs(out,exist_ok=True);only=sys.argv[1:]
     for n,d,p1,p2,a,b in V:
