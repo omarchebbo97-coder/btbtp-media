@@ -567,6 +567,18 @@
    "time": "12:35",
    "id": "promise_after",
    "file": "stories/tt_pairs/2027-01-01_promise_2after.jpg"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "12:00",
+   "id": "sheep_before",
+   "file": "stories/tt_pairs/2027-01-08_sheep_1before.jpg"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "12:35",
+   "id": "sheep_after",
+   "file": "stories/tt_pairs/2027-01-08_sheep_2after.jpg"
   }
  ]
 }
