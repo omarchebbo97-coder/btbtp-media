@@ -7,7 +7,7 @@ sys.path.insert(0,R+'tools');import villain_sound as V
 def wav(p): _,x=wavfile.read(p);x=x.astype(float)/32768;return x if x.ndim==2 else np.stack([x,x],1)
 vo={}
 for i in range(1,10):
-    tr='silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.04';subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',R+f'work/audio/ai56_l0{i}.mp3','-af',f'{tr},areverse,{tr},areverse','-ar','44100','-ac','2',f'{W}v{i}.wav'],check=True);vo[i]=wav(f'{W}v{i}.wav')
+    tr='silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.04';subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',R+f'work/audio/ai56_l0{i}'+('_v2' if i==4 else '')+'.mp3','-af',f'{tr},areverse,{tr},areverse','-ar','44100','-ac','2',f'{W}v{i}.wav'],check=True);vo[i]=wav(f'{W}v{i}.wav')
 D={i:len(vo[i])/SR for i in vo}
 vs={1:.12};vs[2]=vs[1]+D[1]+.18;vs[3]=vs[2]+D[2]+.14;vs[4]=vs[3]+D[3]+.16;S2=vs[4]+D[4]+.15
 vs[5]=S2+.15;vs[6]=vs[5]+D[5]+.12;vs[7]=vs[6]+D[6]+.15;S3=vs[7]+D[7]+.2
@@ -16,7 +16,7 @@ x=np.abs(vo[9]).max(1);env=np.array([x[k:k+441].max() for k in range(0,len(x)-44
 P5=vs[5]+D[5]*.5;P7=vs[7]+D[7]*.43
 RED,GLD,GRN,BLU='rgba(110,18,38,.94)','rgba(176,128,30,.95)','rgba(72,108,48,.95)','rgba(61,88,108,.96)'
 cap=[('في خروف عم يرقص دبكة!',"There's a sheep dancing dabke!",GLD,vs[1],vs[2]-.05),('وينو؟ ما في شي!',"Where? There's nothing there!",RED,vs[2],vs[3]-.05),
-('هونيك! وحامل دربكّة!',"Over there! And he's got a drum!",GLD,vs[3],vs[4]-.05),('يا ويلي… الكلوة الجديدة جنّت!','Oh dear… the new kidney has lost it!',GRN,vs[4],S2),
+('هونيك! وحامل دربكّة!',"Over there! And he's got a drum!",GLD,vs[3],vs[4]-.05),('يا ويلي… الكلوة الجديدة ضربت فيوزاتها!','Oh dear… the new kidney blew a fuse!',GRN,vs[4],S2),
 ('مش جنون، هيدي هلوسة.',"It's not madness, it's a hallucination.",BLU,vs[5],P5),('أوقات بتصير بسبب الدوا.','Sometimes the medicine causes it.',BLU,P5,vs[6]-.04),
 ('بس نادرة، وبتصير مع قلال كتير.',"But it's rare. It happens to very few people.",BLU,vs[6],vs[7]-.04),
 ('ما توقّف الدوا لحالك،',"Don't stop your medicine on your own.",BLU,vs[7],P7),('خبّر فريقك الطبي دغري.','Tell your medical team right away.',BLU,P7,S3),
@@ -95,7 +95,7 @@ def zoom(f,z,cx,cy):
     if z<1.002: return f.copy()
     w,h=1080/z,1920/z;x=min(max(cx-w/2,0),1080-w);y=min(max(cy-h/2,0),1920-h);return cv2.warpAffine(f,np.float32([[z,0,-x*z],[0,z,-y*z]]),(1080,1920),flags=cv2.INTER_LINEAR)
 sp2=min(1.,9.9/(S3-S2))
-s1=clip('ai56_c1_sheep.mp4',.25);s2=clip('ai56_c2_doctor.mp4',0,sp2);s3=clip('ai56_c3_secret.mp4',.1)
+s1=clip('ai56_c1_sheep.mp4',.25,min(1.,9.65/S2));s2=clip('ai56_c2_doctor.mp4',0,sp2);s3=clip('ai56_c3_secret.mp4',.1)
 O=R+'video/S1_AI56_the_sheep.mp4'
 en=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r',str(F),'-i','pipe:0','-i',W+'a.wav','-map','0:v','-map','1:a','-vf','scale=out_color_matrix=bt709:out_range=tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',O],stdin=subprocess.PIPE)
 print('length',round(T,1),{i:round(v,2) for i,v in vs.items()},dict(S2=round(S2,2),S3=round(S3,2),SEC=round(SEC,2),E0=round(E0,2),sp2=round(sp2,3),clip3=round(T-S3,2)),{i:round(d,2) for i,d in D.items()})
