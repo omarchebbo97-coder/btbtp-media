@@ -40,3 +40,4 @@ video/S1_AI38_the_tank.mp4, video/S1_AI39_holiday_dinner.mp4, video/S1_AI40_two_
 - `salt_c3_cape_off.mp4` (Gemini, Omar, 23 Dec 2026, 10 s, 9:16 720x1280): villain look with a laughing face in his shadow 0-1.5 s, sigh 1.5-2.5 s, pulls off the cape while night turns to morning 2.5-3.5 s, then shy and friendly, hand on chest and a pinch of salt on his palm from about 5 s. Clean change, one character. Salt video part 1, line 6.
 - `salt2_c1_bread.mp4` (Veo lite, 23 Dec 2026, 4 s, 9:16 720x1280): salt villain laughing inside the bread, his shadow moves with him
 - `salt3_c1_jealous.mp4` (Veo lite, 23 Dec 2026, 4 s, 9:16 720x1280): salt complains and points, the lemon waves (1.5 to 3 s), the garlic blinks shyly
+- `ai55_c1_goodbye.mp4` (Gemini by Omar, 25 Dec 2026, 10 s, 9:16 720x1280): aunties wave goodbye (0 to 3 s), new kidney shocked (3 to 5 s), Souad calms him (5 to 8 s), he relaxes
