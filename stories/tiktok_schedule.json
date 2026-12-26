@@ -591,6 +591,18 @@
    "time": "12:35",
    "id": "court_after",
    "file": "stories/tt_pairs/2027-01-15_court_2after.jpg"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "12:00",
+   "id": "toilet_before",
+   "file": "stories/tt_pairs/2027-01-22_toilet_1before.jpg"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "12:35",
+   "id": "toilet_after",
+   "file": "stories/tt_pairs/2027-01-22_toilet_2after.jpg"
   }
  ]
 }
