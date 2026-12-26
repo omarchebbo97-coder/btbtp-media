@@ -353,7 +353,8 @@ tiles_page("على ورقتي: مسموح", "ما سمحت به ورقة مست�
 # ---------- div2 ----------
 divider("٢", "الأكل والدواء", "بعض الأطعمة والأعشاب تغيّر تركيز الدواء في الدم: تركيز أعلى قد يسبب سمّية، وأقل قد يرفع خطر الرفض.", "طول ما تأخذ الدواء",
  '<div class="medbox"><h2>قبل الأكل أو بعده؟</h2><div class="two"><div><b>ساعة</b>قبل الأكل</div><div><b>ساعتان</b>بعد الأكل</div></div>'
- '<p>هذه قاعدة شائعة، وقد تختلف حسب نوع دوائك ومركزك. الأهم: الطريقة نفسها والوقت نفسه كل يوم.</p>'
+ '<p><b style="color:#e8c269">لماذا نُبعد الأكل عن الدواء؟</b> الأكل، وخصوصاً الدسم، قد يقلّل امتصاص الدواء، فيخفّ مفعوله.</p>'
+ '<p>هذه قاعدة شائعة، وقد تختلف حسب نوع دوائك ومركزك. الأهم: الطريقة نفسها والوقت نفسه كل يوم. لا تغيّرها قبل أن تسأل فريقك الطبي.</p>'
  '<p>تقيّأت أو عندك إسهال؟ اتصل بفريقك الطبي، فقد يتغيّر مستوى الدواء.</p></div>')
 
 # ---------- 9 tiles: fruits vs meds ----------
@@ -528,7 +529,7 @@ src = [
  ("FDA / USDA", "Food Safety for Transplant Recipients · Cleaning fruits and vegetables", "الأطعمة النيّة، حرارة الطبخ، غسل الخضار بالماء الجاري"),
  ("Nutrients 2023 · Asian J Surg 2023", "Creatine and kidney function · Vitamin C oxalate nephropathy after transplant", "الكرياتين وفيتامين C"),
  ("NHS Glasgow · Guy's and St Thomas' (UK)", "Diet after kidney transplant", "مدة تجنّب الأطعمة الأكثر جراثيم، الفوسفور، الكحول"),
- ("Cleveland Clinic (USA) · LHSC (Canada)", "Tacrolimus: patient information", "الدواء مع الأكل، التقيّؤ والإسهال"),
+ ("FDA · Cleveland Clinic (USA) · LHSC (Canada)", "Prograf label · Tacrolimus: patient information", "الدواء مع الأكل، الأكل الدسم، التقيّؤ والإسهال"),
  ("Kidney Care UK", "Vitamins and supplements with CKD or a kidney transplant", "الأعشاب والمكمّلات"),
  ("Alberta Health Services · Queensland Health · UHN Toronto", "Eating well after a kidney transplant", "البروتين، البقوليات، الماء، المغنيزيوم"),
  ("Frontiers in Medicine 2018 · IJMS 2025", "Post-transplant electrolyte disorders · Hypomagnesemia in KTR", "البوتاسيوم، المغنيزيوم، الفوسفور"),
