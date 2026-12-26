@@ -55,6 +55,17 @@ p{{font-size:13.6px;line-height:1.75}}
 .vs .v{{font-size:30px;font-weight:600;color:var(--gold)}}
 .vs .l{{font-size:12px;color:var(--mute);line-height:1.5}}
 
+/* one-page summary */
+.sum{{display:flex;gap:12px;background:#fff;border-radius:16px;padding:14px 16px;margin:11px 0;border-right:7px solid var(--c)}}
+.sum .b{{margin-bottom:5px}} .sum p{{font-size:16px;line-height:1.8}}
+/* medicine and food box on the divider */
+.medbox{{background:rgba(255,255,255,.09);border-radius:16px;padding:15px 16px;margin-top:24px}}
+.medbox h2{{color:#e8c269;font-size:18px;font-weight:600;margin-bottom:8px}}
+.medbox .two{{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:9px}}
+.medbox .two div{{background:#fff;border-radius:12px;padding:9px;text-align:center;color:var(--navy);font-size:13px;line-height:1.5}}
+.medbox .two b{{display:block;font-size:19px;font-weight:600;color:var(--gold)}}
+.medbox p{{font-size:13.4px;line-height:1.7;margin-top:5px}}
+
 /* myth */
 .heard{{background:#fff;border-radius:18px;padding:14px 16px;position:relative;margin-bottom:12px}}
 .heard .k{{font-size:11.5px;color:var(--gold);font-weight:600}}
@@ -163,16 +174,16 @@ def why(text, k="لماذا؟"): return f'<div class="why"><span class="k">{k}</
 def omar(t): return f'<div class="omar"><p>«{t}»</p><div class="who">عمر</div></div>'
 
 P = []
-num = [0]
+num = [1]  # printed number = PDF page number (cover is 1)
 def page(title, body, sub="", hero=None, pos="center 50%"):
     num[0] += 1
     h = f'<div class="hero" style="background-image:url(img/{hero});background-position:{pos}"></div>' if hero else ""
     s = f'<p class="sub">{sub}</p>' if sub else ""
     P.append(f'<section class="page">{h}<div class="num">{n2(num[0])}</div><h1>{title}</h1>{s}{body}{FOOT}</section>\n')
 
-def divider(n, title, text, tag):
+def divider(n, title, text, tag, extra=""):
     num[0] += 1
-    P.append(f'<section class="page divp"><div class="n">{n}</div><h1>{title}</h1><p>{text}</p><div><span class="tag">{tag}</span></div>{FOOT}</section>\n')
+    P.append(f'<section class="page divp"><div class="n">{n}</div><h1>{title}</h1><p>{text}</p><div><span class="tag">{tag}</span></div>{extra}{FOOT}</section>\n')
 
 def tiles_page(title, sub, items, why_text, why_k="لماذا؟", quote=None):
     page(title, '<div class="tiles">' + "".join(tile(*i) for i in items) + "</div>" + (omar(quote) if quote else "") + why(why_text, why_k), sub)
@@ -229,6 +240,29 @@ page("لماذا سمعت أجوبة مختلفة؟",
  '</div>'
  + why("لهذا قد يكون كل واحد منهم على حق، بالنسبة لمريضه هو.", "الخلاصة"),
  hero="food_world_sources.jpg", pos="center 45%")
+
+# ---------- 4 every patient, every goal (Omar, 26 Dec 2026) ----------
+page("كل مريض مختلف، وكل هدف مختلف",
+ '<ul class="facts">'
+ '<li><span class="i">⚖️</span><span><b>الوزن:</b> زيادته، أو إنقاصه، أو الحفاظ عليه.</span></li>'
+ '<li><span class="i">💪</span><span><b>العضلات والبروتين:</b> تتمرّن وتريد بناء عضلاتك؟ قد تحتاج بروتيناً أكثر، والكمية يحدّدها أخصائي التغذية.</span></li>'
+ '<li><span class="i">🍬</span><span><b>السكر أو الضغط:</b> مرتفع عندك؟</span></li>'
+ '<li><span class="i">🩸</span><span><b>الدهون:</b> ارتفع الكوليسترول أو الدهون الثلاثية بعد الزراعة؟</span></li>'
+ '<li><span class="i">📋</span><span><b>مشكلة صحية من قبل الزراعة</b> وما زالت معك؟</span></li>'
+ '</ul>'
+ + why("ما هدفي الغذائي الآن، وكم بروتين أحتاج؟", "اسأل في موعدك"),
+ sub="هذا الدليل ليس خطة وجبات لك. هدفك الغذائي تحدّده مع فريقك الطبي وأخصائي التغذية. فما هدفك أنت؟",
+ hero="food_three_kidneys.jpg", pos="center 50%")
+
+# ---------- 5 one-page summary ----------
+def summ(v, c, t): return f'<div class="sum" style="--c:var(--{c})"><div>{badge(v)}<p>{t}</p></div></div>'
+page("الدليل بصفحة واحدة",
+ summ("yes", "green", "ماء<br>لحم ودجاج وسمك وبيض مطبوخة كاملاً<br>لبن ولبنة مبسترة، وخضار مطبوخة")
+ + summ("no", "red", "لحم أو سمك أو بيض نيّ<br>حليب وأجبان غير مبسترة<br>مرتديلا وسجق ولحوم مدخّنة<br>جريب فروت وبوملي ونارنج")
+ + summ("less", "amber", "الملح والسكر والكولا<br>الأجبان المالحة واللحمة الحمرا")
+ + summ("ask", "navy", "متى أعود إلى الخضار والفاكهة النيّة؟<br>كم ماء أشرب؟<br>الرمّان والمكسّرات والأعشاب والمكمّلات والكحول")
+ + why("متى تأكل ومتى تأخذ دواءك، وأي تقيّؤ أو إسهال: اسأل فريقك الطبي.", "والدواء"),
+ sub="صوّر هذه الصفحة واحتفظ بها. التفاصيل والأسباب في الصفحات التالية.")
 
 # ---------- div1 ----------
 divider("١", "أول فترة بعد الزراعة: الوقاية من العدوى", "مناعتك أضعف بسبب أدوية منع الرفض. الأكل النيّ من لحم وسمك وبيض ممنوع دائماً، والخضار والفاكهة النيّة ممنوعة في الفترة الأولى فقط.", "دائم ومؤقت")
@@ -299,8 +333,8 @@ page("المطبخ بأربعة أرقام",
 # ---------- from my paper: surprising no ----------
 tiles_page("على ورقتي: ممنوع، لكن…", "ورقتي منعتها. أخصائية التغذية: العبرة بالنظافة والبسترة وطريقة التحضير.", [
  ("zaatar", "🌿", "ask", "زعتر", "مش ممنوع عموماً: المحضّر والمغلّف بنظافة مقبول"),
- ("nuts", "🥜", "no", "مكسّرات", "وأي خبز أو حلو فيه مكسّرات"),
- ("dried_fruit", "🍇", "no", "فاكهة مجفّفة", "وخبز أو كورنفليكس فيه فاكهة مجفّفة"),
+ ("nuts", "🥜", "ask", "مكسّرات", "وأي خبز أو حلو فيه مكسّرات"),
+ ("dried_fruit", "🍇", "ask", "فاكهة مجفّفة", "وخبز أو كورنفليكس فيه فاكهة مجفّفة"),
  ("herb_cheese", "🧀", "ask", "شنكليش وأجبان بأعشاب", "مبستر؟ كيف حُضّر؟ نظيف؟"),
  ("whipped_cream", "🍰", "no", "كريما مخفوقة", "وحلو بالكريما: إكلير، ميل فوي"),
  ("loose_icecream", "🍦", "ask", "بوظة غير مغلّفة", "مبسترة؟ محفوظة باردة ونظيفة؟"),
@@ -314,10 +348,13 @@ tiles_page("على ورقتي: مسموح", "ما سمحت به ورقة مست�
  ("packed_icecream", "🍨", "yes", "بوظة مغلّفة", "من حليب مبستر"),
  ("hot_drinks", "☕", "yes", "شاي، قهوة، يانسون، كاكاو", "بماء مغلي. والشوربة الطازجة"),
  ("boiled_ice", "🧊", "yes", "ثلج من ماء مغلي", "والماء معدني أو مكرّر"),
-], "رز وبطاطا ومعكرونة مطبوخة جيداً وطازجة. والمناقيش السخنة والكرواسان المغلّف بكميات قليلة. وعصير طازج من فاكهة مغسولة جيداً.", "وكمان")
+], "رز وبطاطا ومعكرونة مطبوخة جيداً وطازجة. والمناقيش السخنة والكرواسان المغلّف بكميات قليلة. والعصير الطازج مسموح على ورقتي، لكن مراكز أخرى تمنع غير المبستر: اسأل فريقك الطبي.", "وكمان")
 
 # ---------- div2 ----------
-divider("٢", "الأكل والدواء", "بعض الأطعمة والأعشاب تغيّر تركيز الدواء في الدم: تركيز أعلى قد يسبب سمّية، وأقل قد يرفع خطر الرفض.", "طول ما تأخذ الدواء")
+divider("٢", "الأكل والدواء", "بعض الأطعمة والأعشاب تغيّر تركيز الدواء في الدم: تركيز أعلى قد يسبب سمّية، وأقل قد يرفع خطر الرفض.", "طول ما تأخذ الدواء",
+ '<div class="medbox"><h2>قبل الأكل أو بعده؟</h2><div class="two"><div><b>ساعة</b>قبل الأكل</div><div><b>ساعتان</b>بعد الأكل</div></div>'
+ '<p>هذه قاعدة شائعة، وقد تختلف حسب نوع دوائك ومركزك. الأهم: الطريقة نفسها والوقت نفسه كل يوم.</p>'
+ '<p>تقيّأت أو عندك إسهال؟ اتصل بفريقك الطبي، فقد يتغيّر مستوى الدواء.</p></div>')
 
 # ---------- 9 tiles: fruits vs meds ----------
 tiles_page("فواكه تلعب بمستوى دواك", "خصوصاً مع التاكروليموس (بروغراف) والسيكلوسبورين.", [
@@ -347,7 +384,7 @@ myth("الرمّان أم الجريب فروت؟", "الدكتور قال بس 
 ], "تأخذ تاكروليموس أو سيكلوسبورين.", quote="العصير الوحيد الممنوع عليّ: الجريب فروت. وبتجنّب الرمّان كمان.")
 
 # ---------- 10 tiles: herbs ----------
-tiles_page("أعشاب وزهورات: «طبيعي» ليس يعني آمن", "", [
+tiles_page("أعشاب وزهورات: «طبيعي» لا يعني آمن", "", [
  ("st_johns_wort", "🌼", "no", "عشبة القديس يوحنا", "تخفّض الدواء، وحالات رفض"),
  ("echinacea", "🌸", "no", "إشنسا", "تنشّط المناعة"),
  ("ginseng", "🫚", "no", "جنسنغ", ""),
@@ -429,9 +466,9 @@ tiles_page("المشروبات الغازية والمعلّبة", "على ور�
 # ---------- 17 alcohol ----------
 page("الكحول: نعم أو لا؟",
  '<div class="cols">'
- '<div><div class="e">🫀</div><div class="t">زراعة كبد</div>' + badge("no") + '<div class="s">عادةً لا، خصوصاً إذا كان المرض مرتبطاً بالكحول.</div></div>'
- '<div><div class="e">🫘</div><div class="t">زراعة كلية</div>' + badge("ask") + '<div class="s">بعض المراكز تسمح بكمية قليلة بعد موافقتها، وغيرها لا.</div></div>'
- '<div><div class="e">📄</div><div class="t">ورقتي أنا</div>' + badge("no") + '<div class="s">«مشروبات روحية» على لائحة الممنوع.</div></div>'
+ '<div><div class="e" style="height:62px;line-height:0"><img src="img/liver_small.png" style="height:60px"></div><div class="t">زراعة كبد</div>' + badge("no") + '<div class="s">عادةً لا، خصوصاً إذا كان المرض مرتبطاً بالكحول.</div></div>'
+ '<div><div class="e" style="height:62px;line-height:0"><img src="img/newkidney_small.png" style="height:60px"></div><div class="t">زراعة كلية</div>' + badge("ask") + '<div class="s">بعض المراكز تسمح بكمية قليلة بعد موافقتها، وغيرها لا.</div></div>'
+ '<div><div class="e" style="height:62px;line-height:62px">📄</div><div class="t">ورقتي أنا</div>' + badge("no") + '<div class="s">«مشروبات روحية» على لائحة الممنوع.</div></div>'
  '</div>'
  + why("الكحول يضيف سعرات ووزناً ويرفع الضغط. لا تقرّر وحدك، ولا تخجل من السؤال.", "لماذا؟"),
  sub="السؤال الذي يخجل كثيرون من طرحه. الجواب يختلف حسب العضو والمركز.",
@@ -439,7 +476,7 @@ page("الكحول: نعم أو لا؟",
 
 # ---------- 18 water ----------
 page("الماء: كم؟",
- '<div class="big"><div class="v">٥ ← ٤ ← ٣</div><div class="l">ليتر يومياً: تجربتي الشخصية فقط</div></div>'
+ '<div class="big"><div class="v" style="font-size:42px">كميتك غير كميتي</div><div class="l">فريقك الطبي يحدّد كم تشرب</div></div>'
  + omar("المي عندي: ٥ ليتر باليوم بالأول، بعدين ٤، وهلّق ٣. هيدي كميتي أنا، مش كميتك.")
  + '<div class="vs"><div><div class="v">👤</div><div class="l">كميتك تختلف: حسب توازن السوائل والصوديوم بدمك وفحوصاتك</div></div>'
  '<div><div class="v">⚠️</div><div class="l">الكثير جداً قد يخفض الصوديوم</div></div></div>',
@@ -455,7 +492,7 @@ W = [
  ("الخميس", "فول مطبوخ، خبز", "كفتة بالفرن، رز، فاصوليا خضرا مطبوخة", "شوربة خضار، بيضة مسلوقة"),
  ("الجمعة", "لبنة مبسترة، خبز، خيار", "مجدّرة، سلطة مغسولة", "دجاج مسلوق، بطاطا مسلوقة"),
 ]
-page("أسبوع نموذجي: مثال، مش وصفة",
+page("أسبوع نموذجي بعد الفترة الأولى: مثال، مش وصفة",
  '<div class="daily">'
  '<div><span class="e">💧</span><b>ماء</b>الكمية حسب فريقك الطبي</div>'
  '<div><span class="e">🥗</span><b>٥ حصص</b>خضار وفاكهة يومياً</div>'
@@ -474,7 +511,7 @@ page("أسبوع نموذجي: مثال، مش وصفة",
 # ---------- 19 checklist ----------
 qs = ["متى أعود إلى الخضار والفاكهة النيّة؟", "هل الرمّان ودبس الرمّان مسموحان مع دوائي؟", "هل اللحمة الحمرا والبقوليات مسموحة لي الآن؟",
       "ما نتيجة السكر والبوتاسيوم والمغنيزيوم والفوسفور عندي؟", "كم ملح وسكر مسموح لي في اليوم؟", "كم ماء أشرب؟",
-      "هل أستطيع شرب الزهورات أو حبّة البركة؟", "الكحول: مسموح أو لا؟", "متى أستطيع الأكل في المطعم؟"]
+      "هل أستطيع شرب الزهورات أو حبّة البركة؟", "الكحول: مسموح أو لا؟", "متى أستطيع الأكل في المطعم؟", "هل أستطيع الصيام في رمضان؟", "ما هدفي الغذائي الآن، وكم بروتين أحتاج؟", "آخذ دوائي قبل الأكل أو بعده؟ وبكم ساعة؟"]
 page("خذ هذه الأسئلة إلى موعدك", '<div class="chk">' + "".join(f'<p><span class="box"></span><span>{q}</span></p>' for q in qs) + "</div>",
  sub="صوّر هذه الصفحة واسأل طبيبك أو أخصائي التغذية.")
 
@@ -491,6 +528,7 @@ src = [
  ("FDA / USDA", "Food Safety for Transplant Recipients · Cleaning fruits and vegetables", "الأطعمة النيّة، حرارة الطبخ، غسل الخضار بالماء الجاري"),
  ("Nutrients 2023 · Asian J Surg 2023", "Creatine and kidney function · Vitamin C oxalate nephropathy after transplant", "الكرياتين وفيتامين C"),
  ("NHS Glasgow · Guy's and St Thomas' (UK)", "Diet after kidney transplant", "مدة تجنّب الأطعمة الأكثر جراثيم، الفوسفور، الكحول"),
+ ("Cleveland Clinic (USA) · LHSC (Canada)", "Tacrolimus: patient information", "الدواء مع الأكل، التقيّؤ والإسهال"),
  ("Kidney Care UK", "Vitamins and supplements with CKD or a kidney transplant", "الأعشاب والمكمّلات"),
  ("Alberta Health Services · Queensland Health · UHN Toronto", "Eating well after a kidney transplant", "البروتين، البقوليات، الماء، المغنيزيوم"),
  ("Frontiers in Medicine 2018 · IJMS 2025", "Post-transplant electrolyte disorders · Hypomagnesemia in KTR", "البوتاسيوم، المغنيزيوم، الفوسفور"),
