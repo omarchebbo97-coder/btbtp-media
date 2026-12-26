@@ -19,7 +19,7 @@ def char(f,wd,x,y):
     e=Image.new('RGBA',im.size,(0,0,0,0));e.paste((255,244,232,255),(x-p,y-p),Image.fromarray(o));im.alpha_composite(e)
     e=Image.new('RGBA',im.size,(0,0,0,0));e.paste(q,(x-p,y-p));im.alpha_composite(e)
 char('refs/newkidney_cut.png',470,108,326)
-char('refs/liver_cut.png',560,985,326)
+char('refs/liver_cut.png',560,993,326)
 RX=lambda z,b=700:ImageFont.truetype(f'{R}tools/fonts/ReadexPro-Arabic-{b}.ttf',z)
 K=dict(direction='rtl',language='ar');d=ImageDraw.Draw(im);YL=(255,205,84);WH=(255,255,255)
 def words(y,parts,z):
@@ -35,5 +35,5 @@ d.text((W/2,432),'@omar_organtransplants',font=hf,fill=YL,anchor='mm')
 def label(x,y,l1,l2):
     f1,f2=RX(42),RX(28);w2=max(d.textlength(l1,font=f1,**K),d.textlength(l2,font=f2,**K))/2+24
     d.rounded_rectangle((x-w2,y-54,x+w2,y+54),20,fill=YL);d.text((x,y-17),l1,font=f1,fill=(74,12,30),anchor='mm',**K);d.text((x,y+29),l2,font=f2,fill=(74,12,30),anchor='mm',**K)
-label(296,716,'كلوة من خيّي','معي من ٢٠٢٤');label(1268,716,'كبد من غريب','معي من ٢٠٠٩')
+label(296,716,'كلوة من خيّي','معي من ٢٠٢٤');label(1296,716,'كبد من غريب','معي من ٢٠٠٩')
 im.convert('RGB').save(OUT,quality=94)
