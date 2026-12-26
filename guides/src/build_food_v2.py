@@ -371,7 +371,7 @@ tiles_page("فواكه سألتموني عنها", "من تعليقاتكم عل
  ("grapefruit_cut", "🍊", "no", "ما هو الجريب فروت؟", "يشبه برتقالة كبيرة، لبّه وردي أو أحمر وطعمه مرّ قليلاً"),
  ("citron", "🍋", "ask", "ترنج", "بعض الأطباء يمنعونه مع الجريب فروت"),
  ("amla", "🟢", "ask", "أملا", "فاكهة هندية تُباع أيضاً كمكمّل"),
- ("mango", "🥭", "ask", "منجا", "طبيب أحد المتابعين منعها"),
+ ("mango", "🥭", "ask", "منجا", "اسأل قبل أن تأكلها بكثرة"),
  ("clementine", "🍊", "less", "يوسفي وكلمنتينا", "حالة مسجّلة: أكثر من كيلو يومياً رفع مستوى الدواء"),
  ("unknown_fruit", "🔍", "ask", "فاكهة غير متأكد منها", "اسأل فريقك الطبي، مش جوجل"),
 ], "كل واحد منكم سمع لائحة مختلفة من طبيبه. الأدلّة على هذه الفواكه أقل من الجريب فروت، فالجواب عند فريقك الطبي.", "لاحظ")
@@ -534,7 +534,7 @@ src = [
  ("Frontiers in Medicine 2018 · IJMS 2025", "Post-transplant electrolyte disorders · Hypomagnesemia in KTR", "البوتاسيوم، المغنيزيوم، الفوسفور"),
  ("Epidemiology 2007", "Carbonated beverages and chronic kidney disease", "الكولا والكلى"),
  ("Pharmaceutics 2022 (PMC9611668) · BioMed Res Int 2013", "Tacrolimus–food interactions · Nigella sativa and cyclosporine", "الفواكه والأعشاب مع الدواء"),
- ("Hôtel-Dieu de France, Beirut", "ورقة قسم التغذية التي أعطوني إياها بعد الزراعة", "تجربتي أنا"),
+ ("مستشفى في بيروت", "ورقة قسم التغذية التي أعطوني إياها بعد الزراعة", "تجربتي أنا"),
  ("Dietitian Yasmine Osta, LD, MSc · @wellthbyyasmine", "مراجعة الدليل، كانون الأول ٢٠٢٦", "المدد، المطاعم، الغسل، الحرارة، الأقسام، الصوديوم، الماء"),
 ]
 page("المصادر", '<div class="src">' + "".join(f'<p><b class="lat">{a}</b><br><span class="lat">{b}</span><br>{c}</p>' for a, b, c in src) + "</div>",
