@@ -131,3 +131,4 @@ Finished 23 Dec 2026 (waiting for Omar to watch, nothing scheduled): video/S1_AI
 - `scenes/salt_car1_king.jpg`: salt villain sitting like a king at the family dinner table (ElevenLabs, 23 Dec 2026, carousel SALT); `salt_car2_ig/tiktok.jpg`: caught with the can labelled SODIUM / صوديوم
 - `scenes/ai55_p1_goodbye.jpg`: Wadad and Souad on the sofa waving white handkerchiefs goodbye, the new kidney shocked next to them (ElevenLabs, 25 Dec 2026); AI55 New Year promise.
 - `refs/liver_master.jpg`: NEW CHARACTER the liver (Omar, Gemini, 26 Dec 2026): his 2009 liver, "owner of the building", calm and proud, slippers, ring of keys, NO moustache (that is dad's liver, 2006); liver transplant topics, Facebook cover
+- `refs/liver_cut.png`, `refs/newkidney_cut.png`: the liver and the new kidney without background (26 Dec 2026)
