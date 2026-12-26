@@ -132,3 +132,4 @@ Finished 23 Dec 2026 (waiting for Omar to watch, nothing scheduled): video/S1_AI
 - `scenes/ai55_p1_goodbye.jpg`: Wadad and Souad on the sofa waving white handkerchiefs goodbye, the new kidney shocked next to them (ElevenLabs, 25 Dec 2026); AI55 New Year promise.
 - `refs/liver_master.jpg`: NEW CHARACTER the liver (Omar, Gemini, 26 Dec 2026): his 2009 liver, "owner of the building", calm and proud, slippers, ring of keys, NO moustache (that is dad's liver, 2006); liver transplant topics, Facebook cover
 - `refs/liver_cut.png`, `refs/newkidney_cut.png`: the liver and the new kidney without background (26 Dec 2026)
+- `website/popup_food_guide.jpg`: website pop-up picture for the food guide (cover + 2 pages, 26 Dec 2026)
