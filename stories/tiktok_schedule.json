@@ -579,6 +579,18 @@
    "time": "12:35",
    "id": "sheep_after",
    "file": "stories/tt_pairs/2027-01-08_sheep_2after.jpg"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "12:00",
+   "id": "court_before",
+   "file": "stories/tt_pairs/2027-01-15_court_1before.jpg"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "12:35",
+   "id": "court_after",
+   "file": "stories/tt_pairs/2027-01-15_court_2after.jpg"
   }
  ]
 }
