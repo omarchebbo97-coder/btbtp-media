@@ -504,7 +504,7 @@ page("المصادر", '<div class="src">' + "".join(f'<p><b class="lat">{a}</b>
 
 # ---------- 21 back ----------
 P.append('<section class="page cover"><div class="img" style="background-image:url(img/food_end_omar_gym.jpg);background-position:center 14%;height:6.2in"></div><div class="txt">'
- '<p style="font-size:17px;font-weight:700;margin:0 0 6px">الصحة ليست طعاماً فقط، بل أسلوب حياة:<br>حرّك جسمك وابنِ عضلاتك.</p><h1 style="font-size:28px">شاركه مع من يحتاجه</h1><p>قصّتي كاملة في كتابي «<bdi dir="ltr">Beyond The Body, Beyond The Pain</bdi>»</p></div>'
+ '<p style="font-size:17px;font-weight:700;margin:0 0 6px">الصحة ليست طعاماً فقط، بل أسلوب حياة:<br>حرّك جسمك وابنِ عضلاتك.</p><h1 style="font-size:28px">شاركه مع من يحتاجه</h1><p>عندك سؤال عن الأكل بعد الزراعة؟<br>اكتبه لي على إنستغرام.</p></div>'
  '<div class="handles"><div class="r"><span>من عمر</span>' + handle(["ig","tt","yt"], "omar_organtransplants", 15, "#e8c269") + '</div>'
  '<div class="r"><span>راجعته أخصائية التغذية ياسمين الأسطة</span>' + handle(["ig"], "wellthbyyasmine", 15, "#e8c269") + '</div></div></section>\n')
 
