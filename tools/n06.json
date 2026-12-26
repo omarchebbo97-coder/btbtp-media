@@ -38,16 +38,6 @@
    "ar": "خرج المتبرّعان من المستشفى في اليوم الثالث. ولم تُسجَّل أي مضاعفات."
   },
   {
-   "type": "hook",
-   "photo": "../scenes/n06_liver_staples.jpg",
-   "pos": "72%",
-   "eyebrow": "My liver transplant",
-   "eyebrow_ar": "زراعة كبدي أنا",
-   "en": "Me? A row of staples and 15 days in hospital.",
-   "ar": "وأنا؟ صفّ من الدبابيس الطبية و١٥ يوماً في المستشفى.",
-   "pos_ig": "55%"
-  },
-  {
    "type": "cta",
    "ground": "sand",
    "en": "Would you let a robot operate on you?",
