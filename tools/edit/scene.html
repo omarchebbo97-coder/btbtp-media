@@ -1,0 +1,49 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:R;font-weight:300;src:url(../node_modules/@fontsource/readex-pro/files/readex-pro-arabic-300-normal.woff2);unicode-range:U+0600-06FF}
+@font-face{font-family:R;font-weight:700;src:url(../node_modules/@fontsource/readex-pro/files/readex-pro-arabic-700-normal.woff2);unicode-range:U+0600-06FF}
+@font-face{font-family:R;font-weight:300;src:url(../node_modules/@fontsource/readex-pro/files/readex-pro-latin-300-normal.woff2);unicode-range:U+0000-00FF}
+@font-face{font-family:R;font-weight:700;src:url(../node_modules/@fontsource/readex-pro/files/readex-pro-latin-700-normal.woff2);unicode-range:U+0000-00FF}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#141c28;font-family:R}
+#st,.sc,.bg{position:absolute;inset:0;overflow:hidden}.sc{will-change:transform}
+.paper{background:radial-gradient(circle at 50% 40%,#f8f3e8,#e9dfca);color:#1c2838}.dark{background:radial-gradient(circle at 50% 45%,#26344a,#0d131c 75%);color:#fff}.gold{background:#E8C064;color:#1c2838}
+.ln{position:absolute;left:0;right:0;text-align:center;direction:rtl;white-space:nowrap;line-height:1.3}
+.w{display:inline-block;margin:0 .13em}.l{font-weight:300}.b{font-weight:700}
+.gh{position:absolute;left:-200px;right:-200px;text-align:center;direction:rtl;font-weight:700;white-space:nowrap;filter:blur(14px);opacity:.09}
+.disc{position:absolute;border-radius:50%}img{position:absolute;display:block}
+.hd{position:absolute;top:262px;left:90px;right:90px;border-bottom:2px solid currentColor;padding-bottom:14px;font-size:26px;display:flex;justify-content:space-between;direction:rtl;opacity:.75}
+.pill{position:absolute;background:#fff;color:#1c2838;border-radius:26px;box-shadow:0 18px 50px #0003;text-align:center;direction:rtl}
+.st{position:absolute;height:16px;background:#C8553D;border-radius:8px;transform-origin:right}
+#wm{position:absolute;left:64px;top:1470px;font:600 34px 'Source Sans 3',sans-serif;color:#fff;opacity:.42;text-shadow:0 0 6px #0006}
+</style><div id=st></div><div id=wm>@omar_organtransplants</div>
+<svg width=0 height=0><filter id=mb x=-10% y=-30% width=120% height=160%><feGaussianBlur id=mbg stdDeviation="0 0"/></filter></svg>
+<script>
+const E=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3),el=(p,c,s,h)=>{const e=document.createElement('div');if(c)e.className=c;Object.assign(e.style,s||{});if(h!=null)e.textContent=h;p.append(e);return e},P=v=>v+'px';let plan;
+async function im(p,src,s){const i=new Image;i.src=src;await i.decode();Object.assign(i.style,s);p.append(i);return i}
+window.init=p=>{plan=p};
+// one scene: media layers in order, then ghost word, lines of timed words, strike
+async function draw(root,s,t){const u=t-s.a,d=s.b-s.a;const S=el(root,'sc '+s.bg);
+ if(s.head){const h=el(S,'hd');el(h,'',{},s.head[0]);el(h,'',{},s.head[1])}
+ const ghost=[...s.lines].flat(2).filter(w=>w.ghost&&t>=w.s).pop();
+ if(ghost)el(S,'gh',{top:P((s.ghostY||700)-0),fontSize:'520px',transform:`translateX(${(t-ghost.s)*-60+60}px)`},ghost.w);
+ for(const m of s.media||[]){const z=1+(m.zoom||.05)*u/d,k=E(u/(m.pop||.35));
+  if(m.t=='disc')el(S,'disc',{width:P(m.d),height:P(m.d),left:P(m.x-m.d/2),top:P(m.y-m.d/2),background:m.c,transform:`scale(${k})`});
+  if(m.t=='ring'){el(S,'disc',{width:P(m.d),height:P(m.d),left:P(m.x-m.d/2),top:P(m.y-m.d/2),padding:'5px',background:`conic-gradient(from -20deg,${m.c} ${E(u/.9)*100}%,#0000 0)`,WebkitMask:'radial-gradient(closest-side,#0000 calc(100% - 7px),#000 calc(100% - 6px))'})}
+  if(m.t=='cut'){const n=String(Math.round(t*30)).padStart(5,'0');const c=el(S,'',{position:'absolute',left:P(m.cx-(m.clip?m.clip/2:m.w/2)),top:P(m.y),width:P(m.clip||m.w),height:P(m.clip||m.w*m.ar),overflow:'hidden',borderRadius:m.clip?'50%':0,background:m.clip?m.c:'',transform:`scale(${z})`,transformOrigin:'50% 60%'});
+   await im(c,(m.dir||plan.cut)+'/'+n+'.webp',{width:P(m.w),left:P((m.clip?m.clip/2-m.w/2:0)+(m.dx||0)),top:P(m.dy||0),filter:m.f||'',WebkitMaskImage:m.mask||''})}
+  if(m.t=='frame'){el(S,'',{position:'absolute',left:P(m.x+46),top:P(m.y-46),width:P(m.w),height:P(m.h),background:m.c,transform:`translateX(${(1-k)*200}px)`});const c=el(S,'',{position:'absolute',left:P(m.x),top:P(m.y),width:P(m.w),height:P(m.h),overflow:'hidden',boxShadow:'0 30px 70px #0006',transform:`scale(${.9+.1*k})`,opacity:k});
+   await im(c,m.src,{width:P(m.iw),left:P(m.ix),top:P(m.iy),filter:m.f||'',transform:`scale(${z})`,transformOrigin:m.o||'50% 50%'})}
+  if(m.t=='full'){const g=m.colour!=null?E((t-m.colour)/.5):0;await im(S,m.src,{width:P(m.w||1080),left:P(m.x||0),top:P(m.y||0),filter:m.colour!=null?`grayscale(${1-g}) contrast(1.05) brightness(${.6+.4*g})`:m.f||'',transform:`scale(${z})`,transformOrigin:m.o||'50% 50%'});el(S,'bg',{background:m.shade||'#0000'})}
+  if(m.t=='panel')el(S,'',{position:'absolute',left:0,right:0,top:P(m.y),bottom:0,background:m.c});
+  if(m.t=='flood')el(S,'bg',{background:m.c,clipPath:`circle(${E((t-m.s)/.35)*120}% at 50% 60%)`});
+ }
+ s.lines.forEach((L,i)=>{const c=s.at[i];const box=c.pill?el(S,'pill',{top:P(c.y),left:P(c.x),width:P(c.w),padding:'14px 20px',transform:`scale(${.85+.15*E(u/.25)})`,opacity:E(u/.2)}):null;
+  const l=el(box||S,box?'':'ln',box?{fontSize:P(c.size),whiteSpace:'nowrap',lineHeight:1.35}:{top:P(c.y),fontSize:P(c.size),color:c.col||'',textShadow:c.sh||''});
+  for(const w of L){const k=E((t-w.s+.06)/.2),big=w.b;const e=el(l,'w '+(big?'b':'l'),{fontSize:w.z?w.z+'em':'',color:w.c||'',opacity:k,filter:k<1?`blur(${(1-k)*16}px)`:'',transform:`translateY(${(1-k)*(big?46:22)}px) scale(${big?1.18-.18*k:1})`},w.w)}});
+ for(const q of s.strike||[]){const k=E((t-q.s)/.28);if(k>0)el(S,'st',{left:P(q.x),top:P(q.y),width:P(q.w),transform:`rotate(-2deg) scaleX(${k})`})}
+ return S}
+window.frame=async t=>{const r=document.createElement('div');Object.assign(r.style,{position:'absolute',inset:0});const X=.13,ss=plan.scenes;let i=ss.findIndex(s=>t<s.b-1e-6);if(i<0)i=ss.length-1;const s=ss[i];
+ const S=await draw(r,s,t);let dy=0;const inn=i?(t-s.a)/X:1,out=i<ss.length-1?(s.b-t)/X:1;
+ if(inn<1)dy=(1-inn)*(1-inn)*520;else if(out<1)dy=-(1-out)*(1-out)*520;
+ if(dy&&!s.nowhip){document.getElementById('mbg').setAttribute('stdDeviation','0 '+Math.abs(dy)/5);S.style.transform=`translateY(${dy}px) scale(1.02,1.12)`;S.style.filter='url(#mb)'}
+ await document.fonts.ready;document.getElementById('st').replaceChildren(r);return i};
+</script>
