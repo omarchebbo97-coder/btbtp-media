@@ -16,7 +16,7 @@
 #wm{position:absolute;left:64px;top:1470px;font:600 34px 'Source Sans 3',sans-serif;color:#fff;opacity:.42;text-shadow:0 0 6px #0006}
 </style><div id=st></div><div id=wm>@omar_organtransplants</div>
 <svg width=0 height=0><filter id=mb x=-10% y=-30% width=120% height=160%><feGaussianBlur id=mbg stdDeviation="0 0"/></filter></svg>
-<script>
+<script src=hooks.js></script><script>
 const E=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3),el=(p,c,s,h)=>{const e=document.createElement('div');if(c)e.className=c;Object.assign(e.style,s||{});if(h!=null)e.textContent=h;p.append(e);return e},P=v=>v+'px';let plan;
 async function im(p,src,s){const i=new Image;i.src=src;await i.decode();Object.assign(i.style,s);p.append(i);return i}
 window.init=p=>{plan=p};
@@ -33,17 +33,19 @@ async function draw(root,s,t){const u=t-s.a,d=s.b-s.a;const S=el(root,'sc '+s.bg
   if(m.t=='frame'){el(S,'',{position:'absolute',left:P(m.x+46),top:P(m.y-46),width:P(m.w),height:P(m.h),background:m.c,transform:`translateX(${(1-k)*200}px)`});const c=el(S,'',{position:'absolute',left:P(m.x),top:P(m.y),width:P(m.w),height:P(m.h),overflow:'hidden',boxShadow:'0 30px 70px #0006',transform:`scale(${.9+.1*k})`,opacity:k});
    await im(c,m.src,{width:P(m.iw),left:P(m.ix),top:P(m.iy),filter:m.f||'',transform:`scale(${z})`,transformOrigin:m.o||'50% 50%'})}
   if(m.t=='full'){const g=m.colour!=null?E((t-m.colour)/.5):0;await im(S,m.src,{width:P(m.w||1080),left:P(m.x||0),top:P(m.y||0),filter:m.colour!=null?`grayscale(${1-g}) contrast(1.05) brightness(${.6+.4*g})`:m.f||'',transform:`scale(${z})`,transformOrigin:m.o||'50% 50%'});el(S,'bg',{background:m.shade||'#0000'})}
+  if(m.t=='hook')await hookPhone(S,m,s,t);
   if(m.t=='panel')el(S,'',{position:'absolute',left:0,right:0,top:P(m.y),bottom:0,background:m.c});
   if(m.t=='flood')el(S,'bg',{background:m.c,clipPath:`circle(${E((t-m.s)/.35)*120}% at 50% 60%)`});
  }
  s.lines.forEach((L,i)=>{const c=s.at[i];const box=c.pill?el(S,'pill',{top:P(c.y),left:P(c.x),width:P(c.w),padding:'14px 20px',transform:`scale(${.85+.15*E(u/.25)})`,opacity:E(u/.2)}):null;
   const l=el(box||S,box?'':'ln',box?{fontSize:P(c.size),whiteSpace:'nowrap',lineHeight:1.35}:{top:P(c.y),fontSize:P(c.size),color:c.col||'',textShadow:c.sh||''});
   for(const w of L){const k=E((t-w.s+.06)/.2),big=w.b;const e=el(l,'w '+(big?'b':'l'),{fontSize:w.z?w.z+'em':'',color:w.c||'',opacity:k,filter:k<1?`blur(${(1-k)*16}px)`:'',transform:`translateY(${(1-k)*(big?46:22)}px) scale(${big?1.18-.18*k:1})`},w.w)}});
+ if(s.shatter)shatter(S,s.shatter,t);
  for(const q of s.strike||[]){const k=E((t-q.s)/.28);if(k>0)el(S,'st',{left:P(q.x),top:P(q.y),width:P(q.w),transform:`rotate(-2deg) scaleX(${k})`})}
  return S}
 window.frame=async t=>{const r=document.createElement('div');Object.assign(r.style,{position:'absolute',inset:0});const X=.13,ss=plan.scenes;let i=ss.findIndex(s=>t<s.b-1e-6);if(i<0)i=ss.length-1;const s=ss[i];
  const S=await draw(r,s,t);let dy=0;const inn=i?(t-s.a)/X:1,out=i<ss.length-1?(s.b-t)/X:1;
- if(inn<1)dy=(1-inn)*(1-inn)*520;else if(out<1)dy=-(1-out)*(1-out)*520;
+ if(inn<1&&!s.noIn)dy=(1-inn)*(1-inn)*520;else if(out<1&&!s.noOut)dy=-(1-out)*(1-out)*520;
  if(dy&&!s.nowhip){document.getElementById('mbg').setAttribute('stdDeviation','0 '+Math.abs(dy)/5);S.style.transform=`translateY(${dy}px) scale(1.02,1.12)`;S.style.filter='url(#mb)'}
- await document.fonts.ready;document.getElementById('st').replaceChildren(r);return i};
+ await document.fonts.ready;const hk=(s.media||[]).find(m=>m.t=='hook');document.getElementById('wm').style.visibility=hk&&t>hk.burst?'hidden':'visible';document.getElementById('st').replaceChildren(r);return i};
 </script>

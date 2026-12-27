@@ -9,3 +9,10 @@ Free and offline: no ElevenLabs credits. Example: jobs/edit/plan048.py -> video/
 5. `render.py plan.json out.mp4 1.2,3.4` makes stills to check. Without times it makes the full video with whooshes, soft pad and -14 LUFS sound.
 
 Rules: hook in the first 2 s, one idea per scene, scene change every 2-3 s, big word = the word he stresses, words never over his face, text between y 250 and 1430, handle always on. B-roll = his real photos first (refs/real, photos), then our clay scenes (then the AI label is needed). A picture twice at most. Check every scene on stills, then read the speech in the finished file again.
+
+## VFX hooks (27 Dec 2026)
+`hooks.js`, used as a scene: example jobs/edit/plan048_vfx.py -> video/EDIT_TEST_dialysis_vfx_hook.mp4. The hook runs UNDER his first sentence (about 2 seconds), never before it, then the normal edit follows. Pick it by topic:
+- Built: `phone` (phone falls, glass cracks, he comes out of the screen) for replies to comments; `word` (giant 3D word falls and lands on his head); `shatter` (that word breaks when he denies it) for myths.
+- To build when a video needs it: tiny Omar walking on an object (food, water, medicine), something huge falling behind him (needs a full-body or waist-up shot), split or duplicate Omar (needs a still camera), object swap on a hand clap.
+Rules: one hook per video, no strobe flashes, nothing scary about the illness itself, no invented events. Commenters' names and photos hidden. If a hook uses an AI picture or clip, the post needs the AI label.
+The phone hook also needs the source frames: `ffmpeg -ss <start of the scene minus 0.1> ... fps=30,crop=400:752:88:0` numbered by source frame.

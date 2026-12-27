@@ -40,14 +40,23 @@ import scipy.signal as sg
 def add(w,at):
     i=int(at*SR); j=max(0,-i); i=max(i,0); w=w[j:]; e=min(n,i+len(w)); fx[i:e]+=w[:e-i]
 for s in P['scenes'][1:]:
+    if s.get('noIn'): continue
     L=int(.42*SR); e=np.sin(np.linspace(0,np.pi,L))**3; w=sg.sosfilt(sg.butter(2,[350,3200],'band',fs=SR,output='sos'),rng.normal(size=L))*e*.10; add(w,out_t(s['a'])-.21)
 for h in P.get('hits',[]):
     L=int(.7*SR); q=np.arange(L)/SR; add(np.sin(2*np.pi*(52*q+18*(1-np.exp(-q*18))/18))*np.exp(-q*6)*.30,out_t(h))
+for h in P.get('glass',[]):   # breaking glass, made here (no samples)
+    L=int(.9*SR); q=np.arange(L)/SR; w=sg.sosfilt(sg.butter(2,2600,'high',fs=SR,output='sos'),rng.normal(size=L))*np.exp(-q*16)*.32
+    for _ in range(26):
+        d=rng.uniform(0,.42); f=rng.uniform(2600,8200); i=int(d*SR); w[i:]+=np.sin(2*np.pi*f*q[:L-i])*np.exp(-q[:L-i]*rng.uniform(18,45))*rng.uniform(.02,.07)
+    add(w*P.get('glass_vol',.8),out_t(h))
+for h in P.get('booms',[]):
+    L=int(1.0*SR); q=np.arange(L)/SR; add((np.sin(2*np.pi*(44*q+60*(1-np.exp(-q*22))/22))*np.exp(-q*4.5)*.55+sg.sosfilt(sg.butter(2,900,'low',fs=SR,output='sos'),rng.normal(size=L))*np.exp(-q*14)*.5),out_t(h))
 pad=np.zeros(n); tot=n/SR
 for c,(at,fs) in enumerate(P['chords']):
     a0=out_t(at); a1=out_t(P['chords'][c+1][0]) if c+1<len(P['chords']) else tot+.5
     e=np.clip((tt-a0+.25)/.5,0,1)*np.clip((a1+.25-tt)/.5,0,1)
     for f in fs: pad+=e*(np.sin(2*np.pi*f*tt)+.35*np.sin(2*np.pi*2.003*f*tt)+.12*np.sin(2*np.pi*3.01*f*tt))*(1+.15*np.sin(2*np.pi*.31*tt+f))
 pad*=.020*np.clip(tt/.3,0,1)*np.clip((tot-tt)/.5,0,1)
+env=np.convolve(np.abs(vo),np.ones(4800)/4800,'same'); fx*=1-.55*np.clip(env/.06,0,1)   # effects step back while he speaks
 y=(vo+fx+pad).astype(np.float32)
-subprocess.run(['ffmpeg','-y','-v','error','-i',out+'.v.mp4','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-af','loudnorm=I=-14:TP=-1.5:LRA=9','-ar','48000','-c:v','copy','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',out],input=y.tobytes(),check=True); os.remove(out+'.v.mp4'); print(out,tot)
+subprocess.run(['ffmpeg','-y','-v','error','-i',out+'.v.mp4','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-af','loudnorm=I=-14:TP=-2:LRA=9','-ar','48000','-c:v','copy','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',out],input=y.tobytes(),check=True); os.remove(out+'.v.mp4'); print(out,tot)
