@@ -1,1 +1,18 @@
-[{"id":"AI33_tt","src":"scenes/ai33_reception_whisper.jpg","headline":"مش عيب"},{"id":"AI45_tt","src":"scenes/ai45_p1_flirt.jpg","headline":"مسا الخير|يا حلو"}]
+[
+ {
+  "id": "AI33_tt",
+  "src": "scenes/ai33_reception_whisper.jpg",
+  "headline": "مش عيب"
+ },
+ {
+  "id": "AI45_tt",
+  "src": "scenes/ai45_p1_flirt.jpg",
+  "headline": "مسا الخير|يا حلو"
+ },
+ {
+  "id": "AI41_tt",
+  "src": "scenes/ai41_s1.mp4",
+  "t": 1.0,
+  "headline": "الكلاوي|القديمة"
+ }
+]
