@@ -133,3 +133,4 @@ Finished 23 Dec 2026 (waiting for Omar to watch, nothing scheduled): video/S1_AI
 - `refs/liver_master.jpg`: NEW CHARACTER the liver (Omar, Gemini, 26 Dec 2026): his 2009 liver, "owner of the building", calm and proud, slippers, ring of keys, NO moustache (that is dad's liver, 2006); liver transplant topics, Facebook cover
 - `refs/liver_cut.png`, `refs/newkidney_cut.png`: the liver and the new kidney without background (26 Dec 2026)
 - `website/popup_food_guide.jpg`: website pop-up picture for the food guide (cover + 2 pages, 26 Dec 2026)
+| ai60_p1_ready.jpg | Haboura in a navy jacket and bow tie with a bouquet of red roses, very excited, next to the new kidney with plasters, half asleep; closed wound with a plaster on the wall (ElevenLabs gemini-3.1-flash-image, 28 Dec 2026, 812 credits, don't run again) | AI60 impatient Haboura, lines 1, 2, 8, 9 |
