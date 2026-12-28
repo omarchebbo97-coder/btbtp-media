@@ -8,10 +8,10 @@ def over(f,l):
     r=f[y0:y1,x0:x1];f[y0:y1,x0:x1]=(r*(1-a)+l[y0:y1,x0:x1,:3]*a).astype(np.uint8)
 # name, voice, trim start, source, start(z,x0,y0), end(z,x0,y0), keep ranges of the original, original, needs watermark
 J={
-'tr1a_1_who_pays':('tr1a_1_bill.mp3',.18,'scenes/tr1a_p1_bill_text.jpg',(1,0,0),(1.25,110,168),[(13.1333,None)],'video/S0E1_who_paid_the_bill.mp4',1),
+'tr1a_1_who_pays':('tr1a_1_bill.mp3',.08,'scenes/tr1a_p1_bill_text.jpg',(1,0,0),(1.25,110,168),[(13.1333,None)],'video/S0E1_who_paid_the_bill.mp4',1),
 'tr1a_2_old_kidneys_stay':('tr1a_2_suitcase.mp3',0,'video/clips/tr1a_c2_suitcase.mp4',(1.18,100,293),(1.18,100,293),[(12.1,None)],'video/S1_AI41_old_kidneys.mp4',0),
-'tr1a_3_freedom':('tr1a_3_mom.mp3',.33,'scenes/tr1a_p3_gown.jpg',(1.05,40,0),(1.15,120,0),[(0,3.3),(9.4333,None)],'video/S1E1_freedom.mp4',1),
-'tr1a_4_two_thieves':('tr1a_4_spoon.mp3',.05,'scenes/tr1a_p4_spoons.jpg',(1,0,0),(1.15,95,80),[(3.9667,None)],'video/S1_AI48_two_thieves.mp4',0)}
+'tr1a_3_freedom':('tr1a_3_mom.mp3',.0,'scenes/tr1a_p3_gown.jpg',(1.05,40,0),(1.15,120,0),[(0,3.3),(9.4333,None)],'video/S1E1_freedom.mp4',1),
+'tr1a_4_two_thieves':('tr1a_4_spoon.mp3',0,'scenes/tr1a_p4_spoons.jpg',(1,0,0),(1.15,95,80),[(3.9667,None)],'video/S1_AI48_two_thieves.mp4',0)}
 def dur(f): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
 for i,(n,(v,ts,src,s,e,keep,orig,wm)) in enumerate(J.items(),1):
     if len(sys.argv)>1 and str(i) not in sys.argv[1:]: continue
