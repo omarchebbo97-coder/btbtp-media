@@ -16,7 +16,7 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | bloodcell_master.jpg | Tired blood cell hugging a pillow | anaemia, tiredness, blood tests |
 | bone_master.jpg | Cracked bone | bones, calcium, phosphorus, parathyroid |
 | machine_master.png | Dialysis machine with tubes for arms (NOT for new posts: Omar 3 Dec, machine always in a centre) | dialysis, fistula, the chair |
-| banana_master.png | Sad banana with a suitcase | potassium, banned dialysis foods |
+| banana_outside_ref.jpg | Sad banana with a suitcase, in a kitchen. The banana is always outside the body | potassium, banned dialysis foods |
 | sushi_master.jpg | Sad salmon nigiri with a suitcase (made by Omar in Nano Banana, 17 Nov) | raw food / sushi off the plate after transplant, banned foods after transplant |
 | bladder_style.jpg | The bladder in a hammock, water splashing, alarm clock | bladder, water, peeing again after transplant |
 | intestines_master.jpg | Intestines with the surgical team | day two after surgery, waiting to pass gas, gut |
@@ -42,7 +42,6 @@ Every image, what it shows, and when to use it. Check this before choosing an im
 | wadad_chair.jpg | Wadad (curlers) slumped tired in the dialysis chair under a blanket, machine connected to her arm (Omar, Nano Banana, 21 Nov) |
 | e7_heart.png | Banana and heart arguing |
 | e7_hug.png | New kidney hugging the banana |
-| e7_shock.png | Banana shocked under a spotlight |
 | e8_cup.png | Aunties with a tiny cup and a water jar on a shelf |
 | e8_empty.png | Empty bladder sitting on a stool (dialysis years) |
 | e8_happy.png | Bladder full and jumping, new kidney with a water bottle |
