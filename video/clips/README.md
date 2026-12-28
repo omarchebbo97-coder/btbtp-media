@@ -45,3 +45,4 @@ video/S1_AI38_the_tank.mp4, video/S1_AI39_holiday_dinner.mp4, video/S1_AI40_two_
 - `ai55_c3_offended.mp4` (Gemini by Omar, 25 Dec 2026, 10 s, 9:16 720x1280): Wadad offended (0 to 2.5 s), Souad points at her and talks (3 to 5), Wadad shocked, Souad smiles at the viewer (5.5 to 8)
 
 - tr1a_1_bill / tr1a_2_suitcase / tr1a_3_mom / tr1a_4_spoon .mp3: voices for the 4 trial reel openings, topic 1 (kidneys), version A (28 Dec 2026)
+- tr1a_c2_suitcase.mp4: Wadad stuffs the blanket into the suitcase and shouts, Souad hugs a pillow and teapot, the new kidney scratches its head in the doorway (Omar, Gemini, 28 Dec, 720x1280, 10 s; suitcase shut from about 5.6 s) | trial reel opening 2
