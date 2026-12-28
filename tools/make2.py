@@ -1,3 +1,4 @@
+# 28 Dec: optional "parts":[[ar,en,start seconds in the trimmed audio]] sets the caption cuts, "tags":[{ar,en,at,to}] adds a small fact label under the caption, top-level "wm":1 bakes the dim watermark in
 # v2 builder (3 Dec: a line can use "vid": a video file looped under the captions, instead of "img"): captions top, colour per speaker, long lines split, end card only in the tail
 import json,subprocess,os,sys,re
 SP=os.environ.get('BTBTP_SP','/tmp/claude-0/-home-claude/988431de-1e8a-5e55-a69c-1b6d3578148a/scratchpad')
@@ -18,12 +19,14 @@ def build(cfg_path):
     cfg=json.load(open(cfg_path));out=cfg['out'];d=os.path.join(SP,'v2',out);os.makedirs(d,exist_ok=True);os.chdir(d)
     caps=[];plan=[]
     for i,l in enumerate(cfg['lines'],1):
-        parts=split(l['ar'],l['en'],cfg.get('maxlen',48));col=COL.get(l['who'],COL['guest'])
+        parts=[(a,e) for a,e,_ in l['parts']] if 'parts' in l else split(l['ar'],l['en'],cfg.get('maxlen',48));col=COL.get(l['who'],COL['guest'])
         names=[]
         for k,(a,e) in enumerate(parts):
             n=f'c{i}{"ab"[k]}';caps.append([n,{'ar':a,'en':e,'col':col}]);names.append((n,len(a)))
         plan.append(names)
+        for k,tg in enumerate(l.get('tags',[])): caps.append([f't{i}_{k}',{'ar':tg['ar'],'en':tg['en'],'tag':1}])
     caps.append(['endcard',{'ar':cfg['end'],'en':cfg['endsub'],'col':COL['end'],'end':1}])
+    if cfg.get('wm'): caps.append(['wm',{'wm':1}])
     js="const {chromium}=require('%s/tpl/node_modules/playwright');const path=require('path');const C=%s;(async()=>{const b=await chromium.launch({executablePath:'/opt/pw-browsers/chromium'});const p=await b.newPage({viewport:{width:1080,height:1920}});for(const [n,o] of C){await p.goto('file://'+path.resolve('%s/v2/cap2.html')+'?n='+n+'#'+encodeURIComponent(JSON.stringify(o)));await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(150);await p.screenshot({path:n+'.png',omitBackground:true});}await b.close();})();"%(SP,json.dumps(caps,ensure_ascii=False),SP)
     open('cap.js','w').write(js);subprocess.run(['node','cap.js'],check=True)
     T=cfg.get('tempo',1.06);N=len(cfg['lines']);lst=open('list.txt','w');al=[]
@@ -37,9 +40,13 @@ def build(cfg_path):
             ez0,ez1,ecx,ecy=e['z'];ins+=['-loop','1','-i',e['img']];ta=e['at']/T
             chain+=f"[{k}]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,zoompan=z='{ez0}+({ez1}-{ez0})*on/{n}':x='iw*{ecx}-iw/zoom/2':y='ih*{ecy}-ih/zoom/2':d={n}:s=1080x1920:fps=30[x{k}];{ov}[x{k}]overlay=0:0:enable='gte(t,{ta:.2f})'[o{k}];";ov=f'[o{k}]';k+=1
         for j,(nm,ln) in enumerate(names):
-            ins+=['-i',nm+'.png'];t1=sd if j==len(names)-1 else sd*ln/tot+t0
+            ins+=['-i',nm+'.png'];t1=sd if j==len(names)-1 else (l['parts'][j+1][2]/T if 'parts' in l else sd*ln/tot+t0)
             end=dd if (j==len(names)-1 and not last) else t1+ (0.25 if last else 0)
             chain+=f"{ov}[{k}]overlay=0:0:enable='between(t,{t0:.2f},{end:.2f})'[o{k}];";ov=f'[o{k}]';k+=1;t0=t1
+        for j,tg in enumerate(l.get('tags',[])):
+            ins+=['-i',f't{i}_{j}.png'];chain+=f"{ov}[{k}]overlay=0:0:enable='between(t,{tg['at']/T:.2f},{tg['to']/T:.2f})'[o{k}];";ov=f'[o{k}]';k+=1
+        if cfg.get('wm'):
+            ins+=['-i','wm.png'];chain+=f"{ov}[{k}]overlay=0:0[o{k}];";ov=f'[o{k}]';k+=1
         if last:
             ins+=['-i','endcard.png'];chain+=f"{ov}[{k}]overlay=0:0:enable='gte(t,{sd+0.25:.2f})'[o{k}];";ov=f'[o{k}]'
         base=(f"[0]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,setpts=PTS-STARTPTS[v];" if vid else None)

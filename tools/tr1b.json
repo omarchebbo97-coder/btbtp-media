@@ -1,0 +1,202 @@
+{
+ "out": "tr1b_5_how_long",
+ "end": "قدّيش صار عمر كلوتك الجديدة؟",
+ "endsub": "How old is your new kidney now?",
+ "tempo": 1.04,
+ "gap": 0.22,
+ "tail": 2.6,
+ "maxlen": 60,
+ "wm": 1,
+ "lines": [
+  {
+   "who": "Wadad",
+   "ar": "وين تاريخ الصلاحية؟! فتشي من تحت يا سعاد!",
+   "en": "Where's the expiry date?! Check underneath, Souad!",
+   "img": "/root/btbtp-media/scenes/tr1b_p1_expiry.jpg",
+   "z": [
+    1.0,
+    1.18,
+    0.42,
+    0.6
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr1b_l1.wav"
+  },
+  {
+   "who": "New kidney",
+   "ar": "يا خالتي، أنا كلوة… مش علبة لبنة!",
+   "en": "Auntie, I'm a kidney… not a tub of labneh!",
+   "img": "/root/btbtp-media/scenes/tr1b_p1_expiry.jpg",
+   "z": [
+    1.35,
+    1.42,
+    0.5,
+    0.52
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr1b_l2.wav"
+  },
+  {
+   "who": "Souad",
+   "ar": "كل شي إلو تاريخ يا حبيبي. شوف نحنا.",
+   "en": "Everything has a date, dear. Look at us.",
+   "img": "/root/btbtp-media/scenes/tr1b_p1_expiry.jpg",
+   "z": [
+    1.35,
+    1.42,
+    0.78,
+    0.52
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr1b_l3.wav"
+  },
+  {
+   "who": "New kidney",
+   "ar": "x",
+   "en": "x",
+   "img": "/root/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1.05,
+    1.12,
+    0.5,
+    0.5
+   ],
+   "parts": [
+    [
+     "ما حدا فيه يعطيك تاريخ. بالمعدّل، سنين طويلة.",
+     "Nobody can give you a date. On average, many years.",
+     0
+    ],
+    [
+     "في كلاوي بتضل أقل… وفي ناس ضلت معن تلاتين وأربعين سنة!",
+     "Some last less… and some people kept theirs 30 and 40 years!",
+     4.1
+    ]
+   ],
+   "tags": [
+    {
+     "ar": "من متبرّع حيّ: 15 إلى 25 سنة بالمعدّل",
+     "en": "From a living donor: 15 to 25 years on average",
+     "at": 1.75,
+     "to": 5.75
+    }
+   ],
+   "imgs": [
+    {
+     "img": "/root/btbtp-media/refs/newkidney_master.png",
+     "z": [
+      1.25,
+      1.3,
+      0.5,
+      0.48
+     ],
+     "at": 4.1
+    },
+    {
+     "img": "/root/btbtp-media/scenes/e12_retire.png",
+     "z": [
+      1.0,
+      1.08,
+      0.5,
+      0.55
+     ],
+     "at": 5.8
+    }
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr1b_l4.wav"
+  },
+  {
+   "who": "Wadad",
+   "ar": "وإذا تعبت؟ بتجي تقعد حدّنا عالكنباية؟",
+   "en": "And if you wear out? Will you come sit with us on the sofa?",
+   "img": "/root/btbtp-media/scenes/e12_retire.png",
+   "z": [
+    1.25,
+    1.4,
+    0.36,
+    0.52
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr1b_l5.wav"
+  },
+  {
+   "who": "New kidney",
+   "ar": "x",
+   "en": "x",
+   "img": "/root/btbtp-media/scenes/e12_retire.png",
+   "z": [
+    1.1,
+    1.18,
+    0.6,
+    0.48
+   ],
+   "parts": [
+    [
+     "ممكن. وساعتها في غسيل، أو زراعة تانية.",
+     "Maybe. Then there's dialysis, or another transplant.",
+     0
+    ],
+    [
+     "بس هلّق عندي شغل.",
+     "But right now, I have work to do.",
+     4.0
+    ]
+   ],
+   "tags": [
+    {
+     "ar": "كلوة عمر: من حزيران 2024",
+     "en": "Omar's kidney: since June 2024",
+     "at": 4.0,
+     "to": 9
+    }
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr1b_l6.wav"
+  },
+  {
+   "who": "New kidney",
+   "ar": "x",
+   "en": "x",
+   "img": "/root/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1.12,
+    1.25,
+    0.5,
+    0.5
+   ],
+   "parts": [
+    [
+     "عطوني دواي عالوقت، وما تنسوا التحاليل.",
+     "Give me my medicine on time, and don't forget the blood tests.",
+     0
+    ],
+    [
+     "والباقي مش كلّو بإيدي.",
+     "The rest isn't all in my hands.",
+     2.9
+    ]
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr1b_l7.wav"
+  },
+  {
+   "who": "Wadad",
+   "ar": "خلص، كتبنالك: يُحفظ بعيداً عن سعاد.",
+   "en": "Done, we wrote it for you: keep away from Souad.",
+   "img": "/root/btbtp-media/scenes/tr1b_p2_sticker_blank.jpg",
+   "z": [
+    1.05,
+    1.3,
+    0.5,
+    0.62
+   ],
+   "imgs": [
+    {
+     "img": "/root/btbtp-media/scenes/tr1b_p2_sticker_text.jpg",
+     "z": [
+      1.05,
+      1.3,
+      0.5,
+      0.62
+     ],
+     "at": 1.85
+    }
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr1b_l8.wav"
+  }
+ ]
+}
