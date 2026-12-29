@@ -1,0 +1,116 @@
+[
+ {
+  "spec": "yt_fertility.json",
+  "out": "../carousels/YT/fertility",
+  "photos": {
+   "1": {
+    "img": "../scenes/yt_fertility_waiting_room.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 56
+   }
+  }
+ },
+ {
+  "spec": "yt_gas.json",
+  "out": "../carousels/YT/gas",
+  "photos": {
+   "1": {
+    "img": "../scenes/yt_gas_sleeping_gut.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 56
+   }
+  }
+ },
+ {
+  "spec": "yt_fistula.json",
+  "out": "../carousels/YT/fistula",
+  "photos": {
+   "1": {
+    "img": "../scenes/yt_fistula_drum.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 62
+   },
+   "2": {
+    "img": "../carousels/C05_fistula/omar_fistula.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": -270,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 50
+   }
+  }
+ },
+ {
+  "spec": "yt_three_kidneys.json",
+  "out": "../carousels/YT/three_kidneys",
+  "photos": {
+   "1": {
+    "img": "../scenes/yt_three_kidneys.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 62
+   },
+   "6": {
+    "img": "../refs/aunties_master.png",
+    "w": 1080,
+    "x": 0,
+    "y": -420,
+    "panel": "left:60px;right:60px;top:50px",
+    "fs": 50
+   }
+  }
+ },
+ {
+  "spec": "yt_mask.json",
+  "out": "../carousels/YT/mask",
+  "photos": {
+   "1": {
+    "img": "../scenes/yt_mask_metro.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 54
+   }
+  }
+ },
+ {
+  "spec": "yt_donations.json",
+  "out": "../carousels/YT/donations",
+  "photos": {
+   "1": {
+    "img": "../scenes/yt_envelopes.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 56
+   }
+  }
+ },
+ {
+  "spec": "yt_blood_tests.json",
+  "out": "../carousels/YT/blood_tests",
+  "photos": {
+   "1": {
+    "img": "../scenes/yt_lab_tubes.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 62
+   }
+  }
+ }
+]

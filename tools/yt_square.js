@@ -14,6 +14,6 @@ for(let i=0;i<spec.slides.length;i++){if(j.only&&!j.only.includes(i+1))continue;
   const light=L||s.ground==='slate';const c=document.createElement('div');c.style.cssText=`position:fixed;left:0;right:0;text-align:center;bottom:36px;font:600 34px 'Source Sans 3';letter-spacing:.03em;z-index:98;color:${light?'rgba(255,255,255,.65)':'rgba(61,88,108,.5)'};${L?'text-shadow:0 0 6px rgba(0,0,0,.55)':''}`;c.textContent='@omar_organtransplants';document.body.appendChild(c);
   if(i<2){const d=document.createElement('div');d.style.cssText="position:fixed;left:64px;bottom:100px;background:#E8C269;color:#3B2C0A;font:600 34px 'Readex Pro';padding:12px 30px;border-radius:999px;z-index:99;direction:rtl";d.textContent='كمّل ←';document.body.appendChild(d);}
  },[s,L,i]);
- const bad=await p.evaluate(async()=>{await Promise.all([...document.fonts].map(f=>f.load().catch(()=>{})));return [...document.fonts].filter(f=>f.status!=='loaded').map(f=>f.family)});if(bad.length)throw bad;
+ const bad=await p.evaluate(async()=>{await Promise.all([...document.fonts].map(f=>f.load().catch(()=>{})));return [...document.fonts].filter(f=>f.status!=='loaded').map(f=>f.family)});if(bad.length){if((j.t=(j.t||0)+1)<8){i--;continue;}throw new Error('fonts '+bad);}
  await p.waitForTimeout(250);await p.screenshot({path:`${j.out}/${String(i+1).padStart(2,'0')}.jpg`,type:'jpeg',quality:93});}}
 await b.close();})();
