@@ -1,0 +1,72 @@
+[
+ {
+  "spec": "faq3_rebuild.json",
+  "out": "../carousels/YT/sushi",
+  "photos": {
+   "1": {
+    "img": "../refs/sushi_kitchen.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "right:40px;width:470px;top:128px",
+    "fs": 64
+   }
+  }
+ },
+ {
+  "spec": "rm4.json",
+  "out": "../carousels/YT/youngest",
+  "photos": {
+   "1": {
+    "img": "../refs/real/RM4_dialysis_hidden.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": -130,
+    "panel": "left:60px;right:60px;top:680px"
+   },
+   "3": {
+    "img": "../scenes/dialysis_center.jpg",
+    "w": 1935,
+    "x": -400,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:90px"
+   }
+  }
+ },
+ {
+  "spec": "rm1.json",
+  "out": "../carousels/YT/medicine",
+  "photos": {
+   "1": {
+    "img": "../refs/real/RM1_bottle_hidden.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": -150,
+    "panel": "left:60px;right:60px;top:100px",
+    "fs": 50
+   },
+   "6": {
+    "img": "../refs/aunties_master.png",
+    "w": 1080,
+    "x": 0,
+    "y": -420,
+    "panel": "left:60px;right:60px;top:50px",
+    "fs": 46
+   }
+  }
+ },
+ {
+  "spec": "faq2.json",
+  "out": "../carousels/YT/water",
+  "photos": {
+   "1": {
+    "img": "../scenes/bladder_low.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": -540,
+    "panel": "left:60px;right:60px;top:100px",
+    "fs": 48
+   }
+  }
+ }
+]
