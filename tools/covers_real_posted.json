@@ -4,7 +4,7 @@
   "src": "video/tiktok_new/032.mp4",
   "headline": "شو بتقول لحالك|لمّا بلّشت الغسيل؟",
   "kind": "real",
-  "t": 0.5,
+  "t": 14.6,
   "cy": 1310,
   "shift": 60,
   "minw": 700
@@ -14,9 +14,9 @@
   "src": "video/tiktok_new/046.mp4",
   "headline": "الضغط بعد الزراعة|بيظبط؟",
   "kind": "real",
-  "t": 0.5,
+  "t": 12.7,
   "cy": 1310,
-  "shift": 480,
+  "shift": 360,
   "minw": 700
  },
  {
@@ -74,10 +74,10 @@
   "src": "video/tiktok_new/034.mp4",
   "headline": "ليش الدوا|لازم بوقته؟",
   "kind": "real",
-  "t": 0.5,
+  "t": 5.7,
   "cy": 1310,
   "shift": 290,
-  "minw": 700
+  "minw": 880
  },
  {
   "id": "REAL_1217_048",
@@ -164,9 +164,10 @@
   "src": "video/tiktok_new/009.mp4",
   "headline": "الزراعة|متل الغسيل؟",
   "kind": "real",
-  "t": 0.5,
+  "t": 10.5,
   "cy": 1310,
-  "shift": 430,
-  "minw": 700
+  "shift": 480,
+  "minw": 700,
+  "note": "frame zoomed 1.08 before the shift, by hand"
  }
 ]
