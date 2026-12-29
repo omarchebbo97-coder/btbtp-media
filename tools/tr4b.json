@@ -1,0 +1,142 @@
+{
+ "out": "tr4b_5_how_we_get_it",
+ "end": "من وين بتجيبو دواكن؟",
+ "endsub": "Where do you get your medicine?",
+ "tempo": 1.04,
+ "gap": 0.22,
+ "tail": 2.6,
+ "maxlen": 60,
+ "wm": 1,
+ "lines": [
+  {
+   "who": "New kidney",
+   "ar": "شو هالدوا؟! بدّو واسطة أكتر من الوظيفة!",
+   "en": "What is this medicine?! It needs more connections than a job!",
+   "img": "/root/btbtp-media/scenes/tr4b_p1_counter.jpg",
+   "z": [
+    1.0,
+    1.12,
+    0.4,
+    0.6
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr4b_l1.mp3"
+  },
+  {
+   "who": "guest",
+   "ar": "أنا مش أسبرين! ما بنزل عالرفّ لأيّ مين!",
+   "en": "I'm no aspirin! I don't sit on the shelf for just anyone!",
+   "img": "/root/btbtp-media/scenes/tr4b_p1_counter.jpg",
+   "z": [
+    1.4,
+    1.5,
+    0.76,
+    0.57
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr4b_l2.mp3"
+  },
+  {
+   "who": "Souad",
+   "ar": "شو مفكّر حالو؟ وزير؟!",
+   "en": "Who does he think he is? A minister?!",
+   "img": "/root/btbtp-media/scenes/tr3b_p2_aunties.jpg",
+   "z": [
+    1.5,
+    1.6,
+    0.62,
+    0.46
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr4b_l3.mp3"
+  },
+  {
+   "who": "New kidney",
+   "ar": "أنا؟ من صيدليّة معتمدة!",
+   "en": "Me? From an authorized pharmacy!",
+   "img": "/root/btbtp-media/scenes/tr4b_p1_counter.jpg",
+   "z": [
+    1.22,
+    1.32,
+    0.28,
+    0.56
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr4b_l4.mp3"
+  },
+  {
+   "who": "Wadad",
+   "ar": "وقدّيش دفعت؟",
+   "en": "And how much did you pay?",
+   "img": "/root/btbtp-media/scenes/tr3b_p2_aunties.jpg",
+   "z": [
+    1.5,
+    1.58,
+    0.36,
+    0.46
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr4b_l5.mp3"
+  },
+  {
+   "who": "New kidney",
+   "ar": "ولا ليرة! ببلاش!",
+   "en": "Not a lira! For free!",
+   "img": "/root/btbtp-media/scenes/tr4b_p3_bag.jpg",
+   "z": [
+    1.0,
+    1.15,
+    0.5,
+    0.6
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr4b_l6.mp3"
+  },
+  {
+   "who": "guest",
+   "ar": "وما تنطروني لآخر حبّة! أنا ما بحبّ المفاجآت!",
+   "en": "And don't wait for the last pill! I don't like surprises!",
+   "img": "/root/btbtp-media/scenes/tr4b_p1_counter.jpg",
+   "z": [
+    1.5,
+    1.38,
+    0.76,
+    0.57
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr4b_l7.mp3"
+  },
+  {
+   "who": "New kidney",
+   "ar": "يعني منطلبو قبل ما يخلص… مش بعد!",
+   "en": "So we order it before it runs out… not after!",
+   "img": "/root/btbtp-media/scenes/tr4b_p3_bag.jpg",
+   "z": [
+    1.1,
+    1.2,
+    0.5,
+    0.58
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr4b_l8.mp3"
+  },
+  {
+   "who": "Souad",
+   "ar": "عريس ما نطرناه هالقد!",
+   "en": "We never waited this long for a groom!",
+   "img": "/root/btbtp-media/scenes/tr3b_p2_aunties.jpg",
+   "z": [
+    1.55,
+    1.5,
+    0.55,
+    0.46
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr4b_l9.mp3"
+  },
+  {
+   "who": "New kidney",
+   "ar": "وإنتو؟ من وين بتجيبو دواكن؟",
+   "en": "And you? Where do you get your medicine?",
+   "img": "/root/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1.05,
+    1.2,
+    0.5,
+    0.5
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr4b_l10.mp3"
+  }
+ ]
+}
