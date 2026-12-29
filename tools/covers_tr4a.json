@@ -1,0 +1,6 @@
+[
+{"id": "TR3B_5", "src": "scenes/tr3b_p1_table.jpg", "headline": "سوشي؟|وأنا بعدني جديد", "kind": "ai"},
+{"id": "TR4A_1", "src": "scenes/tr4a_p1_guard.jpg", "headline": "وين دوا|هالحارس؟", "kind": "ai"},
+{"id": "TR4A_2", "src": "scenes/tr4a_p2_hair_cover.jpg", "headline": "شو هالشعر؟", "kind": "ai"},
+{"id": "TR4A_3", "src": "scenes/tr4a_p3_phone.jpg", "headline": "ساعتين ريلز؟", "kind": "ai", "cy": 325},
+{"id": "TR4A_4", "src": "scenes/tr4a_p4_sheep_raw.jpg", "headline": "مين هالخروف؟", "kind": "ai"}]

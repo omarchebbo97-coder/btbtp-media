@@ -5,7 +5,7 @@ import sys, os, subprocess
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 # name, picture, original, kept parts [(from, to)] in s (to None = the end), zoom end, centre x/y (0-1), add the watermark to the kept part, gain (dB)
 J = {1: ('tr4a_1_what_it_does', 'tr4a_p1_guard.jpg', 'S1_AI28_immune_guard.mp4', [(0, None)], 1.12, .5, .6, 1, 1.6),
-     2: ('tr4a_2_side_effects', 'tr4a_p2_hair.jpg', 'S1_AI22_villains.mp4', [(0, 39.9667), (46.6333, None)], 1.12, .3, .6, 1, .9),  # without the numb thigh aside
+     2: ('tr4a_2_side_effects', 'tr4a_p2_hair.jpg', 'S1_AI22_villains.mp4', [(0, 39.9667), (46.6333, None)], 1.10, .6, .6, 1, .9),  # without the numb thigh aside
      3: ('tr4a_3_late_dose', 'tr4a_p3_phone.jpg', 'S1_AI42_pill_bottle_shift.mp4', [(3.4333, None)], 1.12, .5, .6, 0, .8),
      4: ('tr4a_4_the_sheep', 'tr4a_p4_sheep.jpg', 'S1_AI56_the_sheep.mp4', [(2.2333, None)], 1.10, .5, .7, 0, 0)}
 n, caps, src, out = int(sys.argv[1]), *sys.argv[2:5]

@@ -1,0 +1,165 @@
+{
+ "out": "tr3b_5_sushi",
+ "end": "شو أوّل أكلة شطبتوها بعد الزراعة؟",
+ "endsub": "What was the first food you crossed off after your transplant?",
+ "tempo": 1.04,
+ "gap": 0.22,
+ "tail": 2.6,
+ "maxlen": 60,
+ "wm": 1,
+ "lines": [
+  {
+   "who": "New kidney",
+   "ar": "يا ويلي! جايبلي سوشي… وأنا بعدني جديد؟!",
+   "en": "Oh no! You brought me sushi… and I'm still new here?!",
+   "img": "/root/btbtp-media/scenes/tr3b_p1_table.jpg",
+   "z": [
+    1.0,
+    1.14,
+    0.4,
+    0.6
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr3b_l1.mp3"
+  },
+  {
+   "who": "guest",
+   "ar": "شو قصدك؟! أنا أفخم صحن بالسهرة!",
+   "en": "Excuse me?! I'm the fanciest plate of the night!",
+   "img": "/root/btbtp-media/scenes/tr3b_p1_table.jpg",
+   "z": [
+    1.4,
+    1.5,
+    0.72,
+    0.5
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr3b_l2.mp3"
+  },
+  {
+   "who": "Souad",
+   "ar": "أفخم صحن… ونَيّ! ما شاف النار بحياتو!",
+   "en": "The fanciest plate… and raw! It's never seen fire in its life!",
+   "img": "/root/btbtp-media/scenes/tr3b_p2_aunties.jpg",
+   "z": [
+    1.0,
+    1.16,
+    0.62,
+    0.55
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr3b_l3.mp3"
+  },
+  {
+   "who": "New kidney",
+   "ar": "x",
+   "en": "x",
+   "img": "/root/btbtp-media/scenes/tr3b_p1_table.jpg",
+   "z": [
+    1.38,
+    1.42,
+    0.3,
+    0.58
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr3b_l4.mp3",
+   "parts": [
+    [
+     "ودوا الزراعة بينعّس المناعة…",
+     "And the transplant medicine makes immunity sleepy…",
+     0
+    ],
+    [
+     "يعني الجرثومة بتفوت بلا عزيمة!",
+     "So a germ walks in without an invitation!",
+     2.3
+    ]
+   ],
+   "imgs": [
+    {
+     "img": "/root/btbtp-media/scenes/tr3b_p4_guard_asleep.jpg",
+     "z": [
+      1.0,
+      1.18,
+      0.4,
+      0.62
+     ],
+     "at": 0.85
+    }
+   ]
+  },
+  {
+   "who": "guest",
+   "ar": "طيّب… بنطر برّا. لإيمتى؟",
+   "en": "Fine… I'll wait outside. Until when?",
+   "img": "/root/btbtp-media/scenes/tr3b_p1_table.jpg",
+   "z": [
+    1.45,
+    1.4,
+    0.72,
+    0.5
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr3b_l5.mp3"
+  },
+  {
+   "who": "Wadad",
+   "ar": "كل مركز وإلو جواب. اسألوا فريقكن الطبي!",
+   "en": "Every center has its own answer. Ask your medical team!",
+   "img": "/root/btbtp-media/scenes/tr3b_p2_aunties.jpg",
+   "z": [
+    1.25,
+    1.36,
+    0.2,
+    0.52
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr3b_l6.mp3"
+  },
+  {
+   "who": "New kidney",
+   "ar": "نحنا؟ شطبناك من الصحن… وخلصنا!",
+   "en": "Us? We crossed you off the plate… and that was that!",
+   "img": "/root/btbtp-media/scenes/tr3b_p1_table.jpg",
+   "z": [
+    1.42,
+    1.5,
+    0.28,
+    0.58
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr3b_l7.mp3",
+   "imgs": [
+    {
+     "img": "/root/btbtp-media/scenes/tr3b_p2_aunties.jpg",
+     "z": [
+      1.2,
+      1.35,
+      0.5,
+      0.59
+     ],
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "who": "guest",
+   "ar": "حتى الوسابي… ما دمّع عليّي!",
+   "en": "Even the wasabi… didn't shed a tear for me!",
+   "img": "/root/btbtp-media/scenes/tr3b_p3_doorstep.jpg",
+   "z": [
+    1.0,
+    1.2,
+    0.75,
+    0.74
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr3b_l8.mp3"
+  },
+  {
+   "who": "New kidney",
+   "ar": "وإنتو؟ شو أوّل أكلة شطبتوها بعد الزراعة؟",
+   "en": "And you? What was the first food you crossed off after your transplant?",
+   "img": "/root/btbtp-media/refs/newkidney_master.png",
+   "z": [
+    1.05,
+    1.2,
+    0.5,
+    0.5
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr3b_l9.mp3"
+  }
+ ]
+}
