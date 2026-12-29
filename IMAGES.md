@@ -137,3 +137,4 @@ Finished 23 Dec 2026 (waiting for Omar to watch, nothing scheduled): video/S1_AI
 | tr1a_p1_bill_blank.jpg / tr1a_p1_bill_text.jpg | Wadad and Souad shocked at a very long bill (Omar, Gemini, 28 Dec); text version lists العضم، الدم، الضغط، الجلد and مين بيدفع؟ (tools/tr1a_bill_text.py) | who pays when the kidneys stop, trial reel opening 1 |
 | tr1a_p3_gown.jpg | Souad peeking through her fingers and laughing, Wadad shocked, an empty blue hospital gown on a hanger behind them (Omar, Gemini, 28 Dec) | freedom, hospital embarrassment, trial reel opening 3 |
 | tr1a_p4_spoons.jpg | The new kidney, annoyed, in front of a row of spoons with one missing; shadow of a thief with a spoon behind it (Omar, Gemini, 28 Dec) | slow rejection, two thieves, trial reel opening 4 |
+- `website/food_article_cover.jpg`: cover of the website article "Food after a kidney transplant": grapefruit, pomegranate, sushi, kibbeh nayyeh (from the guide photos, 29 Dec 2026)
