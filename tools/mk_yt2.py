@@ -45,6 +45,19 @@ C={
 }
 extra={"fistula":{"2":{"img":"../carousels/C05_fistula/omar_fistula.jpg","w":1080,"x":0,"y":-270,"panel":top,"fs":50}},
 "three_kidneys":{"6":{"img":"../refs/aunties_master.png","w":1080,"x":0,"y":-420,"panel":"left:60px;right:60px;top:50px","fs":50}}}
+# extra Gemini pictures inside the carousels (Omar, 29 Dec: 2 to 3 pictures in every 8 slides)
+pics={"fertility":{4:("fert_planner",46),7:("fert_table",40)},
+"gas":{4:("gas_listen",54),6:("gas_hungry",50)},
+"fistula":{6:("fistula_sleep",54)},
+"three_kidneys":{4:("kidney_arrives",42,"left:500px;right:50px;top:655px")},
+"mask":{3:("mask_window",46),5:("mask_fort",46)},
+"donations":{3:("group_hug",54),5:("budget_table",50)},
+"blood_tests":{3:("lab_goggles",42),7:("detective_tube",42)}}
+def pic(name,fs,panel=top): return {"img":f"../scenes/yt_{name}.jpg","w":1080,"x":0,"y":0,"panel":panel,"fs":fs}
+for k,m in pics.items():
+    for n,a in m.items():
+        extra.setdefault(k,{})[str(n)]=pic(*a)
+        it=C[k]["items"][n-2]; C[k]["items"][n-2]={"photo":f"../scenes/yt_{a[0]}.jpg",**({"label":"x","label_ar":it[0],"ar":it[1]} if isinstance(it,tuple) else {"ar":it})}
 jobs=[]
 for i,(k,c) in enumerate(C.items()):
     img=f"../scenes/{c['img']}.jpg"
@@ -52,5 +65,11 @@ for i,(k,c) in enumerate(C.items()):
     jobs.append({"spec":f"yt_{k}.json","out":f"../carousels/YT/{k}","photos":{"1":{"img":img,"w":1080,"x":0,"y":0,"panel":top,"fs":c['fs']},**extra.get(k,{})}})
     d=f"/mnt/project-files/youtube-posts/{i+5}-{k.replace('_','-')}";os.makedirs(d,exist_ok=True)
     open(d+"/caption.md","w").write(f"# YouTube carousel: {k.replace('_',' ')} ({c['date']}, 13:00)\n{c['cap']}\n")
+w=json.load(open("yt_square.json"))[3]
+wa=json.load(open("faq2.json"))
+for n,a in {3:("water_safe",44),6:("water_bottles",44)}.items():
+    w["photos"][str(n)]=pic(*a); wa["slides"][n-1]["photo"]=f"../scenes/yt_{a[0]}.jpg"
+json.dump(wa,open("yt_water.json","w"),ensure_ascii=False,indent=1)
+w["spec"]="yt_water.json"; jobs.append(w)
 json.dump(jobs,open("yt_square2.json","w"),ensure_ascii=False,indent=1)
 json.dump({k:c['cap'] for k,c in C.items()},open("/tmp/caps.json","w"),ensure_ascii=False)

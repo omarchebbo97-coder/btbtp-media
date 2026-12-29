@@ -32,12 +32,12 @@
    "ar": "ما بحمل فيها أكتر من ٥ كيلو تقريباً. لا قياس ضغط، ولا سحب دم منها."
   },
   {
-   "ground": "paper",
    "en": "x",
+   "photo": "../scenes/yt_fistula_sleep.jpg",
    "ar": "وبتتعلّم تنام عالجهة التانية."
   },
   {
-   "ground": "slate",
+   "ground": "paper",
    "en": "x",
    "label": "x",
    "label_ar": "بعد الزراعة",

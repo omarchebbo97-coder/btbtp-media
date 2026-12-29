@@ -10,6 +10,22 @@
     "y": 0,
     "panel": "left:60px;right:60px;top:60px",
     "fs": 56
+   },
+   "4": {
+    "img": "../scenes/yt_fert_planner.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 46
+   },
+   "7": {
+    "img": "../scenes/yt_fert_table.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 40
    }
   }
  },
@@ -24,6 +40,22 @@
     "y": 0,
     "panel": "left:60px;right:60px;top:60px",
     "fs": 56
+   },
+   "4": {
+    "img": "../scenes/yt_gas_listen.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 54
+   },
+   "6": {
+    "img": "../scenes/yt_gas_hungry.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 50
    }
   }
  },
@@ -46,6 +78,14 @@
     "y": -270,
     "panel": "left:60px;right:60px;top:60px",
     "fs": 50
+   },
+   "6": {
+    "img": "../scenes/yt_fistula_sleep.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 54
    }
   }
  },
@@ -68,6 +108,14 @@
     "y": -420,
     "panel": "left:60px;right:60px;top:50px",
     "fs": 50
+   },
+   "4": {
+    "img": "../scenes/yt_kidney_arrives.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:500px;right:50px;top:655px",
+    "fs": 42
    }
   }
  },
@@ -82,6 +130,22 @@
     "y": 0,
     "panel": "left:60px;right:60px;top:60px",
     "fs": 54
+   },
+   "3": {
+    "img": "../scenes/yt_mask_window.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 46
+   },
+   "5": {
+    "img": "../scenes/yt_mask_fort.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 46
    }
   }
  },
@@ -96,6 +160,22 @@
     "y": 0,
     "panel": "left:60px;right:60px;top:60px",
     "fs": 56
+   },
+   "3": {
+    "img": "../scenes/yt_group_hug.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 54
+   },
+   "5": {
+    "img": "../scenes/yt_budget_table.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 50
    }
   }
  },
@@ -110,6 +190,52 @@
     "y": 0,
     "panel": "left:60px;right:60px;top:60px",
     "fs": 62
+   },
+   "3": {
+    "img": "../scenes/yt_lab_goggles.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 42
+   },
+   "7": {
+    "img": "../scenes/yt_detective_tube.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 42
+   }
+  }
+ },
+ {
+  "spec": "yt_water.json",
+  "out": "../carousels/YT/water",
+  "photos": {
+   "1": {
+    "img": "../scenes/bladder_low.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": -540,
+    "panel": "left:60px;right:60px;top:100px",
+    "fs": 48
+   },
+   "3": {
+    "img": "../scenes/yt_water_safe.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 44
+   },
+   "6": {
+    "img": "../scenes/yt_water_bottles.jpg",
+    "w": 1080,
+    "x": 0,
+    "y": 0,
+    "panel": "left:60px;right:60px;top:60px",
+    "fs": 44
    }
   }
  }
