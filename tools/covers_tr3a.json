@@ -1,5 +1,5 @@
 [
 {"id": "TR3A_1", "src": "scenes/tr3a_p1_water.jpg", "headline": "بدّي مي", "kind": "ai"},
 {"id": "TR3A_2", "src": "scenes/tr3a_p2_banana_door.jpg", "headline": "خلصت القصّة يا موز", "kind": "ai", "cy": 325},
-{"id": "TR3A_3", "src": "scenes/tr3a_p3_grapefruit.jpg", "headline": "كاس عصير|بيلعب بدواك؟", "kind": "ai"},
+{"id": "TR3A_3", "src": "scenes/tr3a_p3_grapefruit_cover.jpg", "headline": "كاس عصير|بيلعب بدواك؟", "kind": "ai"},
 {"id": "TR3A_4", "src": "scenes/tr3a_p4_salt.jpg", "headline": "مين مخبّى|بصحنك؟", "kind": "ai"}]
