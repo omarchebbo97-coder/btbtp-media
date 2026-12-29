@@ -1,0 +1,150 @@
+{
+ "out": "tr5b_2_three_of_six",
+ "end": "كم من ستّة كانت علامتكن؟",
+ "endsub": "How many out of six did you get?",
+ "tempo": 1.04,
+ "gap": 0.22,
+ "tail": 2.6,
+ "maxlen": 60,
+ "wm": 1,
+ "lines": [
+  {
+   "who": "Wadad",
+   "ar": "تلاتة من ستّة… ومفكّر حالو ناجح؟!",
+   "en": "Three out of six… and he thinks he passed?!",
+   "img": "/root/btbtp-media/scenes/tr5b_p3_bulbs.jpg",
+   "z": [
+    1,
+    1.06,
+    0.5,
+    0.5
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr5b_l1.mp3"
+  },
+  {
+   "who": "New kidney",
+   "ar": "هيدي علامة عُمَر مع خيّو أمين!",
+   "en": "That's Omar's score with his brother Amine!",
+   "img": "/root/btbtp-media/scenes/ai47_p2_guard_id.jpg",
+   "z": [
+    1.35,
+    1.45,
+    0.2,
+    0.62
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr5b_l2.mp3"
+  },
+  {
+   "who": "Souad",
+   "ar": "خيّو وما جاب ستّة؟! شو، ما كان يدرس؟!",
+   "en": "His brother, and he didn't get six?! What, didn't he study?!",
+   "img": "/root/btbtp-media/scenes/tr5b_p2_audience.jpg",
+   "z": [
+    1.2,
+    1.28,
+    0.68,
+    0.55
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr5b_l3.mp3"
+  },
+  {
+   "who": "guest",
+   "ar": "الإخوة بيجيبوا من صفر لستّة. حظّ!",
+   "en": "Siblings score anywhere from zero to six. Luck!",
+   "img": "/root/btbtp-media/scenes/ai47_p2_guard_id.jpg",
+   "z": [
+    1.12,
+    1.18,
+    0.75,
+    0.45
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr5b_l4.mp3",
+   "tags": [
+    {
+     "ar": "من صفر لستّة",
+     "en": "siblings: 0 to 6 out of 6",
+     "at": 1.1,
+     "to": 3.2
+    }
+   ]
+  },
+  {
+   "who": "Wadad",
+   "ar": "يعني رسب؟",
+   "en": "So he failed?",
+   "img": "/root/btbtp-media/scenes/tr5b_p2_audience.jpg",
+   "z": [
+    1.2,
+    1.28,
+    0.32,
+    0.55
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr5b_l5.mp3"
+  },
+  {
+   "who": "guest",
+   "ar": "هون ما في رسوب! الأعلى أحسن… بس في ناس زرعوا بصفر!",
+   "en": "No failing here! Higher is better… but some got a transplant with zero!",
+   "img": "/root/btbtp-media/scenes/ai47_p2_guard_id.jpg",
+   "z": [
+    1.0,
+    1.08,
+    0.6,
+    0.6
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr5b_l6.mp3"
+  },
+  {
+   "who": "guest",
+   "ar": "الامتحان الحقيقي هوّي الكروس ماتش… وهون أنا بقرّر!",
+   "en": "The real exam is the cross match… and there, I decide!",
+   "img": "/root/btbtp-media/scenes/ai47_p2_guard_id.jpg",
+   "z": [
+    1.4,
+    1.5,
+    0.75,
+    0.58
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr5b_l7.mp3"
+  },
+  {
+   "who": "New kidney",
+   "ar": "وكل مركز إلو قرارو. اسألوا فريقكن الطبي!",
+   "en": "And every centre decides for itself. Ask your medical team!",
+   "img": "/root/btbtp-media/scenes/ai47_p2_guard_id.jpg",
+   "z": [
+    1.25,
+    1.35,
+    0.2,
+    0.62
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr5b_l8.mp3"
+  },
+  {
+   "who": "Souad",
+   "ar": "أنا بالمدرسة كنت جيب أقلّ… وما حدا زرعني!",
+   "en": "At school I used to get less… and nobody gave me a transplant!",
+   "img": "/root/btbtp-media/scenes/tr5b_p2_audience.jpg",
+   "z": [
+    1.2,
+    1.28,
+    0.68,
+    0.55
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr5b_l9.mp3"
+  },
+  {
+   "who": "New kidney",
+   "ar": "وإنتو؟ كم من ستّة كانت علامتكن؟",
+   "en": "And you? How many out of six did you get?",
+   "img": "/root/btbtp-media/scenes/ai47_p2_guard_id.jpg",
+   "z": [
+    1.0,
+    1.07,
+    0.5,
+    0.6
+   ],
+   "audio": "/root/btbtp-media/work/audio/tr5b_l10.mp3"
+  }
+ ]
+}
